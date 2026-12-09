@@ -1,0 +1,623 @@
+{
+  "id": "mock-06",
+  "kind": "mock",
+  "title": "新东方模拟卷06",
+  "audio": "audio/CET6_模拟卷06_听力.mp3",
+  "writing": {
+    "prompt": "Directions:For this part, you are allowed 30 minutes to write an essay on how to be a civilized tourist. You are required to write at least 150 words but no more than 200 words. Part I",
+    "model": "参考范文\nHow to Be a Civilized Tourist?\nIn recent years, there have been numerous complaints from various uncivilized behavior of Chinese tourists. Accordingly, how to be a civilized concern.\nIn my view, traveling in a civilized way is the obligation of each citizen. abide by the public order and social ethics wherever we are. It's common behavior as spitting, littering, vandalizing, jaywalking and jumping a queue of conduct. Secondly, traveling can always cause culture shock, so it is of our destination. Having cultural sensitivity and being equipped with tourist. Last but not least, keep in mind that being a tourist also comes where we go, it's our duty to act as an ambassador for our country and\nIn a word, civilized tourism starts from every individual!",
+    "analysis": "travel destinations around the world about the tourist has become the focus of public\nFirst of all, each of us should consciously sense that putting an end to such improper should be part of an individual's daily code important to be aware of the culture and beliefs necessary knowledge will ensure us to be a good with personal responsibilities. Regardless of to leave a good impression on the locals."
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "It has caused the death of at least 10 more children this week.",
+        "B": "It has claimed 73 lives so far for the season.",
+        "C": "It is as widespread as the 2009 epidemic.",
+        "D": "It has caused a serious epidemic in the US."
+      },
+      "answer": "A",
+      "explanation": "【题干】What can we learn about the flu in the US?\n【原文定位】It has claimed the lives of at least 10 mor season. Tens of thousands of deaths are often associated widespread is the flu right now in this country?"
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Doctors haven't found out the virus causing the flu yet.",
+        "B": "The current vaccine doesn't work well against the dominant virus.",
+        "C": "The flu has run out of control and circulated around the world.",
+        "D": "People haven't realized the seriousness of the flu yet."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why is the flu so bad this year according to the woman?\n【原文定位】Oee thing is it's an H3N2 influenza season. of other viruses circulating."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "The workaholics.",
+        "B": "The alcoholics.",
+        "C": "Those who lack physical exercise.",
+        "D": "Pregnant women."
+      },
+      "answer": "D",
+      "explanation": "【题干】Who are more vulnerable to the flu according to the woman?\n【原文定位】But the the very young, pregnant women, end people with heart disease, can make it harder for them to take OK a lung infection. M： What is your recommendation then?"
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "Take antiviral medicines.",
+        "B": "Stay indoors.",
+        "C": "Drink more warm water.",
+        "D": "Be hospitalized immediately."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the woman suggest vulnerable people do when presenting with flu symptoms?\n【原文定位】W： We recommend that those groups in particular, if Comprehension and the outbreak is reaching levels not seen in nearly 。children this week, putting that number at 63 foi the with the flu annually. Dr."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "Most of them are poor at numeracy.",
+        "B": "Most of them have no customer awareness.",
+        "C": "Many of them are unqualified for thriving in the workplace.",
+        "D": "Many of them have no clear occupational planning."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn about the young graduates these days?\n【原文定位】W： I hate to say this but many graduates and school leavers thrive in the workplace. M： 1 can't agree more."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "Making training plans for employees in her company.",
+        "B": "Recruiting young qualified graduates for her company.",
+        "C": "Doing remedial training for new employees in her company.",
+        "D": "Running numeracy lessons for employees in her company."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is the woman busy with these days?\n【原文定位】W： That is why I am so busy with doing remedial training M： I bet schools should make adjustments to meet th。 should not be the sole focus for them. W： You can say that again."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Offering high-qualified teaching.",
+        "B": "Developing students'numeracy skill.",
+        "C": "Helping students achieve all-round development.",
+        "D": "Being strict with students' academic achievement."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is the speakers5 suggestion for schools nowadays?\n【原文定位】W： That is why I am so busy with doing remedial training M： I bet schools should make adjustments to meet th。 should not be the sole focus for them. W： You can say that again."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "The poor teaching quality of schools nowadays.",
+        "B": "The decreasing number of graduates nowadays.",
+        "C": "The reduction of cost in business payroll nowadays.",
+        "D": "The reduction of funding for further education nowadays."
+      },
+      "answer": "D",
+      "explanation": "【题干】What makes it difficult for businesses to find enough skilled staff according to the woman?\n【原文定位】Schools should take the responsibility to help young people M： Quality of teaching, learning and career inspiration defines W ：But with savage cuts to further education funding since find enough skilled staff. M： It is so sad to see this, but it is time we made some changes \"attitude and aptitude for work."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "They had declined for almost two decades.",
+        "B": "They had risen for almost two decades.",
+        "C": "They had declined for five years.",
+        "D": "They had risen for five years."
+      },
+      "answer": "A"
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "It did not examine teens'use of smartphones.",
+        "B": "It involves many other possible influencing factors.",
+        "C": "It proves the serious influence of social media on teen suicide.",
+        "D": "It provides weak evidence for social media influencing teen suicide."
+      },
+      "answer": "D",
+      "explanation": "【题干】What did Christine Moutier say about the new study?\n【原文定位】Dr. Christine Moutier said the study provides weak evidence for a popular theory about social suicide."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "They are the main factors influencing teen suicide.",
+        "B": "They are being unfairly criticized.",
+        "C": "Kids should be forbidden to use them.",
+        "D": "Kids'use of them should be reasonably limited."
+      },
+      "answer": "D"
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Stop selling energy drinks to customers under 16.",
+        "B": "Ask customers to present their IDs when buying soft drinks.",
+        "C": "Announce new energy drink restrictions.",
+        "D": "Reduce the number of soft drinks containing caffeine."
+      },
+      "answer": "A",
+      "explanation": "【题干】What will some chain supermarkets in the UK do next month?\n【原文定位】What did Jean Twenge say about smartphones and social Passage Two Next month, several chain supermarkets in the UK Anyone looking to buy a soft drink with more than 150 milligram Monster and Red Bull一will need to present an ID. The retailer Waitrose announced its new energy drink restrictions Lidl, Coop, Asda, Aldi and Tesco followed with their own bans at the beginning of March."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "They were first announced last year.",
+        "B": "They are a voluntary measure.",
+        "C": "They are caused by a nationwide soda tax.",
+        "D": "They will end at the beginning of March."
+      },
+      "answer": "B",
+      "explanation": "【题干】What do we know about the energy drink restrictions?\n【原文定位】And while a nationwide soda tax will go into effect buying energy drinks is a voluntary measure that grocery stores It's probably a good idea to pause energy drink sales to the University of Buffalo. Small to moderate doses of caffeine haven't had a enthusiastic about supplying children with energy drinks."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "Because they contain too much sugar.",
+        "B": "Because their nutrition value is exaggerated.",
+        "C": "Because the additives contained are bad to health.",
+        "D": "Because the caffeine contained can prevent sleep."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why should children be banned to have energy drinks?\n【原文定位】Small to moderate doses of caffeine haven't had a enthusiastic about supplying children with energy drinks. A with the rest kids need to grow, think and function."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "Because supermarket chains will not follow the rules.",
+        "B": "Because kids might lie about their age.",
+        "C": "Because energy drinks are still available in small stores.",
+        "D": "Because customers do not support them."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why are the energy drink bans imperfect?\n【原文定位】Researchers, teachers and those policy groups count victory, but they're not a perfect, principle solution. The issue convenience stores and other small stores."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "How to control emotions in daily life.",
+        "B": "How to think and act optimistically.",
+        "C": "How to study grammar efficiently.",
+        "D": "How to deal with emotions under pressure."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the speaker talking about?\n【原文定位】But what if there was a you faced a stressful situation? Well, there may be such He serves as an associate professor of psychology at yourself in the third person seems to put a kind of this distance is all some people need to control how towards others gives people different perspectives."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "By advising yourself to think in different perspectives.",
+        "B": "By slowing down your reaction to stress gradually.",
+        "C": "By keeping a psychological distance between you and your emotions.",
+        "D": "By distracting you from the thing that makes you stressful."
+      },
+      "answer": "C",
+      "explanation": "【题干】How does talking to yourself in the third person help control your reaction to stress?\n【原文定位】Moser says that talking to psychological distance between you and your emotions. He thinks they react to stress."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "His own experience of being nervous during a flight.",
+        "B": "His desire as a mental health expert to help patients.",
+        "C": "His failure in curing people suffering from depression.",
+        "D": "His new strategies for controlling emotions under pressure."
+      },
+      "answer": "B",
+      "explanation": "【题干】What drove Moser to do the research?\n【原文定位】Moser's research came from his desire as a mental health patients were unable to use strategies he would suggest to them. use to control their emotions."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Two.",
+        "B": "Four.",
+        "C": "Six.",
+        "D": "Twelve."
+      },
+      "answer": "C",
+      "explanation": "【题干】How many subjects did the experiment include?\n【原文定位】How does talking to yourself in the third person help control Recording Two Research subjects who have lived with limited human contact The six, four men and two women, lived near the top of to stay in a small, restricted area as part of a study to learn space mission. The subjects lived and acted much like astronauts Mars."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "The ability to cope well with long-term mental and emotional problems.",
+        "B": "The ability to collect the needed information from the space.",
+        "C": "The ability to make maps of the planets being studied.",
+        "D": "The ability to adapt well to the living structure in the space."
+      },
+      "answer": "A",
+      "explanation": "【题干】What special qualities should an individual have to travel in space?\n【原文定位】Individuals who ace able to deal with long-term spoce need to be able to deal well with isolation and pressure for up Earth. During the experiment, the subjects wore space suits whenever leaving their living structure."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "It takes 20 minutes for a radio signal to travel from Mars to Earth.",
+        "B": "It is a method of training the crew members'patience.",
+        "C": "It takes 20 minutes to prepare for communications.",
+        "D": "It is essential for making sure the content of communications is clear."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why were the subjects given a 20-minute delay in their communications with outsiders?\n【原文定位】They ate mostly between the \"crew m em bersand outsiders Twenty minutes is the time it takes a radio signal behaviour. The crew members played games designed their ability to deal with pressure or stress."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "The one in Hawaii includes women research subjects.",
+        "B": "The one in Hawaii is conducted in a special structure.",
+        "C": "The one in Hawaii lasts for nearly three years.",
+        "D": "The one in Hawai provides an environment most like Mars."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the difference between the experiment in Hawaii and those in other countries?\n【原文定位】The researchers in Hawaii, Mars. The area on Mauna Loa is covered with hard, red studies of the rocky surface, make maps and care for in space?"
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Having a good start every day.",
+        "B": "Having strong self-confidence.",
+        "C": "Having a sense of direction.",
+        "D": "Having specialist knowledge."
+      },
+      "answer": "A",
+      "explanation": "【题干】Which is the most important thing for achieving your goals according to most experts?\n【原文定位】On many websites Most of the experts agree on one thing： Starting these websites, here are four ideas on how to start your our willpower and attention span oue strongest in the part of your day. In American English, we like to say, people who rise early have a head start and, therefore, People who are \"night owls\" do their best work and their experts say that drinking a combination of lemon juice Not only does it jump-start your body's cells, but this Physical fitness experts and trainers often suggest some is a busy time for most people."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Our brains and muscles have just had enough rest during the night.",
+        "B": "People who rise early in the morning have a clear head.",
+        "C": "Our willpower and attention span are strongest in the morning.",
+        "D": "People are influenced by the saying\"The early bird gets the worm.\""
+      },
+      "answer": "C",
+      "explanation": "【题干】Why is morning the most productive part of a day for most people?\n【原文定位】Some studies show that morning. In fact, the morning may be the most productive \"The early bird gets the worm."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "It helps us review our mistakes.",
+        "B": "It helps us make full use of our time.",
+        "C": "It helps us set our goals.",
+        "D": "It helps us get prepared."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why should we spend a little time in thinking about tomorrow?\n【原文定位】But it about what you need to do the next day. You probably won't have If you did one thing, that means you are one step closer in reaching 23."
+    }
+  ],
+  "cloze": {
+    "passage": "Intelligence makes for better leaders-from undergraduates to executives to presidents-according to multiple studies. It certainly makes sense that handling a market shift or legislative logjam（僵局） __26__ cognitive oomph （活力）. But new research on leadership suggests that，at a certain __27__，having a higher IQ stops helping and starts hurting. Although __28__ research has shown that groups with smarter leaders perform better by objective measures. some studies have hinted that followers might __29__ view leaders with supreme intellect as less effective. Decades ago Dean Simonton, a psychologist at the University of California,Davis, proposed that brilliant leaders'words may simply go over people's heads, their solutions could be more __30__ to implement and followers might find it harder to relate to them. The researchers looked at 379 male and female business leaders in 30 countries, across fields that included banking, retail and technology. The managers took IQ tests and each was rated on leadership style and effectiveness by an average of eight co-workers. IQ positively correlated with ratings of leader effectiveness, strategy formation. vision and several other __31__-up to a point. The ratings peaked at an IQ of around 120, which is higher than roughly 80 percent of office workers. Beyond that, the ratings __32__ The researchers suggest that the right interpretation of the finding would be that it __33__ a need to understand what high-IQ leaders do that leads to lower perceptions by followers. Leaders should use their intelligence to generate creative metaphors that will persuade and __34__ others-the way former US President Barack Obama did. The only way a smart person can signal their intelligence __35__ and still connect with the people is to speak in charismatic（有超凡魅力的）wayS.",
+    "bank": {
+      "A": "appropriately",
+      "F": "decreased",
+      "K": "requires",
+      "G": "highlights",
+      "B": "characteristics",
+      "L": "significant",
+      "C": "complicated",
+      "H": "inspire",
+      "M": "stage",
+      "D": "continuously",
+      "I": "point",
+      "N": "subjectively",
+      "E": "declined",
+      "J": "previous",
+      "O": "transcend"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "K",
+        "explanation": "26. K）【精析】动词辨析题。空格位于主语从句中，it是形式主语，从句的主语是动名词短语handling a market shift or legislative logjam ,宾语是cognitive oomph，因此该从句缺少谓语动词，根据上下文时态可知,空格处应填入动词第三人称单数形式。文章开篇提到了智力对领导者的重要性,随后举例说明，指出应对市场变化或法律僵局都 认知活力。备选动词中只有highlights和requires符合语法要求，但是highlights \"使……突出，强调\"与此处语义不符，故空格处应填入requires\"要求\"。"
+      },
+      {
+        "no": 27,
+        "answer": "I",
+        "explanation": "27. I）【精析】名词辨析题。空格位于a certain之后，故应填入单数名词构成名词短语作介词a t 的宾语。上文提到智力对领导者十分重要，但本句中作者又提出，在一定_______ 上,更高智商会变得无益处且具有伤害性。备选名词中，只有point和stage符合语法要求，但stage\"阶段\"在此不符合句意，故空格处应填入point, at a certain point意为\"在一定程度上\"。"
+      },
+      {
+        "no": 28,
+        "answer": "J",
+        "explanation": "28. J）【精析】形容词辨析题。空格位于名词research 之前，故应填入形容词作定语。空格所在的从句提到, 研究表明更聪明的领导者所率领的团队按客观评价表现更好，而之后的主句提至I」,有研究表明智商极高的领导者并不一定能有效执行领导职能。连词although表明两个分句之间是转折关系，由此可知从句中涉及的研究应该是以前的研究，故空格处应填入previous\"以前的\"。"
+      },
+      {
+        "no": 29,
+        "answer": "N",
+        "explanation": "29. N）【精析】副词辨析题。空格位于情态动词might 和动词view之间，且句中并不缺失主要成分，故应填入副词作状语。上文提到，以前的研究是通过客观评价进行的，而两个分句之间是转折关系，故智商极高的领导者并不一定能有效执行领导职能应该是下属的主观看法，因此空格处应填入subjectively\"主观地\"，与前面的客观评价形成对比。"
+      },
+      {
+        "no": 30,
+        "answer": "C",
+        "explanation": "30. C）【精析】形容词辨析题。空格位于系动词be和程度副词more之后，故应填入形容词作表语。根据上下文可知，高智商领导者的指令可能会让下属难以理解，同时他们的方案也可能会更加而难以执行，那么下属更会觉得对这些领导难以认同。空格处所填的形容词应表示\"复杂，困难\"的意思，故应填入complicated \"复杂的\"。"
+      },
+      {
+        "no": 31,
+        "answer": "B",
+        "explanation": "31. B）【精析】名词辨析题。空格位于多个名词短语的并列结构之中，空格前是形容词other,故应填入名词。空格所在句指出，智商在一定程度上与领导效率、策略形成、眼界以及其他一些_ 的评级呈正相关。作者所举例子都是领导者的一些特质，故空格处应填入characteristics\"特点，特征\"。"
+      },
+      {
+        "no": 32,
+        "answer": "E",
+        "explanation": "32. E）【精析】动词辨析题。空格位于主语ratings之后，句中缺少谓语动词和宾语，且上文均为过去时态，故应填入不及物动词过去式作谓语。根据上文可知，领导者不是智商越高越好，超过一定程度，领导效果就会下降，故空格处应填入declined \"下降\"。"
+      },
+      {
+        "no": 33,
+        "answer": "G",
+        "explanation": "33. G）【精析】动词辨析题。空格位于表语从句中主语i t 和宾语a need之间，故此处缺少谓语,且根据主句时态可知，应填入动词第三人称单数形式。根据句意可知，研究者建议，正确解读这一研究发现需要理解高智商领导者究竟做了什么让下属不易理解的事情。由此推断，这是研究所强调的重点，故空格处应填入highlights \"使.... 突出，强调\"。"
+      },
+      {
+        "no": 34,
+        "answer": "H",
+        "explanation": "34. H）【精析】动词辨析题。空格位于并列连词and之后，而and前是动词persuade,故此处也应填入动词原形作并列谓语。根据句意可知，领导者应该运用智慧产生有创造性的比喻，说服和其他人。可见，空格处应该填入表示积极意义的动词，且其含义与persuade接近，故应填入inspire\"鼓舞，激励\"。"
+      },
+      {
+        "no": 35,
+        "answer": "A",
+        "explanation": "35. A）【精析】副词辨析题。空格位于动宾结构signal their intelligence之后，且句中不缺失主要成分, 故应填入副词作状语。上文提到，研究者建议, 正确解读这一研究发现需要理解高智商领导者做了什么让下属不易理解的事情，可见此处是说明领导者应该如何恰当地表现自己的聪明才智，故空格处应填入appropriately\"恰当地\"。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Inequality Quantified: Mind the Gender Gap",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Female scientists have made steady gains in recent decades, but they face persistent career challenges. US universities and colleges employ far more male scientists than female ones and men earn significantly more in science occupations."
+      },
+      {
+        "label": "B",
+        "text": "As an aspiring engineer in the early 1970s,Lynne Kiorpes was easy to spot in her undergraduate classes. Among a sea of men, she and a handful of other women made easy targets for a particular professor at Northeastern University in Boston,Massachusetts. On the first day of class,\"he looked around and said'I see women in the classroom. I don't believe women have any business in engineering, and I'm going to personally see to it that you all fail.'\"He wasn't bluffing. All but one of the women in the class ultimately left engineering;Kiorpes went on to major in psychology. Such blatant （公然 的）sexism is almost unthinkable today，says Kiorpes，now a neuroscientist at New York University. But Kiorpes, who runs several mentoring programmes for female students and postdoctoral fellows, says that subtle bias persists at most universities. And it drives some women out of science careers."
+      },
+      {
+        "label": "C",
+        "text": "By almost any metric, women have made great gains in closing the scientific gender gap, but female scientists around the world continue to face major challenges. According to the US National Science Foundation, women earn about half the doctorates in science and engineering in the United States but comprise only 21% full science professors and 5% of full engineering professors. And on average, they earn just 82% of what male scientists make in the United States-even less in Europe. Scientific leaders say that they continue to struggle with ways to level the playing field and encourage more women to enter and stay in science."
+      },
+      {
+        "label": "D",
+        "text": "One of the most persistent problems is that a disproportionate（不成比例的）fraction of qualified women drop out of science careers in the very early stages. A 2006 survey of chemistry doctoral students by the Royal Society of Chemistry in London, for example, found that more than 70% of first-year female students said that they planned a career in research; by their third year, only 37% had that goal, compared with 59% of males."
+      },
+      {
+        "label": "E",
+        "text": "Many experts say that a big factor driving this trend is the lack of role models in the upper divisions of academia （学术界），which have been slow to change. The Royal Society of Chemistry has found，for instance，that female chemistry students are more likely than males to express low self-confidence and to report dissatisfaction with mentorship. Female students conclude consciously and unconsciously that these careers are not for them because they don't see people like them. That effect-the sense of not belonging-is very, very powerful. The attrition continues at later stages. In biology, for example, women comprised 36% of assistant professors and only 27% of tenure candidates in a 2010 study by the US National Research Council.\"We're not talking about a lack of talent here. Part of the story is that women leave earlier.\""
+      },
+      {
+        "label": "F",
+        "text": "Many of the UK chemistry students viewed research as an all-consuming attempt that was incompatible with raising a family. Meeting the demanding schedule of academic research can seem dispiriting for both mothers and fathers. But family choices seem to weigh more heavily on the career goals of women."
+      },
+      {
+        "label": "G",
+        "text": "It is found that male and female postdocs without children are equally likely to decide against research careers, each leaving at a rate of about 20%But female postdocs who become parents or plan to have children abandon research careers up to twice as often as men in similar circumstances. Furthermore, women who do become faculty members in astronomy, physics and biology tend to have fewer children than their male colleagues-1.2 versus 1.5,on average-and also have fewer children than they desire."
+      },
+      {
+        "label": "H",
+        "text": "In response to these concerns, many universities have taken steps to establish family-friendly policies such as providing child-care assistance and extending tenure clocks for new parents. Shirley Tilghman, president of Princeton University in New Jersey, believes that such initiatives provide crucial support for women, but that other solutions are still needed.\"I don't think there's a single obstacle,\"she says.\"I think there's a whole series of phenomena that add up.\""
+      },
+      {
+        "label": "I",
+        "text": "At Yale University in New Haven, Connecticut, microbiologist Jo Handelsman is one of many researchers who think that gender discrimination continues to be a significant part of the problem. In a much-talked-about experiment last year, her team showed that science faculty members of both sexes exhibit unconscious biases against women. Handelsman's group asked 127 professors of biology, chemistry and physics at 6 US universities to evaluate the CVs of two fictitious（虚构的））college students for a job as a laboratory manager. The professors said they would offer the student named Jennifer US$3,730 less per year than the one named John, even though the CVs were identical. The scientists also reported a greater willingness to mentor John than Jennifer."
+      },
+      {
+        "label": "J",
+        "text": "Her findings match well with the results of a survey done in 2010 by the American Association for the Advancement of Science. Of the 1,300 or so people who responded,52% women said that they had encountered gender bias during their careers, compared with just 2% of men."
+      },
+      {
+        "label": "K",
+        "text": "Still, other concrete evidence of bias is hard to find. Some measures show female scientists outperforming male rivals in landing interviews and job offers early in their careers. The National Research Council study showed that women accounted for 19% the interview pool and received 32% job offers for tenure-track electrical-engineering positions. Women fared just as well as men in tenure evaluations, but female assistant professors in many disciplines seemed less likely to reach tenure consideration compared with men."
+      },
+      {
+        "label": "L",
+        "text": "Several groups, such as the UK Medical Research Council and biomedical research charity the Wellcome Trust, have since investigated their grant programmes and found negligible or very subtle effects of gender. The Canadian Medical Research Council found no differences in success rate in most of its research grant programmes, but reported lower success rates for women in some training grants. In the United States, women are slightly more successful than men in obtaining grants from the National Science Foundation, but the trend is reversed for the National Institutes of Health (NIH). The NIH also gives women smaller awards on average."
+      },
+      {
+        "label": "M",
+        "text": "Information provided to Nature by the NIH through a Freedom of Information Act request indicates that the percentage of women on review panels has improved marginally over the past decade, from 25% in 2003 to 30% in 2012. Those figures roughly parallel the percentage of women applying for and receiving grants in that time."
+      },
+      {
+        "label": "N",
+        "text": "The inequalities also extend to salaries. In the European Union, female scientists earned on average between 25% and 40%ss than male scientists in the public sector in 2006.Although the average pay gap is smaller in the United States， the disparity（不平等）is particularly large in physics and astronomy，where women earn 40%ss than men. For young academic scientists, however, those differences may be fading. The National Research Council found an 8% pay gap at the level of full science and engineering professors but no significant differences among junior faculty members. Some experts argue, however, that the salary gap may reflect other continued trends, such as the fact that a disproportionate share of women move into non-tenure positions or faculty jobs at lower-status universities."
+      },
+      {
+        "label": "O",
+        "text": "Tilghman says that Princeton and many other universities have grown increasingly conscious of the need to track and rectify gender gaps in salary and other institutional support.\"Absolutely， it needs eternal vigilance（警惕），\" she says. \"But we're in a much better place.\""
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Changes in the senior sectors of academia are emphasized to narrow the gender gap in science.",
+        "answer": "E",
+        "explanation": "同义转述题。定位句提到，许多专家认为导致这一趋势（指上一段所说的女性科研人员在职业早期脱离学术界的情况）的一个重大因素在于学术界高层缺少榜样，而学术界的高层改变起来十分缓慢。题干中的 in the senior sectors of academia 是对原文中in the upper divisions of academia 的同义转述，故选E）。"
+      },
+      {
+        "no": 37,
+        "statement": "Many universities have adopted family-friendly policies in order to help women scientists out of the family-or-career dilemma.",
+        "answer": "H",
+        "explanation": "同义转述题。定位句提到，为了应对这些问题（指上段提到的家庭与事业的矛盾），很多大学推出了一些对家庭有利的政策。题干中的have adopted family-friendly policies 是对原文中 have taken steps to establish family-friendly policies 的同义转述，故选H）。"
+      },
+      {
+        "no": 38,
+        "statement": "The gender gap concerning scientific research grants is comparatively slight.",
+        "answer": "L",
+        "explanation": "细节归纳题。L）段通过几个例子表明在获取科研经费方面，性别差异表现得不是十分明显，女性科学家甚至在某些领域还稍有优势。题干是对全段内容的概括，故选L）。"
+      },
+      {
+        "no": 39,
+        "statement": "During the early 1970s, female students in science may encounter declared sexism that is unimaginable nowadays.",
+        "answer": "B",
+        "explanation": "同义转述题。B）段提到了 20世纪70年代早期发生的一个事例，即一位教授公然歧视女学生，而这种情况在如今是不可想象的。题干中的declared sexism that is unimaginable nowadays 是对原文中such blatant sexism is almost unthinkable today 的同义转述，故选B）。"
+      },
+      {
+        "no": 40,
+        "statement": "A Yale University research revealed unconscious prejudice against female students even among women faculty.",
+        "answer": "I",
+        "explanation": "同义转述题。D 段提到，耶鲁大学的研究人员认为性别歧视依然是个很重要的问题，他们在去年的一项实验中发现,科学系的教职员工,无论男女,都对女性展现出无意识的性别歧视。题干中的prejudice和原文中的biases是同义词,题干是对定位句的同义转述，故选Do"
+      },
+      {
+        "no": 41,
+        "statement": "Despite the considerable progress that has been made, efforts are still needed for equal rights of women in the scientific community.",
+        "answer": "C",
+        "explanation": "同义转述题。定位句提到，虽然女性在缩小科学界性别差距方面已经取得了巨大进展，但全球的女性科学家仍面临诸多挑战。由此可推断，为争取平等权益，仍需要继续努力。题干中的considerable progress是对原文中great gains的同义转述，故选C）。"
+      },
+      {
+        "no": 42,
+        "statement": "The phenomenon of unequal pay for female scientists exists in both the United States and EU countries.",
+        "answer": "N",
+        "explanation": "同义转述题。定位句提到，不平等问题也延伸到收入方面。在欧盟国家，2006年公共部门的女性科学家的平均收入比男性科学家少25%至40% 而在美国的物理学和天文学领域,这种收入不平等的现象尤其明显，这些领域女性的收入比男性少4 0 % 题干中的 the phenomenon of unequal pay for female scientists exists 是对原文中\"The inequalities also extend to salaries.\"的同义转述，故选 N）"
+      },
+      {
+        "no": 43,
+        "statement": "It is problematic that a considerable proportion of women give up their scientific work in the initial phase.",
+        "answer": "D",
+        "explanation": "同义转述题。D）段提到，其中一个最持久的问题是:很多合格的女性在从事科学事业早期就离开了该领域，而这一数据（与男性相比）是不成比例的。题干中的problematic和give u p 分别是对原文中problems和drop out o f 的同义转述，故选D）。"
+      },
+      {
+        "no": 44,
+        "statement": "Even though they perform better than their male rivals, female scientists can hardly obtain equal career development opportunities.",
+        "answer": "K",
+        "explanation": "同义转述题。K）段第二句提到，一些衡量数据显示，女性科学家在其职业早期的表现优于男性竞争者。该段最后一句继续指出，即使在任职评估时与男性旗鼓相当，但在很多学科中，女性副教授获得任期续签的机会依然比男性低。题干中的perform better th an 是原文中outperforming的同义转述；hardly obtain equal career development opportunities 是对原文中 seemed less likely to reach tenure consideration compared with men 的同义转述，故选K）。"
+      },
+      {
+        "no": 45,
+        "statement": "Compared with their male peers, female scientific workers are more likely to give up their research careers when they become parents or plan to get pregnant.",
+        "answer": "G",
+        "explanation": "同义转述题。定位句提到，成为人母或计划要孩子的女性博士后放弃科研工作的人数要比同等情况下的男性多出一1倍,可见女性比男性更容易放弃自己的科研事业。题干中的give up their research careers 是对原文中 abandon research careers 的同义转述，题干中的 become parents or plan to get pregnant 是对原文中 become parents or plan to have children的同义转述，故选G）。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Questions 46 to 50 are based on the following passage.\nA six-week-old infant who died some 11,500 years ago in central Alaska is now providing clues about how the Americas first came to be populated.\nGenomic data from remains of the girl-named\"Xach'itee'aanenh T'eede Gaay\"(Sunrise Girl-Child)by the local indigenous community-broadly support a migration model that scientists have long argued for, while also revealing the existence of an ancient population previously unknown to science. The girl was a member of an ancient population that the report authors have named\"Ancient Beringians\".Beringia is the name given to Alaska, Eastern Siberia, and the land bridge that periodically connected the two during the last ice age.\nThe findings suggest a revised family tree: a single ancestral Native American group split from East Asians about 35.000 years ago, before later splitting, some 20,000 years ago, into two distinct groups. One was the Ancient Beringians, and the other constituted the ancestors of modern-day Native Americans, who later split into northern and southern populations about 15,700 years ago.\n\"Trying to integrate these findings with what we know from archaeology（考古学）and paleoecology（古生态学） presents exciting new puzzles，\"says Ben Potter，an anthropologist（人类学家）at the University of Alaska.\"The peopling has been shown now to be more complex than we thought previously.\"Scientists have sought ancient human remains from Beringia at the end of the last ice age, but Xach'itee'aanenh T'eede Gaay's genome held a surprise: it was clearly Native American, but not from either of the two major modern Native American groups. It represented a population that diverged from that common ancestor.\nAll of this helps narrow down and strengthen the theories of just how those populations arrived in the Americas. But mysteries remain, including definitive answers about where and when some of these population splits occurred and which migration routes were used.\nResearchers outline two possible models. In one scenario, which Dr. Potter favors since it matches well with archaeological data and paleoecological data, the split occurred in Northeast Asia, and the two separate populations later crossed over the land bridge prior to 15,700 years ago, when the Native American ancestors split again. In the other theory, the ancestral population had already arrived in Alaska or eastern Beringia by 20,000 years ago, and the split occurred there, with the second split into North and South American populations occurring south of the ice sheets. What happened to the Ancient Beringians? They might have died out, says Potter, or they could have been absorbed by Northern Native Americans who migrated back to the far North.\nResearchers liken the puzzle to a murder mystery.\"You read the book:and the author reveals new clues over the course of the book. Every time a new genome is analyzed and reported, it provides a new clue that's making the pathway to uncover the real story that much clearer.\"",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "What can we learn about the girl called\"Xach'itee'aanenh T'eede Gaay\"?",
+          "options": {
+            "A": "She was found dead about six years old some 11,500 years ago.",
+            "B": "She provided new clues for the study on the first American population.",
+            "C": "She belonged to an ancient population that used to dwell in Beringia.",
+            "D": "She migrated to central Alaska sometime during the last ice age."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。本题考查对卡奇娓安妮• 娓狄•戈伊相关信息的理解。由第二段最后两句可知，这个女孩属于一个名为\"古白令人\"的古代种群，而这个种群之所以叫这个名称是因为他们居住的地方叫白令，故C）为答案。"
+        },
+        {
+          "no": 47,
+          "stem": "Which of following is mentioned by Ben Potter as the \"exciting new puzzles\"?",
+          "options": {
+            "A": "Whether Xach'ite'aanenh T'eede Gaay belonged to Native American groups.",
+            "B": "How Xach'itee'aanenh T'eede Gaay's population separated from major groups.",
+            "C": "Why the two major Native American groups diverged from the common ancestor.",
+            "D": "When the populations crossed over the land bridge and arrived in the Americas."
+          },
+          "answer": "B",
+          "explanation": "语义理解题。本题考查对波特所说的话的具体内涵的理解。第四段最后两句指出，卡奇娓安妮• 娓狄• 戈伊的基因说明她属于美洲印第安人,可又不属于两个主要的现代美洲印第安人种群中的任何一个;第五段最后一句说,谜题依然存在，包括有关一些种群的分裂是何时何地发生的以及他们采用的是哪些迁移路线的问题的确切答案。由此可知，波特所说的谜题之一就是卡奇娓安妮• 娓狄• 戈伊的种群究竟是如何从主流群体中分离出来的，故答案为B）。"
+        },
+        {
+          "no": 48,
+          "stem": "What can we infer from the two possible migration models?",
+          "options": {
+            "A": "The first model seems to have acquired more support from research data.",
+            "B": "The first split occurred about 15.700 years ago according to the second model.",
+            "C": "The split of ancient Native Americans happened on the ice sheets in the first model.",
+            "D": "The second model provides conclusive proof of the ending of the Ancient Beringians."
+          },
+          "answer": "A",
+          "explanation": "推理判断题。本题考查对研究人员提出的两种迁徙模式的理解。由定位句可知，波特倾向于第一种模式，原因是它与考古学和古生态学的数据切合得比较好。由此推断，第一种模式的研究数据更充足，故A）为答案。"
+        },
+        {
+          "no": 49,
+          "stem": "Researchers compare their study to a murder mystery as they share similarity in___",
+          "options": {
+            "A": "the way of approaching the truth",
+            "B": "the need to acquire new clues",
+            "C": "the analysis of the course of books",
+            "D": "the pursuit for the real story"
+          },
+          "answer": "A",
+          "explanation": "事实细节题。本题考查对研究人员将人类学谜题与悬疑故事进行类比的理解。最后一段指出，阅读悬疑故事时，作者会在故事的发展进程中透露新的线索,而人类学的这种研究，也是在每次有新的基因组被分析和报告出来时提供新的线索,使得通往真相的道路越来越清晰。可见，两者的相似之处在于接近真相的方式，故答案为A）"
+        },
+        {
+          "no": 50,
+          "stem": "What can be the best title of this passage?",
+          "options": {
+            "A": "Debates Aroused by the Remains of Sunrise Girl-Child",
+            "B": "New Puzzles About the Ancient Beringians to Be Solved",
+            "C": "Two Possible Models of Native American Migration",
+            "D": "Native American Family Tree Sprouts a New Branch"
+          },
+          "answer": "D",
+          "explanation": "主旨大意题。本文开篇就指出针对美洲最初如何开始人口繁衍出现了新线索,而这个新线索说明了什么呢？随后的第二、三段给出了具体说明，提出了美洲印第安人族谱存在一个从前不为人知的分支, 第四段至文末也是围绕这个新分支浮出水面后提出的一些论题展开的，可知文章的核心主题就是介绍美洲印第安种群族谱出现了新分支，故D ）为答案。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "Is science infinite? Can it keep giving us profound insights into the world forever? Or is it already bumping into limits? In his 2011 book The Beginning of Infinity physicist David Deutsch made the case for boundlessness. When I asked him about consciousness, he replied:\"I think nothing worth understanding will always remain a mystery. And consciousness seems apparently worth understanding.\"\nAt a meeting I just attended in Switzerland,\"The Mystery of Human Consciousness,\"another famous British physicist,Martin Rees, challenged Deutsch's optimism. In that essay Rees calls The Beginning of Infinity \"provocative and excellent\" but disputes Deutsch's central claim that science is boundless. Science \"will hit the buffers（缓冲区）at some point,\"Rees warns.\nThere are two reasons why this might happen. The optimistic one is that we clean up and understand certain areas (such as atomic physics)to the point that there's no more to say.A second, more worrying possibility is that well reach the limits of what our brains can grasp. There might be concepts, crucial to a full understanding of physical reality. Efforts to understand very complex systems, such as our own brains, might well be the first to hit such limits. Perhaps complex collectives of atoms, whether brains or electronic machines, can never know all there is to know about themselves.\nThe riddle of consciousness is a synecdoche for the riddle of humanity. What are we, really? For most of our history, religion has given us the answer. Most modern scientists reject these religious explanations, but they cannot agree on an alternative. They have proposed a bewildering variety of answers to the question of what we really are.\nScience will never resolve these disagreements and converge on a single, true theory of what we are, for two reasons. One is that we will never have a\"consciousness meter,\"an objective means of measuring consciousness in non-human things. The other is that we are too varying, too creative, to be captured by a single theory. Science itself keeps transforming us, with technologies as diverse as brain implants, genetic therapy and ideas as diverse as queer theory and integrated information theory. To be human means to be a work in progress.\nDeutsch's claim that science is infinite also has a contradiction at its core. He wants science to solve the deepest mysteries, like consciousness, and yet to have more mysteries to solve, forever. That is a radical assertion about the structure of nature, which to my mind reflects wishful thinking rather than hardheaded realism.\nDeutsch is both wrong and right. He is wrong that science can solve every mystery, and especially consciousness. We will never understand, once and for all, who we are. But Deutsch is right that science is potentially infinite, if infinite means never-ending. It is precisely because we can never achieve total self-knowledge that we will keep seeking it forever.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "Which of the following statements may David Deutsch agree with?",
+          "options": {
+            "A": "The case study of physics should be unlimited.",
+            "B": "The scientific mysteries are worth understanding.",
+            "C": "The puzzle of consciousness will be worked out.",
+            "D": "Science will finally hit a bottleneck somewhere."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。本题考查对戴维• 多伊奇的观点的理解。由定位句可知，戴维•多伊奇认为科学是无极限的,所有值得理解的事情都终将会被弄清楚，而意识就是这样值得弄清楚的谜题，可见他认为意识这一谜题是会被弄清楚的，故C）为答案。"
+        },
+        {
+          "no": 52,
+          "stem": "The real reason for science to \"hit the buffers\"may be that ____.",
+          "options": {
+            "A": "science will inevitably experience its bottleneck period",
+            "B": "the cognitive ability of humanity cannot be boundless",
+            "C": "people are over-optimistic about the development of science",
+            "D": "complicated systems are unable to be fully understood"
+          },
+          "answer": "B",
+          "explanation": "事实细节题。本题考查科学\"进入缓冲区\"的原因。第三段前三句提到了两个可能的原因，第一个是我们已经将一些领域理清并理解,达到了言尽于此的地步,而第二个原因是人类将会到达大脑认知的极限，故答案为B )。"
+        },
+        {
+          "no": 53,
+          "stem": "According to the author, the riddle of consciousness____",
+          "options": {
+            "A": "has been properly worked out by religious theories",
+            "B": "is made more perplexing by modern science",
+            "C": "will be solved in science's debate against religion",
+            "D": "is the utmost challenge of human understanding"
+          },
+          "answer": "D",
+          "explanation": "事实细节题。本题考查作者对意识之谜的看法。第四段第一句说，意识之谜是人类之谜的提喻, 而对这句话的理解要上溯到上一段最后一句。作者指出，复杂的原子集合体，无论是我们的大脑还是电子仪器，根本无法完全了解它们自身。可知,人类意识是人类认知中最难以解答的谜题，故答案为D )。"
+        },
+        {
+          "no": 54,
+          "stem": "What does the author mean by saying\"To be human means to be a work in progress.\"(Line 5, Para.5)?",
+          "options": {
+            "A": "Human consciousness is hard to be measured.",
+            "B": "Human consciousness is forever advancing.",
+            "C": "Humanity is working hard to make progress.",
+            "D": "Humanity is always changing and developing."
+          },
+          "answer": "D",
+          "explanation": "语义理解题。定位句指出，人类太变化无常，太富有创造力，而科学本身也在不断地改变人类，人类就是一个处于持续创作中的作品。也就是说，人类是不断发展变化的，故答案为D )。"
+        },
+        {
+          "no": 55,
+          "stem": "What does the author think of Deutsch's point of view?",
+          "options": {
+            "A": "Partially acceptable.",
+            "B": "Completely irrational.",
+            "C": "Somewhat groundless.",
+            "D": "Quite encouraging."
+          },
+          "answer": "A",
+          "explanation": "观点态度题。本题考查作者对多伊奇观点的看法。在定位段中作者指出，多伊奇的看法有错也有对，错在他认为科学可以解决每一个谜题，对在他认识到科学的潜力是无限的。可见，作者认为多伊奇的观点有些是可以接受的，故答案为A )。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "喝中国茶有两种方式;大碗茶给人一种随意的感觉;功夫茶（gongfu tea）则令人对茶道有所体会。功夫茶不是一种茶叶或茶的名字，而是一种极具传统文化特色的冲泡手艺，在中国古代被视为长生不老之药。人们叫它功夫茶是因为它的冲泡过程很注重茶壶、茶叶、水质甚至泡茶的工序、倒茶的动作与喝茶的方式。制作功夫茶主要使用的茶叶是乌龙茶（oolong tea），因为它能满足功夫茶色、香、味的要求。",
+    "reference": "There are two ways to drink Chinese tea： big bowls of tea give people a casual feeling and gongfu tea makes people experience the tea ceremony. Gongfu tea is a skill of making tea with traditional cultural features rather than a kind of tea or the name of tea, which was viewed as the elixir of immortality in ancient China. People call it gongfu tea for the reason that its brewing process requires strict attention to the teapot, tea leaves, water quality, and even how to make the tea, how to pour and how to drink the tea. Oolong tea is mainly used in serving gongfu tea because it can meet the requirements of the color, aroma and taste of the tea."
+  }
+}
