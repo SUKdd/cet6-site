@@ -1,0 +1,13 @@
+{
+  "name": "cet6-practice-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CET-6 六级刷题站：真题/模拟卷练习、听力播放、错题本、单词本与划词翻译代理",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

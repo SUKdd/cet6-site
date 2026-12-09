@@ -1,0 +1,5 @@
+public/audio/
+*.mp3
+node_modules/
+__pycache__/
+*.log
