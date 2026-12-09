@@ -1,0 +1,608 @@
+{
+  "id": "mock-09",
+  "kind": "mock",
+  "title": "新东方模拟卷09",
+  "audio": "audio/CET6_模拟卷09_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the proverb\"He who makes no mistakes makes nothing.\"You can give an example or two to illustrate your point of view. You should write at least 150 words but no more than 200 words.",
+    "model": "参考范文\nGrowing Up Through Mistakes\nAs the old saying goes, \"He who makes no mistakes makes nothing. We learn from mistakes and we cannot grow up without them.\nIn the course of growth, everyone makes many a mistake from time to essential part of growing. Take learning to walk for example. When we until we could walk on our own. Moreover, the mistakes we have made education. This is true when we're trying to learn English, especially mistakes, then it's almost impossible for us to make progress. So making mistakes not least, every mistake that we have made in our life leads us to our current not afraid of making mistakes, we are likely to be closer to success.\nIn short, if there is no learning involved, mistakes would have no might cause pain or impatience, and yet they could provide opportunities",
+    "analysis": ",, Making mistakes is a part of human nature.\ntime. To begin with, making mistakes is an were toddlers, we fell down again and again in the past will be a vital part of our spoken English. If we're afraid of making is also a process of learning. Last but state of understanding. As long as we are\nworth at all. As can be imagined, mistakes for growth."
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "He wants to move into another room.",
+        "B": "He has too much stuff.",
+        "C": "His filing cabinet is too old to be used.",
+        "D": "He couldn't do anything without a filing cabinet."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why does the man order some filing cabinets?\n【原文定位】M： There's so much stuff piling up in my dormitory room. move in there."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "They believed in Montgomery Ward and Richard Sears.",
+        "B": "They could get the things they wanted at a low price.",
+        "C": "It was convenient for them to buy things from catalogs.",
+        "D": "It was easy for them to return the goods if they weren't satisfied."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why did farmers like to buy things from catalogs?\n【原文定位】It was really popular among city stoves so they ordered from catalogs. his own catalog after he heard how much money Ward the products the farmers paid for and even refunded The catalogs became so popular that some countiy up the prices of things in the catalogs."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "They used catalogs as textbooks to teach spelling and calculating.",
+        "B": "They told the students the history of catalogs in class.",
+        "C": "They made their purchase as the farmers did.",
+        "D": "They got new information from catalogs."
+      },
+      "answer": "A",
+      "explanation": "【题干】How did some teachers make use of catalogs?\n【原文定位】Students practice spelling the names and adding Comprehension If I don't do something soon, I won't be able to about how the catalog sales business first got started in in the late 1800s. It was really popular among city stoves so they ordered from catalogs."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "They made some small stores have no confidence in sale.",
+        "B": "They forced some small stores to lower the price.",
+        "C": "They promoted the sales in some small stores.",
+        "D": "They drove some small stores out of business."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the influence of catalogs on small stores?\n【原文定位】They drove some small stores out quantities. They were able to undercut the prices at some Conversation Two M： Shaking an infant out of anger or frustration can lead company called Bouncing Babies is making it safer than ever Bouncing Babies, Kelly Timmons."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "A product designed for newborn babies.",
+        "B": "A company providing babysitting services.",
+        "C": "A television program regarding babies.",
+        "D": "A toy for newborn babies."
+      },
+      "answer": "A"
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "It is water-proof.",
+        "B": "It can calm down crying babies.",
+        "C": "It keeps babies absolutely safe.",
+        "D": "It has clowns painted outside."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is unusual about the Baby Safe Ball?\n【原文定位】W： Well, it's called the Baby Safe Ball, and it keeps your shake him ou her. M： Yeah, well, it looks like it will make a great shower gift."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Sitting.",
+        "B": "Bending.",
+        "C": "Lying down.",
+        "D": "D Upright."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the position of the baby in the Baby Safe Ball?\n【原文定位】W ：Well, it uses a technology which keeps the beby upright M： So the baby's neck won't snap under the weight of its skull W： That's right, exactly. And on the outside, it's got a thick thing against the stone wall and it won't crack."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Demonstrate how the product works.",
+        "B": "Invite a volunteer to try the product.",
+        "C": "Talk about another product.",
+        "D": "Explain the product in more detail."
+      },
+      "answer": "A",
+      "explanation": "【题干】What are the two speakers going to do next?\n【原文定位】W： Yes, and it's sound-proof, and there are clowns painted M： You know, Kelly, we have had a volunteer's own baby exactly how the Baby Safe Ball works. W： ril be glad to."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "To win over the majority of passengers from airlines in twenty years.",
+        "B": "To reform railroad management in western European countries.",
+        "C": "To electrify the railway lines between major European cities.",
+        "D": "To set up an express train network throughout Europe."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the proposal presented by the Community of European Railways?\n【原文定位】Section B <J^assage One ( In January 1989, the Community of European Railways European train network extending from Sweden to Sicily, and proposal becomes a reality, it will revolutionize train travel time they take today. Brussels will be only one and a half Frankfurt, from Barcelona to Madrid will be by train, not three types of railway line： today new high speed lines with upgraded lines which allow for speeds up to 200 to 225 kilometers distribution of freight."
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "Major European airlines will go bankrupt.",
+        "B": "Europeans will pay much less for traveling.",
+        "C": "Traveling time by train between major European cities will be cut by half.",
+        "D": "Trains will become the safest and most efficient means of travel in Europe."
+      },
+      "answer": "C",
+      "explanation": "【题干】What will happen when the proposal becomes a reality?\n【原文定位】If their in Europe. Journeys between major cities will take half the hours from Paris."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "Train travel will prove much more comfortable than air travel.",
+        "B": "Passengers will feel much safer on a train than on a plane.",
+        "C": "Rail transport will be environmentally friendlier than air transport.",
+        "D": "Traveling by train may be as quick as,or even quicker than, by air."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why will business people prefer a three-hour train journey to a one-hour flight?\n【原文定位】If you calculate flight time, check-in and travel to and your plane arrives late due to bad weather or air traffic jams destination first. Since Franc】 introduced the first 260-kilometer-per-hour and Lyons in 1981, the trains have achieved higher and higher their passengers to high speed trains."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "In 1981.",
+        "B": "In 1989.",
+        "C": "In 1990.",
+        "D": "In 2000."
+      },
+      "answer": "A",
+      "explanation": "【题干】When did France introduce the first high speed train service?\n【原文定位】Since Franc】 introduced the first 260-kilometer-per-hour and Lyons in 1981, the trains have achieved higher and higher their passengers to high speed trains. If people accept the will be the new age of the train."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "There can be no speedy recovery for mental patients.",
+        "B": "Approaches to healing patients are essentially the same.",
+        "C": "The mind and body should be taken as an integral whole.",
+        "D": "There is no clear division of labor in the medical profession."
+      },
+      "answer": "C",
+      "explanation": "【题干】According to the speaker, what are Western doctors beginning to understand?\n【原文定位】Passage Two Western doctors are baginning to understand what mind are inseparable. Until recently, modern urban physicians soul."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "A doctor's fame strengthens the patients'faith in them.",
+        "B": "Abuse of medicines is widespread in many urban hospitals.",
+        "C": "One-third of the patients depend on harmless substances for cure.",
+        "D": "A patient's expectations of a drug have an effect on their recovery."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the recent study at a major hospital seem to prove?\n【原文定位】Several studies show that expectations of it. For example, in one recent study, be made calm."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "Expensive drugs may not prove the most effective.",
+        "B": "The workings of the mind may help patients recover.",
+        "C": "Doctors often exaggerate the effect of their remedies.",
+        "D": "Most illnesses can be cured without medication."
+      },
+      "answer": "B",
+      "explanation": "【题干】What evidence does the 1997 study at the University of California produce?\n【原文定位】Evidence shows that several patients who received such substances were able the substance their brains released natural chemicals that act chemicals released by a person's brain quite possibly indicates 13. According to the speaker, what are Western doctors beginning 14."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "It can brighten someone else's life.",
+        "B": "It can help analyze the causes of air pollution.",
+        "C": "It may force people to donate their shoes and clothes.",
+        "D": "It can ensure people's physical fitness."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the speaker say about recycling?\n【原文定位】Sometimes recycling can involve Instead of throwing something out, think about the ways that As Americans, we sometimes take something as important have or they get a small hole in them, we will usually throw out, you can recycle your shoes and even save a life. When nearly 300 million children around the world who do not have proper footwear causes the deaths of up to one million of those children."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "The money from the recycling helps the poor.",
+        "B": "Some of the shoes are not proper footwear.",
+        "C": "Many children die because of the lack of proper shoes.",
+        "D": "Wearing recycled shoes can save much money."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why does the speaker say recycling shoes can save lives?\n【原文定位】It is estimated that the lack of That is how your recycled shoes can save lives. do what they can to keep up."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "Give it to the poor.",
+        "B": "Give it to young people.",
+        "C": "Put it away in drawers.",
+        "D": "Recycle it into cash."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the speaker suggest people do with the old device?\n【原文定位】But you can sell that There are plenty of places that will buy that organizations like Cell Phones for Soldiers that look for positive ways to discard the old alternatives. throw them away."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Bury them locally.",
+        "B": "Throw them away.",
+        "C": "Ask local experts to recycle them.",
+        "D": "Deliver them to other recycling companies."
+      },
+      "answer": "D",
+      "explanation": "【题干】What should people do if they cannot recycle dead batteries locally?\n【原文定位】Instead of throwing out those environment, find out if your retailer has a battery recycling are companies you can mail the batteries to for proper recycling. Recycling is one of the best ways for anyone to help the a way to recycle something and preserve our natural resources man's trash is another man's treasure."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "They could move around the country.",
+        "B": "They could fast-track their business.",
+        "C": "They paid attention to their purposes.",
+        "D": "They got opportunities to make money."
+      },
+      "answer": "A",
+      "explanation": "【题干】How did Americans benefit from the railway?\n【原文定位】Railroads changed the look of the United States. They the country."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "Bad guys in old films.",
+        "B": "A person's life project.",
+        "C": "Religion or politics.",
+        "D": "People's goal or purpose."
+      },
+      "answer": "C",
+      "explanation": "【题干】What could be the third rail topics at a party?\n【原文定位】At a party, religion or politics your social life! When something goes off the rails, it is or life is a wreck, or-pardon the expression-a train the end of the line."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "His project or life is a train wreck.",
+        "B": "He has come to the end of something.",
+        "C": "He is from the bad side of the town.",
+        "D": "He pays attention to his goal or purpose."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does it mean when we say a man reaches the end of the line?\n【原文定位】If you reach the end of the this is what the bad guy says just before he kills someone. the line?"
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "College graduates have difficulty in finding jobs.",
+        "B": "People overlook the correlation between education and income.",
+        "C": "The number of better-educated graduates cannot satisfy the economy.",
+        "D": "The economy fails to absorb better-educated graduates."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the contradiction between education and the economy since the early 1970s?\n【原文定位】But in the early 1970s, a Our value of education and our average educational the graduates. of the problem of public education today."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "There are not enough economic opportunities for students not going to college.",
+        "B": "Schools fail to educate students properly.",
+        "C": "Educational attainment cannot guarantee career advancement.",
+        "D": "Students have no adequate professional knowledge."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is the real problem causing the contradiction between education and the economy?\n【原文定位】It is not, as educate students, or that they are turning out young The real problem is a lack of economic Even when they do, the jobs may not be in proportion to too many young Americans aspire to have professional them. Many students assume that what is true of an individual一that the higher the education, the better the job opportunities-when the number of better-educated young people becomes too Another part of the problem is the assumption that advancement."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "They are not ready to function in the workplace.",
+        "B": "They do not gain as much as before.",
+        "C": "Their college education is considered useless.",
+        "D": "Their working experience is not enough."
+      },
+      "answer": "B",
+      "explanation": "【题干】What frustrates college graduates in the job market?\n【原文定位】We should not overlook the fact that there is still a strong College graduates have a strong advantage over those with certain as it once was. Unfortunately, Americans have focused so strongly on education useless if it does not yield a desirable, well-paying college graduates."
+    }
+  ],
+  "cloze": {
+    "passage": "Waffles? French toast? Bacon? Big breakfasts may be a thing of the past. According to the Associated Press, more Americans are consuming breakfast in stages thanks to on-the-go lifestyles and the belief that multiple, smaller meals are __26__ than three large ones. Serial eating is only expected to increase in the coming years. The NPD Group, a market research company, __27__ that the number of times people will snack in the mornings will increase 23% a decade,__28__ with 20nd 15increases in afternoon and evening snacking,__29__ Unlike their evening alter-egos, morning snackers tend to be more health __30__,loking for low-calorie foods with more fiber，antioxidants （抗氧化物）and whole grains. For instance，General Mills introduced its 140-calorie Fiber One bars in 2007,but recently added three more flavors as well as 90-calorie versions. This may be new in the US, but a second breakfast is __31__ in countries such as Germany. In Bavaria, a traditional second breakfast __32__ of white sausages，pretzels（椒盐卷饼），sweet mustard and，of course，beer. But snackers, beware: Though spreading calories across several meals is generally accepted to be healthier, it can actually cause people to over-consume and gain weight,David Levitsky, a professor of nutrition and psychology at Cornell University, told the AP. Maybe the trend toward portable, quick-hit breakfasts will __33__more people to eat in the morning. According to the Huffington Post, a __34__ by the NPD Group found that 31 million Americans __35__ the most important meal of the day.",
+    "bank": {
+      "A": "compared",
+      "F": "estimates",
+      "K": "particularly",
+      "B": "connected",
+      "G": "healther",
+      "L": "respectively",
+      "C": "conscious",
+      "H": "inspire",
+      "M": "skip",
+      "D": "consists",
+      "I": "made",
+      "N": "supervision",
+      "E": "easier",
+      "J": "necessary",
+      "O": "survey"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "G",
+        "explanation": "26. G）【精析】形容词辨析题。空格位于比较级指示词than之前,且空格前面是are,据此推断空格处应填形容词比较级。根据句意，美国人早餐形式的改变一是由于生活方式的变化，二是人们认为少食多餐比三顿大餐。所给形容词中，是比较级形式的有easier和healthier easier意为\"更容易的\"，与文章意思不符，故排除。选项中只有healthier\"更健康的\"符合句意，故为答案。"
+      },
+      {
+        "no": 27,
+        "answer": "F",
+        "explanation": "27. F）【精析】动词辨析题。空格位于名词短语之后，that引导的从句之前，从句子结构上判断空格所在句为主谓宾结构,因此空格处应填入动词作谓语。根据that引导的从句的内容可知，此处表达的是NPD组织对少食多餐这种生活方式的未来情况进行的预测，因此应选择estimates\"估计\"。"
+      },
+      {
+        "no": 28,
+        "answer": "A",
+        "explanation": "28. A）【精析】动词辨析题。根据句意，人们在早上吃点心的次数在未来十年将会增加23% ,而在下午和晚上吃点心的次数则会增加20%和15%。此处是对在不同时段吃点心的次数增加状况进行的比较,并且该空格位于介词with之前，因此空格处应填入compared, 构 成短语compared with sth.\"与某物相比\"。connected作动词时意为\"联系;连接\"，与句意不符，故排除。"
+      },
+      {
+        "no": 29,
+        "answer": "L",
+        "explanation": "29. L）【精析】副词辨析题。句中20%和15%两个数字分别对应下午和晚上两个时间段人们吃点心的次数增加的百分比，因此空格处应填入respectively\"各自地，依次地\"„ particularly 意为\"尤其,特别\"，与句意不符，故排除。"
+      },
+      {
+        "no": 30,
+        "answer": "C",
+        "explanation": "30. C）【精析】形容词辨析题。空格位于系动词be和比较级指示词more之后,且空格之前的health是名词,故空格处应填一个形容词和more搭配构成比较级。根据句意，早上吃点心的人会选择热量低、纤维和抗氧化物含量高的食物和全麦食物，由此推断这一类人更具有健康意识，因此选择conscious\"有意识的\"。"
+      },
+      {
+        "no": 31,
+        "answer": "J",
+        "explanation": "31. J）【精析】形容词辨析题。空格位于系动词is 之后，由此推断空格处应填入形容词作表语。由句意可知，早上加餐在美国很新鲜,但在其他很多国家,如德国，却是。结合所给形容词，只有necessary\"必要的\"符合题意，故为答案。"
+      },
+      {
+        "no": 32,
+        "answer": "D",
+        "explanation": "32. D）【精析】动词辨析题。空格位于breakfast和of white sausages之间,且句子缺少谓语动词，由此推断空格处应填入动词构成主谓宾结构,且所填动词能够与介词o f 搭配。根据句意，巴伐利亚传统的早上加餐 白香肠、椒盐卷饼等，由此推断空格处应填入consists,和o f构成短语41 consists o f ...\", 意为\"由... 组成\"。be made o f可表示\"由……构成\"，但此空格前并无系动词,故排除made。"
+      },
+      {
+        "no": 33,
+        "answer": "H",
+        "explanation": "33. H）【精析】动词辨析题。空格位于w ill之后,再结合句子结构,推断此处应填入动词原形。由文章可知，便携快捷的早餐会 更多人吃早饭。所给动词中只有inspire\"激励\"符合题意，故为答案。inspire sb. to do sth.意为\"激励某人做某事\"。"
+      },
+      {
+        "no": 34,
+        "answer": "O",
+        "explanation": "34. O）【精析】名词辨析题。空格位于冠词a 之后，由此判断空格处应填入名词。由空格后的b y 可知，实施者为N P D 组织，结合本句的谓语found,可推断空格处应填入survey\"调查\"。supervision 意为\"监督\"，与句意不符，故排除。"
+      },
+      {
+        "no": 35,
+        "answer": "M",
+        "explanation": "35. M ）【精析】动词辨析题。空格位于宾语从句中，空格前后均为名词词组，由此推断此处应填入动词作宾语从句的谓语。由本段第一句可知，便携快捷的早餐会激励更多人吃早饭。由此推断，以前应该有很多美国人不吃早饭，因此空格处应填入skip\"不做（本来应做的事）\"。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "How Can Girls Win in Math and Science?",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Math is a cumulative subject，unlike say history， which can be learned in discrete units. College algebra（代数）is basically a course in the language of mathematics. Some might say that algebra is the mechanics of mathematics. The examples included at this level are simple, designed to reinforce that the student has learned the \"how\". The next layer of courses teaches how to use this language, or this set of tools, to describe and model the real world. Being able to do this should leave no doubt in the student's mind that they are mathematically competent."
+      },
+      {
+        "label": "B",
+        "text": "For years， feminists have lamented（悲叹）the sory state of girls in math and science.as they lag behind their male peers in test scores and shy away from careers in engineering and technology. Yet perhaps the most frustrating recent development on the topic is that some of the very programs designed to help girls get ahead may be holding them back-or are simply misguided. Take single-sex math and science classes. While they seem like a logical way to give girls a jump-start in these subjects, new research suggests this initiative-championed over the past two decades as a possible solution-may backfire."
+      },
+      {
+        "label": "C",
+        "text": "In a study published last year, psychologist Howard Glasser at Bryn Mawr College examined teacher-student interaction in sex-segregated science classes. As it turned out, teachers behaved differently toward boys and girls in a way that gave boys an advantage in scientific thinking. While boys were encouraged to engage in back-and-forth questioning with the teacher and fellow students, girls had many fewer such experiences. Glasser suggests they didn't learn to argue in the same way as boys, and argument is the key to scientific thinking. Glasser points out that sex-segregated classrooms can construct differences between the sexes by giving them unequal experiences. Unfortunately, such differences can impact kids'choices about future courses and careers. It's worth noting that the girls and boys in these science classes had similar grades, which masked the uneven dynamic. It was only when researchers reviewed videotapes of the lessons that they got a deeper analysis of what was actually going on, and what the kids were really learning."
+      },
+      {
+        "label": "D",
+        "text": "Glasser's research got a boost last September when the journal Science published a scathing（严厉的）report on the larger issue of single-sex education, titled\"The Pseudoscience of Single-Sex Schooling\".In the article, eight leading psychologists and neuroscientists debunked（揭穿⋯⋯的真相）research supporting single-sex education， and argued that sex segregation\"increases gender stereotyping and legitimizes institutional sexism\"."
+      },
+      {
+        "label": "E",
+        "text": "Another misguided-or, mistimed-effort to improve girls'performance is the\"you can do it\"messaging directed toward girls in middle schoo, the period when their scores start lagging. New research shows that even when preteen girls say they believe this message,\"stereotype threat\"-when negative cultural stereotypes affect a group's behavior-has a dampening effect on their actual performance."
+      },
+      {
+        "label": "F",
+        "text": "In a 2009 study, psychologist Pascal Huguet of France's Aix-Marseille University found that middle-school girls scored highest on tests measuring visual-spatial abilities-which are key to succss in engineering, chemistry, medicine, and architecture, fields that promise high-paying, prestigious jobs down the road-when they were led to believe that there were no gender differences on the tasks. Not surprisingly, when they were told that boys do better on these tasks, they did poorly. But curiously, when they were given no information, allowing cultural stereotypes to operate, they also did poorly. The stereotypes were already firmly established. The authors discovered:By middle school it's too little, too late."
+      },
+      {
+        "label": "G",
+        "text": "To disarm stereotypes, we must actively arm girls against them-starting at a very young age. By first or second grade, both girls and boys have the notion that math is a \"boy thing\". But a 201l study by psychologist Anthony Greenwald of the University of Washington found that there's a window of opportunity during these early years in which, while girls do see math largely as a male preserve, they haven't yet made the connection that\"because I am a girl, math is not for me\". During this short period, girls are relatively open to the idea that they can enjoy and do well at math."
+      },
+      {
+        "label": "H",
+        "text": "One strategy? Researchers suggest we take gender out of the equation in teaching about occupations. Rather than saying\"girls can be scientists\", we should talk about what scientists do. For example, kids may be especially interested to know that scientists study how the world around them really works. Psychologists Rebecca Bigler of the University of Texas at Austin and Lynn Liben at Penn State say that when girls are encouraged to think this way, they're much more likely to retain what they're taught than they would be if they were just given the generic \"girls can do science\" message."
+      },
+      {
+        "label": "I",
+        "text": "Finally, while women teachers can lead the way for girls in math and science, acting as role models, parents should be on the lookout for teachers' math anxiety.A 2010 study of first-and second-graders led by psychologist Sian L. Beilock at the University of Chicago found that girls may learn to fear math from their earliest instructors-and that female elementary-school teachers who lack confidence in their own math skills could be passing their anxiety along to their students. The more anxious teachers were about their own skills, the more likely their female students were to agree that\"boys are good at math and girls are good at reading\". And according to Beilock, elementary-education majors at the college level have the highest math anxiety level of any major, and may be unwittingly passing along a virus of underachievement to girls."
+      },
+      {
+        "label": "J",
+        "text": "Parents can\"vaccinate\"girls against their teachers'math anxiety, according to new research. But there may be a silver lining to this story for parents. Even if your daughter has a teacher with high math anxiety, it's not inevitable that she's going to experience problems with math-it turns out that parents(or others)can\"vaccinate\" girls against their teachers'qualms（疑虑）. Beilock found that teachers'anxiety alone didn't do the damage. If girls already had a belief that\"girls aren't good at math\", their achievement suffered. But the girls who didn't buy into that stereotype, who thought, of course I can be good at math, didn't tumble into an achievement gulf."
+      },
+      {
+        "label": "K",
+        "text": "Now that we have reason to believe that gender stereotyping starts much earlier than previously thought, we also need to accept that countering it requires more sophisticated approaches than those we now use. If girls continue to lag behind in math areas, our future cconomy and competitiveness could suffer. It's critical that we start our efforts in the primary grades and look beyond the obvious to succeed. If we look \"under the hood\"at what's really going on with girls, instead of just skimming the surface, we can provide more than mere cosmetic solutions."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Dissimilar to history, math should be learned through sequential lessons.",
+        "answer": "A",
+        "explanation": "同义转述题。定位句指出，数学是一门需要不断积累的学科，不像历史，可以以单元的形式分开学习。题干中的dissimilar和sequential分别是对定位句中unlike和cumulative的同义转述，故答案为A ）。"
+      },
+      {
+        "no": 37,
+        "statement": "It's better to help girls get rid of gender stereotypes before they think they cannot be good at math as girls.",
+        "answer": "G",
+        "explanation": "细节推断题。定位段第一句指出，要帮助女生摆脱性别成见，必须从她们年幼时就开始;第三句也提到,在早期的这几年,女生并没有建立\"因为我是女生，数学不适合我\"这样的关联。题干由这两句推断得来，故答案为G ）。"
+      },
+      {
+        "no": 38,
+        "statement": "New research suggests that single-sex math and science classes may have negative effects which are opposite to the intended purpose on girls.",
+        "answer": "B",
+        "explanation": "同义转述题。定位句指出，新研究发现，男女生分开上数学课和科学课这种在过去20年中一直被认为可行的办法有可能造成事与愿违的结果。题干中的 single-sex math and science classes 即定位句中的 th e y ,题干中的 are opposite to the intended purpose是对定位句中的backfire的同义转述，故答案为B ）。"
+      },
+      {
+        "no": 39,
+        "statement": "Rather than talking about gender differences in teaching about occupations, researchers suggest that we encourage kids to think what scientists do.",
+        "answer": "H",
+        "explanation": "同义转述题。定位句指出，在进行职业教育时,我们应该讨论科学家做什么样的事情,而不说\"女生可以当科学家\"。题干中的rather than talking about gender differences 是对定位句中 take gender out of the equation的同义转述，故答案为H ）。"
+      },
+      {
+        "no": 40,
+        "statement": "In sex-segregated science classes, girls are offered few opportunities to engage in argument which is crucial to scientific thinking.",
+        "answer": "C",
+        "explanation": "同义转述题。由第四句可知，格拉瑟认为辩论是科学思维的关键，而女生没有学会像男生那样辩论。再由第三句可知，这是因为在课堂上老师鼓励男生反复质疑老师,而女生较少有这样的经历。题干中的 girls are offered few opportunities 是对定位句中girls had many fewer such experiences 的同义转述，crucial to scientific thinking 是对定位句中 the key to scientific thinking的同义转述，故答案为C ）。"
+      },
+      {
+        "no": 41,
+        "statement": "Though women teachers are likely to guide the way for girls in math and science classes as role models, parents should pay attention to teachers'math anxiety.",
+        "answer": "I",
+        "explanation": "同义转述题。定位句指出，女教师能作为榜样在数学和科学课堂上引导女生,家长也应该注意教师是否有数学焦虑问题。题干中的pay attention to 是对定位句中be on the lookout fo r 的同义转述，故答案为D 。"
+      },
+      {
+        "no": 42,
+        "statement": "Sex-segregated education increases sex stereotyping and makes sexism seem acceptable.",
+        "answer": "D",
+        "explanation": "同义转述题。由定位句可知，由八位著名心理学家和神经学家进行的研究表明，男女分开教育加深了性别成见，而且使已形成风气的性别歧视显得正当。题干中的sex stereotyping是对定位句中gender stereotyping的同义转述，题干中的makes sexism seem acceptable 是对定位句中 legitimizes institutional sexism的同义转述，故答案为D）。"
+      },
+      {
+        "no": 43,
+        "statement": "According to Beilock, at the college level, elementary-education majors have the highest math anxiety level among all majors.",
+        "answer": "I",
+        "explanation": "同义转述题。由定位句可知，贝洛克认为，大学层次的所有专业学生中，基础教育专业学生的数学焦虑水平最高。题干与定位句意思一致，故答案为I）。"
+      },
+      {
+        "no": 44,
+        "statement": "Stereotype threat restrains girls from performing well in real situations.",
+        "answer": "E",
+        "explanation": "同义转述题。定位句后半句指出，性别成见威胁会影响女生在实际情形下的表现。题干中的\"restrains... from\"对应定位句中的 has a dampening effect o n , 题干中的 performing well in real situations 对应定位句中的 their actual performance, 故答案为E）。"
+      },
+      {
+        "no": 45,
+        "statement": "Instead of using the current approaches, fighting against gender stereotyping needs to use more sophisticated approaches.",
+        "answer": "K",
+        "explanation": "同义转述题。定位句后半句指出，反对性别成见需要用比现行方法更加复杂的方法。题干中的44 instead of using the current approaches. .. more sophisticated approaches\" 是对定位句 中 more sophisticated approaches than those we now use 的同义转述，题干中的needs是对定位句中requires的同义转述，故答案为K）。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "The Alzheimer's Association and the National Alliance for Caregiving estimate that men make up nearly 40 percent of family care providers now, up from 19 percent in a study conducted by the Alzheimer's Association a decade ago. About 17 million men are caring for an adult. Women still provide the bulk of family care, especially intimate tasks like bathing and dressing. Many complain that their brothers are treated like heroes just for showing up. But with smaller families and more women working full-time, many men have no choice but to take on roles that would have been alien to their fathers.\nOften they are overshadowed by their female counterparts and faced with employers, friends, support organizations and even parents who view caregiving as an essentially female role. Male caregivers are more likely to say they feel unprepared for the role and become socially isolated, and less likely to ask for help.\"Isolation affects women as well, but men tend to have fewer lifeline. They are less likely to have friends going through similar experiences, and depend more on their jobs for daily human contact.\"Dr.Donna Wagner, the director of gerontology （老年学）at Towson University and one of the few researchers who has studied sons as caregivers，said.\nIn past generations, men might have pointed to their accomplishments as breadwinners or fathers. Now, some men say they worry about the conflict between caring for their parents and these other roles. In a study at three Fortune 500 companies,Dr.Donna Wagner found that men were less likely to use employee-assistance programs for caregivers because they feared it would be held against them.\"Even though the company has endorsed the program. your supervisors may have a different opinion,\"Dr. Wagner said. Matt Kassin,51, worked for a large company with very generous benefits, and his employer had been understanding. But he was reluctant to talk about his caregiving because he thought\"when they hire a male, they expect him to be 100 percent focused.\"And he didn't want to appear to be someone who had distractions that detracted（破坏）from performance.\nFor many men, the new role means giving up their self-image as experts, said Louis Colbert, director of the office of services for the aging in Delaware County,Pa.,who has shared care of his 84-year-old mother with his siblings since her Alzheimer's made it necessary. Once a year, Mr.Colbert organizes a get-together for male caregivers. The concerns they raise, he said, are different from those of women in support groups.\"Very clearly, they said they wanted their roles as caregivers validated, because in our society, as a whole, men as caregivers have been invisible,\" he said.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "What can we know about men according to the Alzheimer's Association and the National Alliance for Caregiving?",
+          "options": {
+            "A": "More men are playing the leading role in caring for elderly parents.",
+            "B": "Men count on their wives to take care of their parents.",
+            "C": "Men undertake all family care, including washing and cooking.",
+            "D": "Men tend to be viewed as heroes for caring for their parents."
+          },
+          "answer": "A",
+          "explanation": "推理判断题。根据定位句可知，男性家庭护理者从十年前的19%增加到了现在的近40%。由此可以推断,更多的男性正在参与到家庭护理的行列之中，因此答案为A）。"
+        },
+        {
+          "no": 47,
+          "stem": "Why do men tend to feel more stressed and socially isolated according to Donna Wagner?",
+          "options": {
+            "A": "Because they feel overwhelmed by the pressure from their parents.",
+            "B": "Because they face the competition from their female counterparts.",
+            "C": "Because they find few people to talk and share their experiences with.",
+            "D": "Because they are psychologically unprepared for the role."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。定位句指出，男性很少有与自己经历类似的朋友，人际交往也只限于工作场所。由此可以推断，他们有被隔离的感觉主要是因为他们几乎找不到可以与他们交流、分享经历的人，因此答案为C）。"
+        },
+        {
+          "no": 48,
+          "stem": "In Donna Wagner's study, the solution to the conflict between caring for parents and other social roles is to_____.",
+          "options": {
+            "A": "take advantage of employee-assistance programs",
+            "B": "make adjustments both physically and emotionally",
+            "C": "spend more time with their parents and children",
+            "D": "involve themselves in social activities"
+          },
+          "answer": "A",
+          "explanation": "推理判断题。定位句指出，唐娜• 瓦格纳博土通过研究发现,男性很少利用员工援助项目，由此推断她的研究中涉及男性利用员工援助项目来解决护理父母和扮演其他社会角色之间矛盾的方法，因此答案为A）。"
+        },
+        {
+          "no": 49,
+          "stem": "Why was Matt Kassin unwilling to talk about his caregiving with his employer?",
+          "options": {
+            "A": "Because the company did not provide support programs.",
+            "B": "Because he was threatened with losing his job.",
+            "C": "Because he felt embarrassed to send his parents to nursing homes.",
+            "D": "Because he feared his boss may think it would distract him from his work."
+          },
+          "answer": "D",
+          "explanation": "推理判断题。根据定位句可知，马特• 卡辛认为公司雇用他是希望他能专心工作，他不希望让别人觉得自己有分心的事情影响他在工作上的表现。因此,答案为D）。"
+        },
+        {
+          "no": 50,
+          "stem": "What might be the concerns of male caregivers according to Louis Colbert?",
+          "options": {
+            "A": "They lack professional knowledge and skills.",
+            "B": "They find it inappropriate for them to do the job.",
+            "C": "Their roles as caregivers is not acknowledged.",
+            "D": "They feel what they do is not enough."
+          },
+          "answer": "C",
+          "explanation": "细节辨认题。定位句指出，路易斯•考伯特发现，男性护理者有不同于女性的担忧，他们希望自己作为护理者的角色能得到认同。因此,答案为C）。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "What if we could read the mind of a terrorist?Researchers at Northwestern University in Chicago say they have taken a step closer to that reality with a test that could uncover evil plans by measuring brain waves.\nIn a study published in the journal Psychophysiology, psychologists John Meixner and Peter Rosenfeld used electrodes（电极）to measure the brain waves of 29 undergraduates who had been told to mock-plan either a terrorist bombing in Houston in July, or a vacation in a different city in a different month. The researchers then presented the students with the names of various cities, methods of terrorist attack and dates. As they did so, they scanned the subjects'brains. They watched for a particular brainwave-dubbed the P300, because it fires every 300 milliseconds-which signals recognition of something familiar.\n\"The P300's amplitude（振幅）is very large when you see an object that is rare and personally meaningful to you，\" Meixner says. \"So the amplitude of P300 was large when we presented the word 'Houston', the city where the attack was planned. In total we were able to identify 10 out of 12'terrorists\".The investigators also correctly matched 20 out of 30 crime-related details, such as types of explosives and specific sites and dates.\nThe P300's potential as a method for confirming concealed information was first recognized in the 1980s. But while it has long been touted as a possible substitute for the polygraph test, it has yet not been used by law enforcement anywhere in the world. One of the reasons is that it becomes difficult to use if investigators do not know the information they are trying to confirm. For instance, in Meixner and Rosenfeld's study, the researchers would have struggled had they not known that the city in which the attack was planned was Houston, since it would be only by luck or guesswork they would have included it in the sample list of names.\nWhat's more, the P300 is vulnerable to what scientists call \"confounding factors\". For instance, if the mock-terrorists in the study were raised in Houston. which was also the location of the attack, the researchers would not know for sure what was causing the P300 spike.\nBut Meixner and Rosenfeld say that despite these shortfalls, the technology holds more potential than the polygraph. The polygraph measures responses like respiration and sweating, which can certainly be triggered by a lie, but can also result from any high-stress situation-including the mere experience of being interrogated by a police officer. While there is nothing that can correct this problem with polygraphs,P300s can at least be made more accurate by increasing the number of details you show a suspect.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "What can we learn about the P300 from the research by John Meixner and Peter Rosenfeld?",
+          "options": {
+            "A": "It is related to a person's reaction to stimulus.",
+            "B": "It is widely used in polygraph tests.",
+            "C": "It fires when an insignificant stimulus is given.",
+            "D": "It is 100 percent accurate in the laboratory."
+          },
+          "answer": "A",
+          "explanation": "推理判断题。第二段介绍两位心理学家通过对2 9 名大学生脑电波的扫描确认了很多犯罪细节。由定位句可知，通过观察P300这种脑电波，他们发现受试者认出了某种熟悉的东西。由此推断，P300是人脑对外界刺激的一种反应。因此,答案为A )。"
+        },
+        {
+          "no": 52,
+          "stem": "Why has the P300 not been used by law enforcement in even one country?",
+          "options": {
+            "A": "Because it has not proved to be a reliable way of getting information.",
+            "B": "Because information to be confirmed should be exact.",
+            "C": "Because suspects'relatives need to be involved in the process.",
+            "D": "Because the technology is too sophisticated to be put into practice."
+          },
+          "answer": "B",
+          "explanation": "细节辨认题。定位句提到，世界上还没有哪个国家把P300作为正式的执法工具，原因之一是如果调查人员不知道他们要努力确认哪些信息,就很难利用这种技术。因此,答案为B )。"
+        },
+        {
+          "no": 53,
+          "stem": "The limitation of the P300's\"confounding factors\"is likely to",
+          "options": {
+            "A": "hide the truth",
+            "B": "present details of a study",
+            "C": "offer concealed information",
+            "D": "affect the results of a study"
+          },
+          "answer": "D",
+          "explanation": "推理判断题。解答本题的关键在于理解定位句中的\"is vulnerable to ... \"的意思。定位句意思是, P300很容易受被科学家称为\"混淆因素\"的影响。由此推断,P300的局限性会对研究结果产生影响，因此答案为D )。"
+        },
+        {
+          "no": 54,
+          "stem": "How can the P300 be made more accurate?",
+          "options": {
+            "A": "By measuring responses like respiration and sweating.",
+            "B": "By triggering a lie or getting rid of any high-stress situation.",
+            "C": "By eliminating the interrogation of the police.",
+            "D": "By presenting more details to a suspect."
+          },
+          "answer": "D",
+          "explanation": "细节辨认题。由定位句可知，提高P300准确性的一个方法是增加出示给嫌疑人的细节的数量。D)是对定位句的同义转述，故为答案。"
+        },
+        {
+          "no": 55,
+          "stem": "What would be the best title for the passage?",
+          "options": {
+            "A": "Advantages of the P300 Over a Polygraph Test",
+            "B": "Application of the P300 in Anti-terrorism",
+            "C": "Fighting Crime by Reading Minds",
+            "D": "Merits and Demerits of the P300"
+          },
+          "answer": "C",
+          "explanation": "主旨大意题。本文第一段统领全文，引出通过解读恐怖分子的想法打击犯罪这一主题。接下来的几段提出P300这一研究内容，并分析了其局限性、 发展潜力及改进方法。由此可见本文题目应该为C )。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "北京的胡同大多形成于13世纪的元朝，至今已有几百年的历史。北京胡同的走向多为正东正西，宽度一般不超过九米。胡同文化是一种封闭的文化。住在胡同里的居民安土重迁，不大愿意搬家。胡同里有一住几十年的，甚至有住了几辈子的。胡同里的房屋大多很旧了，，旧房檀（purlin），断砖墙。下雨天常是外面大下，屋里小下。一到下大雨，总可以听到房塌的声音，那是胡同里的房子。但人们舍不得\"挪窝儿\"，因为\"破家值万贯\"。",
+    "reference": "Beijing hutongs, mostly originating from the Yuan dynasty in the 13th century, date back hundreds of years. Most of the Beijing hutongs run due east and west with their width being no more than nine meters. Hutong culture is a kind of exclusive culture. The residents are so attached to their hutongs that they are unwilling to move out. Some of them have been living in the hutongs for several decades, and some even for a few generations. Most houses in the hutongs are very archaic, with old house purlins and broken brick walls. The roof leaks whenever it rains. When it rains heavily, people can always hear the sound of houses collapsing in hutongs. But people are reluctant to move, because a home of our own is priceless."
+  }
+}

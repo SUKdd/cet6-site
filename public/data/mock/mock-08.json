@@ -1,0 +1,615 @@
+{
+  "id": "mock-08",
+  "kind": "mock",
+  "title": "新东方模拟卷08",
+  "audio": "audio/CET6_模拟卷08_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay to express your views on the phenomenon of keeping pets in dormitories. You should wite at least 150 words but no more than 200 Words.",
+    "model": "参考范文\nPets Should Not Be Kept in Donnitories\nIt is frequently reported that some college students keep pets phenomenon vary from person to person. Some people think it's not unacceptable. As for me, I support the latter.\nFirst of all, keeping pets might imperil our health because pets may to serious diseases. What's worse, some pets such as cats may attack people Secondly, there is no doubt that it consumes a lot of time and money forbidden to keep pets in most colleges. On balance, we should obey study.\nTo conclude, it is inappropriate for students to keep pets in dormitories. something for the stray cats or dogs which are very easy to find on campus.",
+    "analysis": "in their dormitories. Attitudes toward this a big deal, while others maintain that's\ncarry some potential bacteria which can lead although they are docile most of the time. for the keeper to raise a pet. Thirdly, it is the regulations and pay more attention to our\nIf you are an animal lover, you can do"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "He has opened a new account.",
+        "B": "Something's wrong with his account.",
+        "C": "He began to pay back a car loan.",
+        "D": "He had to deal with a financial crisis."
+      },
+      "answer": "B"
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "The bank is providing more favorable incentives.",
+        "B": "The bank is collecting more fees than he expected.",
+        "C": "He receives a bank statement every month.",
+        "D": "He can pay bills by credit cards without additional fees."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the woman explain about the bank's fees to the man?\n【原文定位】Do you ATM card to make a purchase? fees for all those things and after those fees were than you thought."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "By getting a direct deposit for his salary.",
+        "B": "By having a new checking account.",
+        "C": "By getting a check for his salary.",
+        "D": "By using the ATM to make a purchase."
+      },
+      "answer": "A",
+      "explanation": "【题干】How can the man avoid getting charged a fee?\n【原文定位】W： If it's like my checking account, you can avoid that by also know that you get charged every time you use your M： I don't know that! It is all rather unbelievable."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "He has many credit cards.",
+        "B": "He didn't consult the woman before.",
+        "C": "He pays more attention to the accounts.",
+        "D": "He pays little attention to the terms."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why doesn't the man know these fees the woman refers to?\n【原文定位】W： They count on you not reading the terms and conditions M： I've had it! I'm moving banks."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "The building with the log shape.",
+        "B": "Traditional log cabins.",
+        "C": "Senior homes with logs.",
+        "D": "The blocking beams and walls."
+      },
+      "answer": "B",
+      "explanation": "【题干】What did the log structures refer to originally?\n【原文定位】W： Actually, log structures are no longer just the simple cabin. Some senior homes now incorporate natural round M： People seem to think that the round logs give their homes W： Yes, and even people who want to build a traditional log that fit together like pieces of puzzle."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "In a river valley of Europe.",
+        "B": "Along the Delaware River Valley.",
+        "C": "In a remote area.",
+        "D": "In some European counties."
+      },
+      "answer": "B",
+      "explanation": "【题干】Where did the log cabins appear first?\n【原文定位】Log cabins were first built European immigrants who settled there brought centuries M： In that heavily wooded area logs were the material in W： Log cabins were the most popular in the early 1800s with answer to the pioneers, need for a sale and sliding boards M： Actually, these log buildings can meet the demands of different W ：Well, the log buildings that have probably most influence of wealthy New Yorkers. These country houses which were the modern style."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "The shape of log homes was suitable for them.",
+        "B": "They had easy access to logs in that area.",
+        "C": "They wanted to change the European traditions.",
+        "D": "The way of building a house with logs was easy."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why did the early immigrants build houses with logs in Delaware?\n【原文定位】Log cabins were first built European immigrants who settled there brought centuries M： In that heavily wooded area logs were the material in W： Log cabins were the most popular in the early 1800s with answer to the pioneers, need for a sale and sliding boards M： Actually, these log buildings can meet the demands of different W ：Well, the log buildings that have probably most influence of wealthy New Yorkers. These country houses which were the modern style."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Look at the slides of modern log houses.",
+        "B": "See some pictures of mountain retreats.",
+        "C": "Listen to the presentation of a New Yorker.",
+        "D": "Take a trip to the Delaware River Valley."
+      },
+      "answer": "A",
+      "explanation": "【题干】What are the two speakers going to do next?\n【原文定位】M： Before showing us some slides of modern log houses, would the subject? W ：Of course I would like to."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Stop to buy an umbrella.",
+        "B": "Run quickly than usual.",
+        "C": "Seek shelter from the rain.",
+        "D": "Walk at normal speed."
+      },
+      "answer": "D"
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "Running gets a person wetter while raining.",
+        "B": "Running fast keeps a person totally dry while raining.",
+        "C": "Running has a little impact on keeping people dry while raining.",
+        "D": "Running cannot protect people from getting wet while raining."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we infer from the test in 1987?\n【原文定位】The is short enough, running gets a person less wet than That is to say, running isn't worth the effort. Perhaps Climatic Data Center recently."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "The researchers made a wrong calculation of the average walking pace.",
+        "B": "The researchers ignored the distance running in the rain.",
+        "C": "The researchers overestimated the psychological effects.",
+        "D": "The researchers didn't use advanced technology to analyze data."
+      },
+      "answer": "A",
+      "explanation": "【题干】What's the limitation of previous experiments according to the two American scientists?\n【原文定位】They thought So, they did a much more careful experiment than any of really matters to the results of the experiment. They of their bodies from rain, but exposing the back."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Running when caught in a storm.",
+        "B": "Sheltering from the rain under a tree.",
+        "C": "Taking an umbrella with you.",
+        "D": "Walking in the rain rather than running."
+      },
+      "answer": "C",
+      "explanation": "【题干】What's the best way to avoid being wet?\n【原文定位】The bottom But do remember to take an umbrella with you! same, no matter you nm or walk."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "It still can be used.",
+        "B": "It will break down.",
+        "C": "It should be thrown away.",
+        "D": "It will become bent."
+      },
+      "answer": "A",
+      "explanation": "【题干】What will happen if the multifunction gift card falls into water?\n【原文定位】You could bend 男式游泳裤)when you went for a swim and it would still go-anywhere gift card. It's called cash."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "The gift card' validity time is short.",
+        "B": "The gift card has a few chances to use.",
+        "C": "Shoppers have to pay gift card fees.",
+        "D": "The gift card lacks protective measures."
+      },
+      "answer": "C",
+      "explanation": "【题干】What's the reason for Congress interfering in the gift card issue?\n【原文定位】There's been a big trouble about them. And a sizable chunk of gift card value- estimates range issues that come with cash."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "They have overwhelming advantages.",
+        "B": "They are sold at very low prices.",
+        "C": "They are the symbol of people's status.",
+        "D": "They meet customers'psychological needs."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why are the gift cards so popular among consumers?\n【原文定位】The answer is a combination of consumer psychology giving cash as silly, and retailers have taken advantage of that They have a different problem. You5re committed to use the card survey finds that shoppers expect to spend a bit less on holiday gift 13."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "The factors that affect our decision-making.",
+        "B": "Some ways to develop our skills and talents.",
+        "C": "Some guidelines on hunting part-time jobs.",
+        "D": "The advice on how to be versatile."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the speaker mainly talk about?\n【原文定位】Each develop them and propel ourselves into positions of influence. First, develop your critical decision-making skills."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "It is a trait we are born with.",
+        "B": "It is the key to success.",
+        "C": "It is a skill that can be learned.",
+        "D": "It helps with reasoning ability."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does the speaker say about decisiveness?\n【原文定位】Decisiveness is not a trait we're bom with-it's a skill of critical decision-making to spot weak links in your reasoning something or someone. While we can't control outcomes, we Second, learn to make a solid argument."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "It will make you analyze others'arguments better.",
+        "B": "It will help you have better conversations.",
+        "C": "It will inspire you to new viewpoints.",
+        "D": "It will increase your influence on others'choices."
+      },
+      "answer": "D",
+      "explanation": "【题干】How will your ability to think critically help you?\n【原文定位】You'll find that arguments will dramatically increase your influence on their Third, become a storyteller. Storytelling has been a premier ( 首要的) tool in influencing stories for strategic purposes."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "A strategic narrative with digits.",
+        "B": "Large numbers and figures.",
+        "C": "Pictures and photos.",
+        "D": "Diagrams and charts."
+      },
+      "answer": "A",
+      "explanation": "【题干】What will deliver the message better and more memorably?\n【原文定位】Influencers tell to teaching, to reducing resistance and changing minds, powerful than the mere recitation of complex financial or it comes to showing their relationship to any issue, large or small, a strategic narrative wrapped around the digits anything else. After you master the data, ask yourself ： Is there a way examples that will help me make my point in a way others can 19."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "Parents never ask their children for advice.",
+        "B": "Parents always give their children constructive advice.",
+        "C": "Most teenagers seldom follow their parents'advice.",
+        "D": "Most teenagers have got good advice from their parents."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can be learned about teenagers and their parents?\n【原文定位】In most cases, teenogeis rarely grown, say that even when teenagers seem to be in a penetrate, parents should still keep on offering their that even in the absence of acknowledgement, let in the long run. tone and mode of delivery."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "Being too repetitive and critical.",
+        "B": "Being too frequent and compulsive.",
+        "C": "Being too harsh and forcible.",
+        "D": "Being too subjective and overwhelming."
+      },
+      "answer": "A",
+      "explanation": "【题干】What makes advice be transformed into nagging?\n【原文定位】Advice transformed into nagging than constructive in tone, sometimes condescending (居高临下的)， advice without an invitation for feedback or response such as The teenager-parent context is a somewhat special one, but and personal lives. If you think about your friends and associates, much advice, including on subjects where their expertise is doubtful, condescending."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "Workmates seldom give advice.",
+        "B": "We don't have good opportunities.",
+        "C": "We believe in ourselves more than others.",
+        "D": "We are afraid to suffer embarrassment."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why is it not instinctive for us to ask for advice?\n【原文定位】It is not instinctive involved, and potential embarrassment, especially in the workplace. learning opportunities and we are afraid to ask advice from those 20."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "They are more important than professional skills.",
+        "B": "They improve your personal relationship.",
+        "C": "They make you invaluable to employers.",
+        "D": "They help little in the technology area."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can be learned about soft skills?\n【原文定位】The humanities include psychology, geography and economics are all social Regardless of the career you choose, certain qualities and are vital to your success in many occupations including problem solving, creativity and innovation, research skills, the ability to learn. You may already have some of these abilities, but you must do that is through liberal arts education."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Get involved in both STEM and liberal arts.",
+        "B": "Major in what they are interested in.",
+        "C": "Learn something that your friends have learned.",
+        "D": "Make some friends with the same interests."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the speaker suggest students do when choosing their majors?\n【原文定位】There is room for both STEM (Science, Technology, of our future workforce. Students should be exposed to both suitable career for everyone."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "It lays a bad foundation for your career life.",
+        "B": "It provides you with different knowledge.",
+        "C": "It allows you to amass professional skills.",
+        "D": "It makes you know more about society."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the speaker say about the advantage of a liberal arts major?\n【原文定位】Choosing a liberal arts major will you through graduate school and your future career, but it their majors? A) arts major?"
+    }
+  ],
+  "cloze": {
+    "passage": "Facebook is cracking down on cryptocurrencies（加密数字货币）by using one of its most powerful tools∶access to its massive advertising megaphone（宣传）. The social networking giant said on Tuesday that it will not __26__ ads for financial products that\"are frequently associated with misleading or deceptive promotional practices,\"specifically __27__ currencies and\"initial coin offerings，\"a fundraising（筹款的）tactic that new cryptocurrencies use to attract fresh investors. \"We want people to continue to discover and learn about new products and services through Facebook ads without fear of __28__ or deception,\"wrote Rob Leatherna product management director at Facebook, in a blog post. The spectacular __29__ in prices last year of bitcoin and many alternative cryptocurrencies has sparked a surge of interest among investors and companies of all kinds. The rampancy has led to schemes that, in some case, promise triple-digit returns and have __30__ the investigation of the Securities and Exchange Commission(SEC).\"Market professionals, especall gatekeepers, need to act __31__ and hold themselves to high standards,\"SEC Chairman Jay Clayton said in recent speech.\"To be frank, from what I have seen recently, __32__ in the initial coin offering space, they can do better.\" Facebook provided a number of examples t illustrate its new policy, such as ad __33__ that advises users to convert their retirement funds into bitcoin or promotions for\"no-risk\"cryptocurrencies. The announcement comes weeks after Facebook chief executive Mark Zuckerberg acknowledged the potential of cryptocurrencies to __34__power away from\"centralized systems.\"\"They come with the risk of being harder to control,\"Zuckerberg said in a Facebook post.\"I'm interested to go deeper and study the positive and negative aspects of these technologies, and how best to use them in our __35__",
+    "bank": {
+      "A": "attracted",
+      "F": "eliminate",
+      "K": "scams",
+      "B": "authorize",
+      "G": "essential",
+      "L": "services",
+      "C": "capture",
+      "H": "increase",
+      "M": "simultaneously",
+      "D": "copy",
+      "I": "particularly",
+      "N": "strategy",
+      "E": "display",
+      "J": "responsibly",
+      "O": "virtual"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "E",
+        "explanation": "26. E）【精析】动词辨析题。由结构will not do sth.结构可知，空格处应填入动词原形。根据首句可知，脸书正在利用广告宣传手段严厉打击加密数字货币。本句进一步解释,它不会为经常做具有误导性或欺骗性促销活动的金融产品做广告。结合备选动词原形可以推断出，display\" 展示\"符合题意，故为答案。"
+      },
+      {
+        "no": 27,
+        "answer": "O",
+        "explanation": "27. O）【精析】形容词辨析题。由空格后名词currencies可推知，空格处应填入形容词作定语。currencies后 的and表示并列 关系，initial coin offerings\"首次代币发行\"使用的是虚拟货币，故and之前的短语 currencies应与其意思相近。结合备选项可以推断出，virtual \"虚拟的\"符合题意，故为答案。"
+      },
+      {
+        "no": 28,
+        "answer": "K",
+        "explanation": "28. K）【精析】名词辨析题。分析句子结构可知，空格前为介词o f,空格处需填入名词，与without fear o f构成短语，作状语。空格后o r表示并列关系,deception意思是\"欺骗\"，空格处语义应与其相似，应为贬义。结合备选项可以推断出，scams\" 骗局,诡计\"符合题意，故为答案。"
+      },
+      {
+        "no": 29,
+        "answer": "H",
+        "explanation": "29. H）【精析】名词辨析题。分析句子结构可知，空格处所在短语作句子主语，形容词spectacular修饰主语中心词，所以空格处应填入名词。根据句意可知，各类投资者和投资公司对bitcoin\"比特币\"和许多其他的加密数字货币的兴趣激增，由此可以推断出这种现象的原因是数字货币价格上涨。结合备选项,increase\"增加，增多\"符合题意，故为答案。"
+      },
+      {
+        "no": 30,
+        "answer": "A",
+        "explanation": "30. A）【精析】动词辨析题。分析句子结构可知，that 引导的定语从句中，第一个谓语动词为promise,第二个谓语动词用了现在完成时结构，因此空格处应填入动词的过去分词形式。根据句意可知，比特币等数字货币的过分繁荣已经导致高回报骗局的出现,这必然会引起美国证券交易委员会的关注和调查。结合备选项可以推断出，attracted\"吸弓|\"符合题意，故为答案。考生需要注意的是，本句中的schemes并不是\"计划，规划\"的意思，而是\"阴谋,诡计\"。"
+      },
+      {
+        "no": 31,
+        "answer": "J",
+        "explanation": "31. J ）【精析】副词辨析题。空格所在句子中主干成分完整,空格前a c t为动词，空格处应填入副词。根据前文可知，虚拟数字货币存在隐患。本句中美国证券交易委员会主席杰伊• 克莱顿在演讲中提出改进要求：市场专业人员做事要，对自己坚持高标准。结合备选项可以推断出，responsibly \"可靠地，可以信赖地\"符合题意，故为答案。"
+      },
+      {
+        "no": 32,
+        "answer": "I",
+        "explanation": "32. I）【精析】副词辨析题。分析句子结构可知，空格所在的句子是对上一句的承接，空格前面是逗号，后面是介词短语,空格处可填入副词。根据句意可知，杰伊• 克莱顿在上一句表明市场专业人员做事要有责任心，对他们自己坚持高标准。这里进一步地表明他的所见所感: 在代币方面，他们可以做得更好。结合备选项可以推断出,particularly\"特别，尤其\"符合题意，故为答案。"
+      },
+      {
+        "no": 33,
+        "answer": "D",
+        "explanation": "33. D）【精析】名词辨析题。分析句子结构可知，空格处是举例内容，后面接定语从句对其进一步解释,o r后面的promotions与其并列，空格处应填人名词。根据句意可知，脸书提供许多例子来说明它的新政策，这些例子包括建议用户将退休金投资比特币的广告 或\"无风险\"的加密数字货币的促销活动。结合备选项可以推断出，copy\"稿件\"符合题意，故为答案。ad co p y即\"广告文案\"。"
+      },
+      {
+        "no": 34,
+        "answer": "C",
+        "explanation": "34. C）【精析】动词辨析题。分析句子结构可知，to 与空格处一起构成不定式结构，作potential的定语，空格处应填入动词原形。根据句意可知，这里是脸书首席执行官马克• 扎克伯格对加密数字货币的看法，他认为加密数字货币有可能从\"集中性的体制\"权力。结合备选项可以推断出，capture \"夺取，夺得\"符合题意，故为答案。"
+      },
+      {
+        "no": 35,
+        "answer": "L",
+        "explanation": "35. L）【精析】名词辨析题。空格前是形容词性物主代词o u r,因此空格处应填入名词。根据句意可知，扎克伯格提到加密数字货币存在难以控制的风险，以后会深入研究它们的利弊，使之更好地应用于我们的。结合备选项可以推断出,services\"服务\"符合题意，故为答案。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Your weight affects how long you live-but it's extremely complicated",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "We often think about weight loss in the short term, hoping to drop 5 pounds in time for vacation or 10 in time for a wedding. Of course, this kind of yo-yo dieting isn't the greatest for our health. If you're going to ask how much you should weigh, you want to think long term-what weight will keep you healthy?"
+      },
+      {
+        "label": "B",
+        "text": "This question has been at the forefront of researchers'minds for a while, and for good reason. Global obesity rates are high and steadily increasing, with 1.3 billion adults considered overweight and 600 million in the weight range categorized as obese."
+      },
+      {
+        "label": "C",
+        "text": "While it's true that muscle weighs more than fat, most people who are carrying around a few extra pounds are doing so in the form of adipose（脂肪的）tissue. Unlike bone and muscle，fat cells can generate inflammation（炎症），allowing us to heal infections and protect our bodies from further damage. But having too many fat cells causes our bodies to release inflammatory proteins all the time. Many studies indicate this can increase our risk of developing cancer."
+      },
+      {
+        "label": "D",
+        "text": "Carrying around extra fat cells also affects other physiological pathways, many of which--high blood pressure, hyperglycemia（高血糖症），and high cholesterol，for example-can lead to potentially fatal heart problems."
+      },
+      {
+        "label": "E",
+        "text": "We all need some amount of body fat. So how much is too much? Using BMI(body mass index, the body mass divided by the square of the body height) and rates of overall mortality, scientists studying this question initially came to a surprising conclusion;On a population level, the relationship between BMI and mortality formed a U-shaped curve, in which the lowest point(the one where mortality was at its lowest) was actually at a BMI range considered nearly overweight （about 24.5，when 25 is overweight）.Bring on all the healthy fats and carbs（含碳水化合物的食物）."
+      },
+      {
+        "label": "F",
+        "text": "But some scientists-including Andrew Stokes, a chronic disease and global health researcher at Boston University-challenged those conclusions. Instead of a U-shaped curve, his group's follow-up studies saw the risk of mortality increase with higher BMIs. The lowest risk category, he says, is somewhere in the low-normal weight range, and risk increases pretty consistently as BMI goes up."
+      },
+      {
+        "label": "G",
+        "text": "The earlier studies failed to account for two important factors, according to Stokes.\"The normal weight category used in most of the studies combines low-risk, stable weight people with high-risk individuals who have lost weight,\"he says. If a study subject spends most of his life obese and then loses weight, he might accumulate years of negative health effects. Notall of those risks disappear with weightlss.\"Much of the research on obesity just uses a snapshot（简要描述）of weight currently，\" says Stokes."
+      },
+      {
+        "label": "H",
+        "text": "Stokes equates this to the way we study smoking. You can't simply compare non-smokers to smokers. Non-smokers include those who have never smoked as well as those who may have smoked for several decades and then quit."
+      },
+      {
+        "label": "I",
+        "text": "And smoking itself is another crucial factor in these BMI studies,Stokes says. Smoking can present a huge bias in estimating risks associated with obesity, because the habit affects body weight through metabolic effects and reduced appetite. By failing to take smoking into account, your analysis may include people who have a low body weight but smoke heavily, upping their chance of an early death. Once those outliers are removed, Stokes and his colleagues argue, the relationship between excess body weight and early mortality is clear."
+      },
+      {
+        "label": "J",
+        "text": "Of course, the range for normal BMI is pretty broad. For example, someone who is5'4\" has a normal BM if they weigh anywhere from 108 pounds to 145 pounds. If we want to know which sliver of the range is actually best. Stokes says, researchers have a lot more work to do."
+      },
+      {
+        "label": "K",
+        "text": "And then there'sthe question of whether BMI is the right metric to use at all BMI is often criticized as a poor indicator of health. Because muscle weighs more than fat, a weightlifter could have a BMI in the overweight range, and that's to say nothing of all the other variations the human form can take. Even two folks with the same BMI and the same amount of actual body fat might face different risks due to their adipose, if one carries more in their belly and the other stores more in their hips. Studies that compare BMI to superior methods like the Dexa scan, a type of X-ray that can determine exactly how much body fat you have and where, show that the potential misclassification is not trivial. But Stokes argues that on a population level,BMI is a pretty good parameter to use. Variations in its accuracy do exist, but it's not so wildly off-base as to be useless when we make generalizations about risks throughout an entire population."
+      },
+      {
+        "label": "L",
+        "text": "But that's the key here:We're talking about average risk. None of this is to say that someone with an ideal BMI is bound to outlive someone who is obese. There are plenty of other factors at play in determining our health, including genetics, exercise, diet, and especially stress. The degree of fat we carry often intertwines with these other characteristics, but it's still only one factor. An individual's health can't be determined by a number on a scale, and one should always talk to a doctor when considering major lifestyle changes."
+      },
+      {
+        "label": "M",
+        "text": "Still, while there's no scientific consensus on what range of normal BMI equates to lowest overall mortality, Stokes hazards a guess for the lower end, perhaps 20 to 22. He also points out that many studies(on rodents and primates, anyway)show calorie restriction can increase longevity. One population he thinks we should study more are those humans who have always had a very low BMI.Ping-ponging your weight around to try to get on the lowest possible end of the healthy threshold is definitely not a good idea, but living your entire life with a BMI on the lower end-maybe even under 20-could decrease risk of diseases like cancer and diabetes. It's an important question, Stokes says, and one that not enough researchers are asking."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "If a person is overweight for long, even though his weight drops later, he may still have potential health problems.",
+        "answer": "G",
+        "explanation": "细节推断题。定位句提到，如果一位研究对象的肥胖状态持续了大半生，后来体重下降了，他体内可能积攒了多年的不良健康影响因素。接下来的一句指出,并非所有这些风险因素都会随着体重的减少而消失。题干是对原文的细节推断，故本题答案为G ）。"
+      },
+      {
+        "no": 37,
+        "statement": "Smoking can bring weight loss through a series of mechanisms, such as losing people's appetite.",
+        "answer": "I",
+        "explanation": "细节归纳题。定位句提到，吸烟会使与肥胖相关的风险评估结果产生一个重大的偏差，因为吸烟这一习惯可以通过新陈代谢作用和降低食欲来影响人的体重。题干中的a series of mechanisms是对定位句中的 metabolic effects and reduced appetite 的概括。通过降低食欲，我们不难看出吸烟对体重的影响为降低人的体重。题干是对定位句的概括及归纳，故本题答案为I）。"
+      },
+      {
+        "no": 38,
+        "statement": "Carrying around a proper number of fat cells can help us to treat infections and contribute to our physical health.",
+        "answer": "C",
+        "explanation": "细节推断题。定位句提到，不像骨头和肌肉，脂肪细胞可以产生炎症反应，帮助我们治愈感染，保护我们的身体免受进一步的损伤。接下来的内容继续说明，有太多的脂肪细胞会使我们的身体一直释放炎症蛋白质，很多研究表明这会增加我们患癌症的风险。由此可见，只有有适当数量的脂肪细胞才对人体有利。题干是对原文的概括及进一步推断，故本题答案为C ）。"
+      },
+      {
+        "no": 39,
+        "statement": "Researchers have to make more efforts to identify the best range for BMI.",
+        "answer": "J",
+        "explanation": "同义转述题。本段首句提到，正常的BMI值范围很广。定位句提到,斯托克斯说如果我们想知道哪一个范围是最好的，研究人员必须付出更多的努力。题干中的 make more efforts 和 the best range for BMI分别对应原文中的have a lot more work to do 和 which sliver of the range is actually best。题干是对原文的同义转述，故本题答案为J）。"
+      },
+      {
+        "no": 40,
+        "statement": "We may as well consider BMI as a good parameter though it's sometimes inaccurate.",
+        "answer": "K",
+        "explanation": "细节归纳题。定位句提到，斯托克斯认为从全体人口层面来说，BMI值可以作为一个很好的指标参数来使用。它的准确性确实存在变化，但当我们在全部人口范围内对风险进行概括，它并不至于被说成根本没有用，这么说太离谱了。定位句表明BMI 值的准确性存在变化，即有时BMI值并不是很准确。题干是对定位句的概括及归纳,故本题答案为K）。"
+      },
+      {
+        "no": 41,
+        "statement": "Those people who have always had a very low BMI need our more research.",
+        "answer": "M",
+        "explanation": "同义转述题。定位句提到，他认为我们应该多研究那些BM I值总是很低的人。题干中的need our more research 是对定位句中 we should study m ore的同义转述,故本题答案为M）"
+      },
+      {
+        "no": 42,
+        "statement": "Our health condition is determined by a mass of factors and obesity is just one of them.",
+        "answer": "L",
+        "explanation": "细节归纳题。定位句提到，有许多其他因素在影响我们身体健康方面起作用，包括遗传、锻炼、饮食,尤其是压力。我们的肥胖程度经常与这些其他因素交织在一起，但是这仍然仅仅是其中的一个因素。简言之，我们的健康状况是由大量的因素决定的，肥胖只是其中之一。题干是对定位句的概括及归纳，故本题答案为L）。"
+      },
+      {
+        "no": 43,
+        "statement": "What weight we should have to keep fit in the long term is a significant question we should think about.",
+        "answer": "A",
+        "explanation": "同义转述题。定位句是一个疑问句：如果你打算问你应该有多重,你要长远思考一下-你体重多少才能保持身体健康呢？题干中的what weight we should have和keep f it 分别对应原文中的how much you should weigh 和 keep you healthy  题干是对定位句的同义转述，故本题答案为A）。"
+      },
+      {
+        "no": 44,
+        "statement": "There are 600 million people who are obese in the world and the proportion is still growing.",
+        "answer": "B",
+        "explanation": "同义转述题。定位句提到，全球肥胖比率很高且仍在稳步增长，有13亿成年人被认为超重,6 亿人口在体重这一范畴上被归类为肥胖。题干中的the proportion和growing分别对应原文中的obesity rates和increasing。题干是对定位句的同义转述，故本题答案为B）。"
+      },
+      {
+        "no": 45,
+        "statement": "Scientists originally knew how much body fat we should have by studying BMI and rates of overall mortality.",
+        "answer": "E",
+        "explanation": "同义转述题。定位句提到，我们所有人都需要T 定数量的体脂，所以有多少才合适呢？科学家们起初通过研究BM1值和总死亡率来寻求答案，并得出了一个惊人的结论。题干中的originally对应原文中的initially,故本题答案为E）。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Using data from a research study that took place in the U.K. which asked families to report on their diets, the team found that vegetarian males were more likely to be depressed than their carnivorous（食肉的）counterparts. The sample included nearly 10,000 men who had a pregnant partner, and everyone identified their dietary preference. Only 350 were reported being vegetarian.\nThe scientists compared how both plant-and meat-eaters fared on the Edinburgh Postnatal Depression Scale, used by U.K.doctors to determine if women are likely to develop postpartum （产后的）depression. The team found that vegetarians were more likely to have scores higher than 10,the minimum threshold of possible depression. They report their findings in the current ssue of the Journal of Affective Disorders.\nThe survey ferreted out some honesty about what exactly the participants meant by\"vegetarian.\"Although the men who said they followed such a diet didn't eat burgers or hot dogs, they did consume nearly as much oily fish and shellish as meat-eaters. And those who identified as vegetarian actually did indulge in red meat: 72 reported some consumption while only 16 of the vegetarians admitted to cheating.\nThe researchers don't assert that being vegetarian causes depression. Instead, they're suggesting a link between plant-based diets and mental health. The primary theory for this link is that vegetarians receive fewer nutrients found in red meat, vitamin B12 specifically, and that could contribute to depressve symptoms. But the study authors believe this new data should spur a randomized controlled trial to further examine the relationship between meat and mood.\nStudies have increasingly shown that nutrition and depression are linked. As researchers noted in a paper, nutritional neuroscience has just begun looking at how nutrition impacts cognition, behavior and emotion. Many patients with mental disorders have deficiencies in certain nutrients, including omega-3 fatty acids and B vitamins. In a small study of patients, doctors found that coupling vitamin B12 supplements with antidepressants significantly decreased symptoms.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "From the data of the research study that took place in the U.K.,we know____.",
+          "options": {
+            "A": "vegetarians account for a small percentage of the respondents",
+            "B": "males get depressed more easily than their pregnant partners",
+            "C": "carnivorous pregnant women are more likely to be depressed",
+            "D": "being a vegetarian does good to one's physical and mental health"
+          },
+          "answer": "A",
+          "explanation": "推理判断题。文章首段通过一项调查研究引出饮食偏好和抑郁的联系。接下来的内容给出一项数据:在近万名调查样本中只有350人是素食主义者。由此可推断,素食主义者在受调查的人中只占一小部分，故答案为A）。"
+        },
+        {
+          "no": 47,
+          "stem": "What can we infer from the findings of the team?",
+          "options": {
+            "A": "People who scored higher than 10 were less depressed.",
+            "B": "The Edinburgh Postnatal Depression Scale needs revising.",
+            "C": "Meat-eaters were likely to score lower than 10 on the scale.",
+            "D": "The scores of all plant-eaters were higher than 10 on the scale."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。定位句明确指出，该研究小组发现,素食主义者在量表中的得分更有可能高于10, 而这是可能出现抑郁症的最低值。由第二段首句可知,这个结论是与肉食主义者相比得出的结论，所以可以推断出肉食主义者在量表中的得分更有可能低于10,故答案为c ）"
+        },
+        {
+          "no": 48,
+          "stem": "Why do researchers suggest associating plant-based diets with mental health?",
+          "options": {
+            "A": "Because many vegetarians become mentally disturbed.",
+            "B": "Because the lack of nutrients in vegetarian diets may lead to depression.",
+            "C": "Because some vegetarians admitted to cheating in the previous experiment.",
+            "D": "Because plant-based diets prove to provide more nutrients for curing depression."
+          },
+          "answer": "B",
+          "explanation": "推理判断题。定位句提到，研究人员建议将以植物为主的饮食与心理健康联系起来。下一句阐明,关于这一联系的主要理论是素食主义者在红肉中获得的营养物质较少，特别是维生素B12,这可能会导致抑郁症状。由此可推断,答案为B）。"
+        },
+        {
+          "no": 49,
+          "stem": "What do we know about patients with mental disorders?",
+          "options": {
+            "A": "They bounced back by taking B vitamins.",
+            "B": "Most of them used to be strict vegetarians.",
+            "C": "They were found to be short of certain nutrients.",
+            "D": "They failed to value the importance of having meat."
+          },
+          "answer": "C",
+          "explanation": "细节辨认题。定位句明确指出，许多精神障碍患者缺乏某些营养素，包括欧米伽3 脂肪酸和B 族维生素。由此可推断,答案为C）。"
+        },
+        {
+          "no": 50,
+          "stem": "What is the main purpose of this passage?",
+          "options": {
+            "A": "To help people have better understanding of vegetarians.",
+            "B": "To explore the relationship between vegetarianism and depression.",
+            "C": "To find out the means to cure depression by further study of nutrition.",
+            "D": "To tell people to prevent depression by taking vitamins and supplements."
+          },
+          "answer": "B",
+          "explanation": "主旨大意题。本文通过对素食主义者和肉食主义者的情绪调查引出饮食与心理健康的关系，并介绍了底系列的相关调查论证。文章的主旨是素食主义与抑郁症的关联，故答案为B）。文章通过对素食主义者的调查引出主旨,但介绍素食主义者并不是作者的主要目的，所以A ）选项不正确。C）、D ）选项在文章中一笔带过,并未详细介绍，所以C）、D ）选项不正确。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "It's well established that smoking cigarettes, especially large quantities of them, is bad for your health. But a new study shows the risk exists even with a minimal amount of smoking. Just one cigarette a day can increase the likelihood of cardiovascular（心血管的）disease. Researchers from University College London found that having a single cigarette each day raises the risk of coronary heart disease or stroke.\" No safe level of smoking exists for cardiovascular disease,\" the authors conclude in their paper published Wednesday in BMJ.\nThe team analyzed 141 previously published studies conducted between 1946 and 2015,which included data from millions of men and women. They specifically looked at the cardiovascular effects of people who smoked one, five or twenty cigarettes per day compared to those who had never smoked. When adjusting for confounding factors, such as age and blood pressure, they found that men who smoked one cigarette per day had a 74-percent higher risk of heart disease than non-smokers and a 30-percent higher risk of stroke. Among women, the risk of heart disease among one-per-day smokers was increased by 119 percent and the risk of stroke by 46 percent compared to non-smokers.\n\"There's a misconception by many smokers that if you cut down you will reduce harm,\"Allan Hackshaw, a study co-author and epidemiology professor at University College London, told Newweek.\"This seems to be true for lung cancer, but people aren't aware that only a little bit of tobacco smoke has a big effect on the cardiovascular system.\"\nAlthough light smoking can negatively affect your health, cutting down is still helpful.\"I think a lot of people who work in the tobacco and the health industry right now forget how difficult it is to quit,\"Hackshaw said. \"Going cold turkey is hard.\"Hackshaw suggests finding an appropriate cesxation（中止）method to help cut back. But he also emphasizes that the end goal should be to quit.\nOne in every three deaths from cardiovascular disease is caused by smoking, according to the Centers for Disease\nControl and Prevention. Understanding the role of minimal smoking in this risk could help reduce the incidence of cardiovascular disease.\nHackshaw and his colleagues hope their findings will be used to\"strengthen public health campaigns(including those on smoking cessation services) and to provide a strong health incentive for smokers to quit(particularly women), rather than cut down,\"they wrote in their paper.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "What do we know about the minimal amount of smoking from the first paragraph?",
+          "options": {
+            "A": "Its negative effects haven't been recognized.",
+            "B": "It makes many people get addicted to smoking.",
+            "C": "It can be a contributor to cardiovascular disease.",
+            "D": "It can be roughly seen as the safe level of smoking."
+          },
+          "answer": "C",
+          "explanation": "细节辨认题。定位句明确指出，吸烟量很小也存在风险。接下来的一句又指出，每天只抽一支香烟也会增加患心血管疾病的可能性。这与选项C）所述的意思一致，故答案为C）。"
+        },
+        {
+          "no": 52,
+          "stem": "What did the team find after analyzing 141 previously published studies?",
+          "options": {
+            "A": "Passive smoking posed a significant threat to non-smokers.",
+            "B": "Men were more vulnerable to the harm of smoking.",
+            "C": "Smoking women were at much higher risk of heart disease and stroke than smoking men.",
+            "D": "Age and blood pressure were less likely to affect heart disease."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。定位句指出，研究小组分析了141项研究的数据。之后的内容就是对具体数据的介绍和分析:与不吸烟者相比，女性吸烟者患心脏病和中风的风险增加的百分比数据都要大于男性。由此可以推断出，女性吸烟者患这两种病的风险高于男性吸烟者，故答案为C）。"
+        },
+        {
+          "no": 53,
+          "stem": "What's the misconception held by many smokers according to Allan Hackshaw?",
+          "options": {
+            "A": "Smoking won't lead to cardiovascular damage.",
+            "B": "Harm can decrease as soon as one reduces smoking.",
+            "C": "There is little significance in cutting down on smoking.",
+            "D": "Reducing smoking helps in the treatment of lung cancer."
+          },
+          "answer": "B",
+          "explanation": "细节辨认题。定位句引用艾伦•海克肖的话,指出许多吸烟者有一种误解：减少了吸烟量就是减少了伤害。这与选项B）所述一致，故答案为B）。"
+        },
+        {
+          "no": 54,
+          "stem": "What does the underlined sentence\"Going cold turkey is hard\"mean in the passage?",
+          "options": {
+            "A": "It is far from easy to form good habits.",
+            "B": "Self-discipline is extremely challenging.",
+            "C": "Quitting a bad habit is not as hard as it seems.",
+            "D": "It is difficult to get rid of bad habits suddenly."
+          },
+          "answer": "D",
+          "explanation": "语义理解题。在文中找到原句后，应结合上下文语义理解句子的意思。上文表明，现在很多从事烟草行业和健康行业的人都忘记了戒烟的难度。下文则是围绕\"建议先减少吸烟，最终戒烟\"展开的。选项D）\"突然戒掉坏习惯是很困难的\"符合上下文语义，故答案为D）。文中并未提及选项A）\"养成好习惯很不容易\"和选项B）\"自律是非常有挑战性的\"，选项C）的意思与上下文相反，故均排除。"
+        },
+        {
+          "no": 55,
+          "stem": "The researchers hope their findings can be used to___.",
+          "options": {
+            "A": "encourage smokers to give up smoking",
+            "B": "remind smokers about the bad effects of smoking",
+            "C": "warn smokers to smoke less for the sake of health",
+            "D": "appeal to policy-makers to take preventive measures"
+          },
+          "answer": "A",
+          "explanation": "推理判断题。由定位段可知，研究者希望研究结果将被用来\"加强公共卫生运动，并为吸烟者戒烟提供强有力的健康激励，而不只是让他们减少吸烟\"。这说明研究者的最终目的是让人们戒烟，并非提醒吸烟者吸烟的危害或是告诫人们减少吸烟，也未提到政策制定者，故答案为A）。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "黄海是中国三大边缘海（marginal sea）之一，其面积约38万平方公里。黄海生物种类多，水产资源（aquaticresources）丰富，周边形成了许多良好的渔场，带动了周边城市经济的发展。与此同时，工业污染使黄海的生态环境面临着日益严峻的挑战。黄海沿岸有许多重要的港口，如大连港、青岛港等，这些港口多辟为中国对外开放港口，促进了中国与周边国家的多边贸易，这使黄海成为对外贸易的重要海域。",
+    "reference": "As one of the three major marginal seas in China, the Yellow Sea covers an area of about 380 000 square kilometers. It is abundant in biological species and aquatic resources, forming numerous good fisheries around and driving the economic development of the surrounding cities. Meanwhile, the industrial pollution poses an increasingly serious challenge to the ecological environment of the Yellow Sea. There are many major ports along its coast, such as Dalian Port, Qingdao Port, etc., most of which have become ports for China's opening up, and promoted multilateral trade between China and its neighbors, thus making the Yellow Sea a key area for foreign trade."
+  }
+}

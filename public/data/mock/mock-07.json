@@ -1,0 +1,621 @@
+{
+  "id": "mock-07",
+  "kind": "mock",
+  "title": "新东方模拟卷07",
+  "audio": "audio/CET6_模拟卷07_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on square dancing, a popular pastime among the elderly in China. You are required to write at least 150 words but no more than 20 words. Part I",
+    "model": "参考范文\nMy View on Square Dancing\nAs a positive way to maintain physical fitness, square dancing has unfortunately, it has also provoked a national controversy because of the\nAs for me, square dancing is indeed a good way of keeping fit, but there the negative influence of disturbing other residents and occupying public we can do a lot to resolve the conflict. First, local governments should designating specific areas for dancers and setting noise limits. Second, extensive shoes should be made. Whatever the choice of entertainment is, it is vital dancing is no exception. Third, senior citizens5 frantic love for square dancing activities and their desire for companionship. Therefore, each individual accompany them more often to enrich their spiritual life.\nIn conclusion, I am convinced that with our joint efforts, China's square",
+    "analysis": "become increasingly popular in China. But din it creates.\nis no denying that to some extent, it has space. Accordingly, in view of these facts, make rules to regulate square dancing by publicity of putting oneself in others5 not to affect other people's lives, and square also reflects their lack of recreational should show more concern for our elders and\ndancers will dance in the right direction."
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "Open a deposit account for her company.",
+        "B": "Withdraw some money to pay a bill.",
+        "C": "Transfer some money to a company account.",
+        "D": "Change her address she registered in the bank before."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why does the woman come to the bank?\n【原文定位】How may I W： Hi, I need to transfer some money to another account. M： OK."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Within two days.",
+        "B": "Right now.",
+        "C": "After the woman have got the needed information.",
+        "D": "After the man have got his manager's approval."
+      },
+      "answer": "B"
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "Because there is a very big sum of money in her account.",
+        "B": "Because he has no authority to close accounts for customers.",
+        "C": "Because the bank doesn't have so much money right now.",
+        "D": "Because he needs to arrange a security guard for the woman."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why does the man have to get his manager's approval to close the woman's account?\n【原文定位】M： This is a sizable sum. Is there any reason you are closing W： I will be leaving the city soon, so I have no need for this M： I see."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "Tired.",
+        "B": "Exited.",
+        "C": "Alert.",
+        "D": "Impatient."
+      },
+      "answer": "B",
+      "explanation": "【题干】How does the woman feel after drinking coffee?\n【原文定位】Coffee makes me wired and I will be nervous M： Our bank also offers customers security service. We will necessary."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "How confidence helps people.",
+        "B": "How lack of confidence harms people.",
+        "C": "How over-confidence harms people.",
+        "D": "How to develop self-confidence."
+      },
+      "answer": "C"
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "They are likely to die earlier.",
+        "B": "They are likely to prolong their lives.",
+        "C": "Two thirds of them are likely to get cured in the end.",
+        "D": "They are twice as likely to get cured in the end."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the man say about patients who turn to an alternative treatment?\n【原文定位】M： In fact, patients who turn to an alternative treatment earlier. W： That is because if you5re sure that your choice of something new evidence that might come in that could or should cause M： You are totally right."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "They come into his laboratory with passion.",
+        "B": "They come into his laboratory full of confidence.",
+        "C": "They have been in the middle of their classes.",
+        "D": "They have struggled hard to enter the university."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the man say about his students?\n【原文定位】They come into my laboratory every class in their entire lives. I spend most of my time think they do."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Evidence is needed in every step of teaching.",
+        "B": "Confidence is a must for a qualified teacher.",
+        "C": "Knowledge can be gained from critical thinking.",
+        "D": "Opportunities can be gained from self-confidence."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn from the end of the conversation?\n【原文定位】Knowledge can only be created in an wrong. I think that all of us should be capable of this treatment?"
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "It is a program for girls to practice outdoor skills.",
+        "B": "It is a program for women explorers.",
+        "C": "It is a program charging no fee.",
+        "D": "It is a program for mountaineering enthusiasts."
+      },
+      "answer": "C"
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "Five.",
+        "B": "Nine.",
+        "C": "Twelve.",
+        "D": "Fourteen."
+      },
+      "answer": "D",
+      "explanation": "【题干】How many people were involved in the first Girls on Rock trip?\n【原文定位】In late July, a team of nine girls aid five instructois days in the Gore Mountains near Frisco, Colorado. Each girl girls took a hike."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "Participants should have a higher education background.",
+        "B": "Interested girls should write to explain why they want to participate.",
+        "C": "Knowing some basics of outdoor sklls is a must for participants.",
+        "D": "Easy-going girls are more likely to be accepted as participants."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about Girls on Rock from the end of the talk?\n【原文定位】Girls on Rock does not consider Instead, interested girls are asked to explain in writing why 10. How many people were involved in the first Girls on Rock 11."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "They are terifying in appearance.",
+        "B": "They are attractive but poisonous.",
+        "C": "They are on the edge of extinction.",
+        "D": "They are native to the North Pacific."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the speaker say about lionfish?\n【原文定位】What can we learn about Girls on Rock from the end of the Passage Two Lionfish are known for their beauty and unusual look. and separated spines to cany and shoot poison."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "They are threatening the sea life in the area.",
+        "B": "They are diversifying its marine environment.",
+        "C": "They are simplifying the food-chain of the area.",
+        "D": "They are affecting the local tourism."
+      },
+      "answer": "A",
+      "explanation": "【题干】What are lionfish doing to the Atlantic Ocean?\n【原文定位】Lionfish are currently considered coastal waters of the southeastern United States and Caribbean. for food and space with native fish in the area."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "It is a government-funded team.",
+        "B": "It is a private team.",
+        "C": "It is an expert-led team.",
+        "D": "It is a student-led team."
+      },
+      "answer": "D",
+      "explanation": "【题干】What can we learn about the team that developed the robot?\n【原文定位】A student-led teem at Worcester the robot. The team recently demonstrated the device and is that the robot is designed to recognize the lionfish, chase it from the robot and floats the fish to the surface for collection."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "By putting it into a tank full of the fish.",
+        "B": "By remote-controlling it to attack the fish.",
+        "C": "By showing it thousands of images of the fish.",
+        "D": "By equipping it with a sensing device."
+      },
+      "answer": "C",
+      "explanation": "【题干】How did the team train the robot system to hunt down the lionfish?\n【原文定位】Putnam said his team trained the in different colours, from many directions and under lionfish about 95% of the time, he added. D) lionfish?"
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "It is a scientific group doing research in Antarctica.",
+        "B": "It is an independent group aiming to protect wildlife.",
+        "C": "It is an independent group aiming to protect the environment.",
+        "D": "It is a scientific group exploring the currents around the Antarctica Ocean."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn about the group Greenpeace?\n【原文定位】How did the team train the robot system to hunt down the Section C Recording One The non-governmental environmental group Greenpeace found in snow and seawater collected by researchers in Antarctica. snow samples from Antarctica during a visit between January effect of humanity on the continent."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "Approximately 1.8 million tons.",
+        "B": "Approximately 8 million tons.",
+        "C": "Approximately 18 million tons.",
+        "D": "Approximately 80 million tons."
+      },
+      "answer": "B",
+      "explanation": "【题干】How many plastics are dropped into the oceans every year according to the United Nations?\n【原文定位】The United dropped into the oceans every year. Plastic has been shown days ago in southern Thailand."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "Ban all single-use plastic by 2022.",
+        "B": "Organize more waste clean-up activities.",
+        "C": "Develop and produce degradable plastic bags.",
+        "D": "Ask movie stars to promote environmental protection."
+      },
+      "answer": "A",
+      "explanation": "【题干】What will India do to reduce plastic pollution according to Prime Minister Narendra Modi?\n【原文定位】In India, single-use plastic by 2022. In the city of Mumbai, activities at Versova beach."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "People tend to choose the latest brand of cars.",
+        "B": "The auto industry is undergoing intense competition.",
+        "C": "More and more buyers want to buy eco-friendly cars.",
+        "D": "A large number of automakers are desperate for innovation."
+      },
+      "answer": "C",
+      "explanation": "【题干】What do the changes to the auto industry show?\n【原文定位】The changes to the auto industry demonstrate money on environmentally friendly cars. But one of the charge the batteries often to be able to travel longer distances."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "They cost twice as much as traditional cars.",
+        "B": "They are now available only in a few countries.",
+        "C": "Drivers need to replace the batteries of ten to avoid sudden breakdown.",
+        "D": "Drivers need to charge the batteries frequently during a long journey."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is a major issue with the electric vehicles?\n【原文定位】But one of the charge the batteries often to be able to travel longer distances. price of the vehicles."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "It is now popular all around the world.",
+        "B": "It can only be built into specially designed roads.",
+        "C": "It can be built into existing roads.",
+        "D": "It has undergone three years'development."
+      },
+      "answer": "C",
+      "explanation": "【题干】。 What does Hans Saell say about eRoadArlanda system?\n【原文定位】Saell says the system is designed He says thu system can be built into existing developed version of eRoadArlanda, s technology would cost a big number and could add up fast over thousands of to other transportation infrastructure projects. He systems that would require electrical equipment above electrified road has been tested in all kinds of weather road is also safe because the electricity is below the the time."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "It is implemented by one single company.",
+        "B": "It costs 5 million dollars per kilometer.",
+        "C": "It is not effective under extreme weather.",
+        "D": "It has not been ready for wide industrial use yet."
+      },
+      "answer": "D",
+      "explanation": "【题干】What can we learn about eRoadArlanda system?\n【原文定位】development before it will be ready for wide industrial use. But 21.。 What does Hans Saell say about eRoadArlanda system?"
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Its moving path.",
+        "B": "Its intensity.",
+        "C": "Its formation.",
+        "D": "Its scale."
+      },
+      "answer": "B",
+      "explanation": "【题干】Which quality of a coming storm bothers forecasters?\n【原文定位】However, forecasters still struggle when intensity. Intensity measurements would help people prepare government's National Hurricane Centre reported that it had the 2016 hurricane called Matthew."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "They are of finite use.",
+        "B": "They are not referential.",
+        "C": "They are misleading.",
+        "D": "They are quite accurate."
+      },
+      "answer": "A",
+      "explanation": "【题干】What do scientists say about current scientific models for predicting hurricane intensity?\n【原文定位】Scientists say there ase several scientific models limited use. The current science of tracking a storm's path edges."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "It involves more than eight low-orbit satellites.",
+        "B": "It can send back all needed information about hurricanes.",
+        "C": "It has successfully helped predict the intensity of hurricanes in 2017.",
+        "D": "It can measure surface winds in and near the centre of tropical storm systems."
+      },
+      "answer": "D"
+    }
+  ],
+  "cloze": {
+    "passage": "Suddenly, everywhere you look, everyone's taking cold showers. Not literally-that would be weird-but there's no mistaking a lifestyle trend when you see one. They're __26__ in a new book,What Doesn't Kill Us, which __27__ the exploits of the Dutch extreme-cold enthusiast（狂热者）Wim Hof，who once spent nearly two hours in an ice bath. In The New York Times, the novelist Ben Dolnick reports that cold showers changed his \"entire __28__ toward the outside world\".The benefits include everything from __29__ immunity to slowing ageing and fighting depression. It's environmentally better, too, so you'll feel the warm glow of being moral, which is fortunate, given that you're going to be extremely bloody cold. As someone who has always preferred the cold, and _ __30__ the way hot days are considered\"good weather\", I'm a natural candidate for the craze. Finding myself sleepy at 5 p.m.-having woken with the baby at 5 a.m.-I tried taking naps,__31__ that plan, and then started jumping under icy water instead. It worked __32__ helping me squeeze out a few more hours of energy. When I took another cold shower before bed, I slept better, too. But I'll admit there's something a little __33__ about this, as there is with many strategies for\"breaking out of your comfort zone\". What are we all trying to prove, exactly? It's hard to avoid the conclusion that behind the desire to __34__over extreme cold, there's a desire to somehow conquer yourself, since both participants in this wrestling match, as you may have noticed, are you. The far more likely result is just more Conflct __35__",
+    "bank": {
+      "A": "abandoned",
+      "F": "exciting",
+      "K": "overcome",
+      "B": "boosting",
+      "G": "goal",
+      "L": "recommended",
+      "C": "billiantly",
+      "H": "initial",
+      "M": "resents",
+      "D": "charts",
+      "I": "inner",
+      "N": "self-punishing",
+      "E": "disposition",
+      "O": "triumph",
+      "J": "intelligently"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "L",
+        "explanation": "26. L）【精析】动词辨析题。空格位于系动词are 之后、 in a new book之前，因此空格处可填入现在分词（构成现在进行时）或填入过去分词（与are 一同构成被动语态）。因为该句主语they指代的是cold showers,不是动作的执行者,不能使用进行时态，因此空格处需要填入动词的过去分词形式，构成被动语态。此处意为\"一本新书《那些不能杀死我们的事情》它们（冷水浴）\"，即冷水浴被，故答案为recommended \"推荐\"。"
+      },
+      {
+        "no": 27,
+        "answer": "D",
+        "explanation": "27. D）【精析】动词辨析题。空格处于which引导的非限制性定语从句中，先行词是a new book,宾语是the exploits\"英勇的行为\"，所以此处应填入动词第三人称单数形式作谓语。此处意为\"该书荷兰极冷狂热者维姆• 霍夫的英勇事迹\"。备选项中只有charts\"记录，跟踪\"符合该语境，故为答案。"
+      },
+      {
+        "no": 28,
+        "answer": "E",
+        "explanation": "28. E）【精析】名词辨析题。分析句子结构可知,空格前面有人称代词his和形容词entire,因此需要填人名词。该处意为\"冷水浴改变了他'对外在世界的整体 备选项中disposition\"意向，倾向\"可与toward搭配，意为\"对…… 的倾向\"，故disposition为答案。"
+      },
+      {
+        "no": 29,
+        "answer": "B",
+        "explanation": "29. B）【精析】动词辨析题。分析句子结构可知，介词from后面应跟名词或动名词，空格后的slowing 和fighting均为动名词，根据平行原则，空格处也应填入动名词。该句意为\"洗冷水浴的好处有很多，包括 免疫力、减缓衰老和抵御抑郁症。\"备选项中只有boosting\"促进\"符合题意，故为答案。"
+      },
+      {
+        "no": 30,
+        "answer": "M",
+        "explanation": "30. M）【精析】动词辨析题。分析句子结构可知,空格所填词为who引导的定语从句中的谓语，与前面的has always preferred是并列关系。因此，此处可能填入动词的过去分词，与前面的has构成现在完成时，或填入动词的第三人称单数形式，构成一般现在时。此处意为\"作为一个一直喜欢寒冷，并 将炎热天气视为'好天气'的人\"。备选项中只有resents\"厌恶，憎恨\"符合题意，故为答案。"
+      },
+      {
+        "no": 31,
+        "answer": "A",
+        "explanation": "31. A）【精析】动词辨析题。分析句子结构可知,空格所填词作谓语，与tried和started构成并列关系，表示一系列的动作，因此应填入动词的过去式。此处意为\"我尝试了小睡, 那个计划，然后转而开始在冰水中跳跃\"。备选项中只有abandoned\" 放弃\"符合题意，故为答案。"
+      },
+      {
+        "no": 32,
+        "answer": "C",
+        "explanation": "32. C）【精析】副词辨析题。空格所填词位于谓语动词worked之后，逗号后是helping引出的结果状语，所以此处应填入副词。该句意为\"效果，帮助我多挤出了几个小时的精力。\"备选项中只有brilliantly\"极成功地\"符合题意，故为答案。"
+      },
+      {
+        "no": 33,
+        "answer": "N",
+        "explanation": "33. N）【精析】形容词辨析题。根据语法可知，空格位于不定代词something和副词词组a little之后，所以空格处应填入形容词与a little构成形容词短语，后置修饰something 此处意为\"但是，我承认这样做有一些________在里面\"。备选项中只有self-punishing\"自我惩罚的\"符合题意，故为答案。"
+      },
+      {
+        "no": 34,
+        "answer": "O",
+        "explanation": "34 . O）【精析】动词辨析题。空格位于the desire to 之后，所以应填入动词原形，与to 构成不定式结构, 修饰名词desire此处意为\"在渴望_极端寒冷的背后，有一种以某种方式征服你自己的欲望\"。备选项中overcome和triumph都有\"胜过，获胜\"之意，不同之处是overcome是及物动词,可直接跟宾语,而triumph over sth.为常用搭配,此处空格后出现了 over,故triumph为答案。"
+      },
+      {
+        "no": 35,
+        "answer": "I",
+        "explanation": "35 . I）【精析】形容词辨析题。分析句子结构可知，空格位于名词conflict之前，因此应填入形容词。该句意为\"结果更可能仅是更多的 冲突。\" 结合上文\"自己与自己摔跤（较量）\"的语义可知，备选项中只有inner\"内部的，内心的\"符合题意, 故为答案。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Exercise Is Good for Your Body and Your Mind",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The benefits of exercise are widely known: it helps you live longer and lowers risk of heart disease, stroke and diabetes. A new study published Wednesday in The Lancet Pswchiatry journal suggests that when done in moderation, it leads to better mental health as well. The researchers analyzed responses from 1.2 million adults in the United States taken from a US Centres for Disease Control and Prevention survey given in 2011,2013 and 2015.The average number of days of poor mental health per person in the past month was around 3.4,according to the study. Those who reported exercising had about 1.5,or 43%ewer days of\"bad self-reported mental health\"in the past month compared to those who did not exercise. Poor mental health was reported in the study as stress, depression and trouble with emotions."
+      },
+      {
+        "label": "B",
+        "text": "\"I think in comparison to all other treatments, when a patient successfully exercises at the right dose, there is a sense of self-efficacy and confidence that the patient develops that is absolutely also a remarkably positive thing,\" said Dr. Madhukar Trivedi,Director of the Centre for Depression Research and Clinical Care at the Peter O'Donnell Jr. Brain Institute at UT Southwestern Medical Centre in Dallas. He was not involved with the study but recently published a paper in JAMA Psychiatry linking midlife fitness with lower risk of depression."
+      },
+      {
+        "label": "C",
+        "text": "\"I think it's a huge deal,\"said Adam Chekroud, an author of the study and Assistant Professor of Psychiatry at Yale University. \"Even just walking just three times a week seems to give people better mental health than not exercising at all. I think from a public health perspective, it's pretty important because it shows that we can have the potential for having a pretty big impact on mental health for a lot of people.\""
+      },
+      {
+        "label": "D",
+        "text": "The sweet spot for exercising was found to be 45-minute sessions three to five times a week. There wasn't a big difference in benefit for exercising beyond 90 minutes in a session-until one hit the three-hour mark. After that, there appeared to be worse mental health associated with those people compared to others who did not exercise at al."
+      },
+      {
+        "label": "E",
+        "text": "\"I think it makes sense,\"Chekroud said.\"If you're not exercising enough, perhaps that's not giving you the biological aspect of exercise, maybe you're not putting your body through the intensity and through the changes that it needs to stimulate those biological changes in the brain. And on the high end, anecdotally we hear a lot about people who get addicted to exercise or maybe you're kind of running yourself into the ground.\""
+      },
+      {
+        "label": "F",
+        "text": "Though all forms of exercise resulted in better mental health compared to doing nothing, the strongest association was found in people who played popular team sports(a 22%wer mental health burden),cycling(22%nd other aerobic and gym activities(20%Even completing household chores led to about a 10%op in days of poor mental health in a month, the researchers found.\"Exercise in group settings could have a slightly higher benefit than exercise alone,\"Trivedi said.\"There's not enough evidence to be very strong but that could be what happened.\""
+      },
+      {
+        "label": "G",
+        "text": "As for cycling, Chekroud, who is also chief scientist at Spring Health, a mental health company based in New York that provides mental health services to large employers and an avid cyclist himself, said,\"There'.⋯ the biological benefit of exercise. And you'll have increases in your respiratory（与呼吸有关的）rate and your heart rate and that kind of thing. But also, it's an opportunity where you're not working for a relatively long period of time and you get to think things through, perhaps reevaluate situations that happen in your life.\""
+      },
+      {
+        "label": "H",
+        "text": "The authors adjusted for various physical and sociodemographic factors like age, race, gender, marital status. socioeconomic status, education, self-reported physical health and previous diagnosis of depression. Still the improvement seen from exercise was more than what could be seen from any other modifiable social or demographic factor such as education, body mass index or household income."
+      },
+      {
+        "label": "I",
+        "text": "Seventy-five types of \"exercise\"were included in the report, leading to some experts preferring another label instead.\"In the current study, we see the inclusion of activities such as childcare, housework, lawn-mowing, carpentry, fishing, and yoga as forms of exercise,\"wrote Dr.Gary Cooney, a psychiatrist at Gartnavel Royal Hospital in the United Kingdom in an accompanying commentary published with the article.\"The study⋯.n its all-encompassing approach, might more accurately be considered a study in physical activity rather than exercise.\""
+      },
+      {
+        "label": "J",
+        "text": "Though the study is purportedly the largest of its size, and\"unprecedented in scale\", it does have a few limitations, Cooney said. Mental health disorders are not a monolith and there are discrete factors involved in research and clinical purposes of various conditions like dementia, substance misuse or personality disorder, he said."
+      },
+      {
+        "label": "K",
+        "text": "\"There is an uncomfortable interchangeability between mental health and depression, as if these concepts were functionally equivalent, or as if other mental disorders were somewhat peripheral,\" wrote Cooney, who also cited the authors'choice to research previous studies regarding exercise and primarily depression. Consequently, the study may offer the most guidance in depression research."
+      },
+      {
+        "label": "L",
+        "text": "\"I think that particular concern is more of an academic concern rather than a practical concern,\"Chekroud countered.\"I think part of the reason that we were less concerned about that than the particular commentary was that we know that depression and anxiety are the most common mental health conditions. And when we talk about mental health, most people have mood or anxiety disorders. So it's true that some people will have things like schizophrenia（精神分裂症） or bipolar disorder（狂躁抑郁症）but those conditions make up a very small percentage of the population.\"\"In the future we can start to maybe hone in on different illnsscategories and maybe we would see a different pattern, but I think overall though it's kind of an edge case in this situation,\"he added."
+      },
+      {
+        "label": "M",
+        "text": "And because the answers to the survey are self-reported, individuals who have conditions like schizophrenia, schizoaffctive disorder（分裂情感性障碍）or bipolar affective disorder，may have a diminished ability to do so accurately, Cooney said."
+      },
+      {
+        "label": "N",
+        "text": "The next step in research is asking more detailed questions and following up with people long-term,Trivedi said. The authors of the study also propose collecting data from wearable trackers, like Fitbit, to more precisely determine how frequency, duration and intensity of exercise and mental health burden are connected."
+      },
+      {
+        "label": "O",
+        "text": "\"People and patients should actually get well informed and become informed consumers and ask their doctors about whether this is a valid treatment for them or not,\"Trivedi said.\"And if the doctor says yes, then you try to figure out a plan to make sure like any other treatment-if you get pills, then you figure out a way to take them regularly. If your doctor and you decide exercise is your treatment, then you develop strategies to make sure you basically swallow the pill.\""
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "People who exercised for between 1.5 and 3 hours were almost in the same mental health condition as those who did for three quarters of an hour.",
+        "answer": "D",
+        "explanation": "细节推断题。定位句提到，最佳运动量是一周三至五次，每次45分钟。而每次90分钟以上的锻炼所带来的好处并无太大区别-除非达到三个小时。由此可知，90 分钟到三个小时之间的运动量所带来的好处与4 5 分钟的运动量差不多。由下文可知，定位句中的benefit是指改善精神健康状况。题干中的 were almost in the same mental health condition 对应原文中的 wasn't a big difference in benefit,故D）为答案。"
+      },
+      {
+        "no": 37,
+        "statement": "The chief scientist at Spring Health believes that people can consider things thoroughly or reassess what goes on in their life when cycling.",
+        "answer": "G",
+        "explanation": "同义转述题。定位段最后一句提到，但这也是一个机会，让你在相对较长的一段时间内不工作，并开始认真考虑一些事情,也许是重新评估生活中所发生的状况。由该段第一句可知，这是Chekroud,即春季健康公司的首席科学家所说的话。由此可知，春季健康公司的首席科学家认为,人们可以在做自行车运动时认真考虑一些事情或者重新评估生活中所发生的状况。题干中的consider things thoroughly和reassess what goes on in their life 分别是原文中think things through 和 reevaluate situations that happen in your life的同义转述，故G）为答案。"
+      },
+      {
+        "no": 38,
+        "statement": "Dr. Gary Cooney prefers to use the label of physical activity instead of exercise in the report.",
+        "answer": "I",
+        "explanation": "细节推断题。该段第一句提到，该报告囊括T  75种\"运动\"，导致一些专家更喜欢用另一个标签来代替。紧接着下文以加里• 库尼博士所说的话为例说明该点,也就是说加里• 库尼博士也是这些专家之一。该段最后一句提到\"该研究……以其包罗万象的方式，被认为是关于身体活动而非运动的研究可能会更准确一些。\"由此可知，第一句中的another label 是指physical activity,用来取代exercise这一标签，故I）为答案。"
+      },
+      {
+        "no": 39,
+        "statement": "Respondents with psychological problems like bipolar affective disorder may be less able to make correct self-reDorts.",
+        "answer": "M",
+        "explanation": "细节推断题。M）段提到，库尼表示，因为调查的回答是自述的，那些像有精神分裂症、分裂情感性障碍或双相情感障碍等疾病的患者,准确自述的能力会有所下降。由原文中的the answers to the survey are self-reported 可知，该句中的 individuals 是指调查中的受访者；so 指代上文中提到的self­ reported  题干中的 psychological problems 和 less able分别对应原文中的conditions和a diminished ability,故M）为答案。"
+      },
+      {
+        "no": 40,
+        "statement": "According to the data from the US Centres for Disease Control and Prevention, participants without exercise felt stressful or depressed more of ten than those who exercised.",
+        "answer": "A",
+        "explanation": "同义转述题。A）段第三句提到，研究人员分析了 2011年、2013年和2015年美国疾病控制与预防中心调查中120万名美国成年人的回答数据。由此可知，研究数据来自美国疾病控制与预防中心。该段最后两句又指出，在过去的一个月里，那些报告说锻炼了的人自述精神健康状况不良的天数比那些不锻炼的人大约少1 .5 天。据报告，精神健康状况不良在该研究中是指压力、抑郁和情绪障碍。由此可知，美国疾病控制与预防中心的调查数据表明，不锻炼的受试者比那些锻炼的人更经常处于精神健康不良状态，即更容易感到有压力或抑郁。题干中的participants without exercise 和 those who exercised 分别是原文中 those who did not exercise 和 those who reported exercising 的同义转述；stressful 和depressed分别对应原文中的stress和depression,故A）为答案。"
+      },
+      {
+        "no": 41,
+        "statement": "In Chekroud's opinion, the mental health problems except depression and anxiety are less mentioned in the study partly because they are edge cases.",
+        "answer": "L",
+        "explanation": "细节推断题。该段第二句提到\"我认为，与那篇特别评论相比,我们对此较少关注的部分原因是我们知道抑郁症和焦虑症都是最常见的精神健康问题。\"由上一句可知，该句中的I 是指C hekroud,紧接着最后一句提到\"将来我们可能会开始研究不同的疾病类型，可能会看到不同的模式，但我认为总的来说，在这种情况下,它还是一种极端案例。\"由此可知，除抑郁症和焦虑症以外的精神健康问题皆属于极端案例。题干中的less mentioned对应原文中的less concerned,故 L）为答案。"
+      },
+      {
+        "no": 42,
+        "statement": "The contribution made to mental health by changeable social or demographic factors was less than that made by exercise.",
+        "answer": "H",
+        "explanation": "同义转述题。定位句提到，从运动中看到的对精神健康的改善仍超过其他可改变的社会或人口因素，如教育、体重指数或家庭收入。由上文可知，定位句中的 improvement 是指 improvement of mental health。题干中的 the contribution made to mental health by 对应原文中的 the improvement seen from；题干中的 changeable 是原文中 modifiable 的近义词。题干是对定位句的概括，故H）为答案。"
+      },
+      {
+        "no": 43,
+        "statement": "After doctors' verification, patients should make a plan for exercise and perform it regularly like taking medicine.",
+        "answer": "O",
+        "explanation": "同义转述题。定位句提到，如果医生回答是肯定的，那么你就要设法制订计划,并确保该计划能像其他治疗方式一样-如果你要吃药，那么你要想出T 个定期服药的办法。由此可知，经医生确认后，病人应该制订锻炼计划,并像服药一样定期执行。题干中的 doctors' verification 是原文中 the doctor says yes 的同义转述；make a plan 和 taking medicine 分别对应原文中的figure out a plan和get pills,故O） 为答案。"
+      },
+      {
+        "no": 44,
+        "statement": "What Dr. Madhukar Trivedi has written in JAMA Psychiatry is that keeping fit in middle age can reduce the incidence of depression.",
+        "answer": "B",
+        "explanation": "同义转述题。定位句提到，马德乌卡• 特里维迪博士并没有参与该研究，但最近在《美国医学会杂志• 精神病学》上发表了一篇论文,将中年时的健身与较低的患抑郁症风险联系在一起。由上文可知，定位句句首的h e是指Dr. Madhukar Trivedi。题干中的 keeping fit in middle age 是原文中 midlife fitness的同义转述;reduce the incidence对应原文中的lower risk,故B）为答案。"
+      },
+      {
+        "no": 45,
+        "statement": "Even doing housework can reduce about 10% of days of poor mental health every month.",
+        "answer": "F",
+        "explanation": "同义转述题。定位句提到，即使是做家务琐事也能导致一个月里精神健康状况不良的天数大约减少10%。题干中的doing housework和reduce分别对应原文中的 completing household chores 和drop,故F）为答案。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "A UK supermarket has become the first in the world to let shoppers pay for groceries using just the veins in their fingertips\nCustomers at the Costcutter store, at Brunel University in London, can now pay using their unique vein pattern to identify themselves.\nThe firm behind the technology, Sthaler, has said it is in\"serious talks\"with other major UK supermarkets to adopt hi-tech finger vein scanners at pay points across thousands of stores.\nIt works by using infrared（红外线）to scan people's finger veins and then links this unique biometric（生物特征识别的）map to their bank cards. Customers'bank details are then stored with payment provider Worldpay，in the same way you can store your card details when shopping online. Shoppers can then turn up to the supermarket with nothing on them but their own hands and use it to make payments in just three seconds.\nIt comes as previous studies have found fingerprint recognition, used widely on mobile phones, is vulnerable to being hacked and can be copied even from finger smears left on phone screens.\nBut Sthaler claims vein technology is the most secure biometric identification method as it cannot be copied or stolen.\nSthaler said dozens of students were already using the system and it expected 3,000 students out of 13,000 to have signed up by November.\nVein scanners are also used as a way of accessing high-security UK police buildings and authorising internal trading at least one major British investment bank.\nThe firm is also in discussions with nightclubs, gyms about using the technology to verify membership and even Premier League football clubs to check people have the right access to VIP hospitality areas.\nThe technology uses an infrared light to create a detailed map of the vein pattern in your finger. It requires the person to be alive, meaning in the unlikely event a criminal hacks off someone's finger, it would not work. Sthaler said it takes just one minute to sign up to the system initially and, after that, it takes just seconds to place your finger in a scanner each time you reach the supermarket checkout.\nSimon Binns, commercial director of Sthaler, told the Daily Telegraph:\"This makes payments so much easier for customers. They don't need to carry cash or cards. They don't need to remember a pin number. You just bring yourself. This is the safest form of biometrics. There are no known incidences where this security has been breached. When you put your finger in the scanner it checks you are alive, it checks for a pulse, and it checks for huemoglobin （血红蛋白）.Your vein pattern is secure because it is kept on a database in an encrypted form，as binary numbers. No card details are stored with the retailer or ourselves; it is held with Worldpay, in the same way it is when you buy online.\"",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "It can be inferred from the first two paragraphs that_",
+          "options": {
+            "A": "the Costcutter store offers the finger vein payment in the world first",
+            "B": "there are no two identical fingerprints in the world",
+            "C": "Sthaler has spread its finger vein recognition technology to the overseas market",
+            "D": "customers have their finger veins scanned at the checkout in British supermarkets"
+          },
+          "answer": "A",
+          "explanation": "推理判断题。第一段提到，英国的一家超市成为世界上首家允许购物者使用其指尖静脉付款购买食品杂货的超市。紧接着第二段指出，在伦敦布鲁内尔大学的考斯特卡特便利店内，顾客如今可以使用能确认其身份的独特静脉分布图进行付款。由此推知,世界上首家使用手指静脉付款技术的超市就是考斯特卡特超市，故答案为A）。"
+        },
+        {
+          "no": 47,
+          "stem": "Making payments with the finger vein scanners in physical stores and submitting payments online___.",
+          "options": {
+            "A": "show the difference in how to link to shoppers'bank cards",
+            "B": "choose the same storage location for users'bank details",
+            "C": "yield the same better-than-expected results",
+            "D": "differ in the degree of difficulty in the payment process"
+          },
+          "answer": "B",
+          "explanation": "推理判断题。由定位句可知，顾客的银行卡详细信息随后被存入支付服务提供商Worldpay,这与网购时存储银行卡详细信息的方式一样。由上文可知,手指静脉扫描仪是用于超市，即实体店，由此推知，在实体店使用手指静脉扫描仪付款与网上付款选择了相同的方式存储用户的银行卡信息，故答案为B)。"
+        },
+        {
+          "no": 48,
+          "stem": "Fingerprint identification technology is ____.",
+          "options": {
+            "A": "widely applied in communication",
+            "B": "most exposed to cyber attacks",
+            "C": "likely to be duplicated from finger marks",
+            "D": "the safest way of biometric recognition"
+          },
+          "answer": "C",
+          "explanation": "事实细节题。定位段指出，先前的研究发现，广泛应用于手机上的指纹识别易受到黑客攻击，甚至能够从手机屏幕上残留的手指污迹中得以复制。由此可知，指纹识别技术有可能由于手机上残留的手指痕迹而遭到复制，故C)为答案。"
+        },
+        {
+          "no": 49,
+          "stem": "The finger vein scanners are already used to authenticate users to get into__.",
+          "options": {
+            "A": "universities",
+            "B": "police stations",
+            "C": "investment banks",
+            "D": "VIP sections"
+          },
+          "answer": "B",
+          "explanation": "事实细节题。定位段指出，静脉扫描仪也被用于出入戒备森严的英国警署，并至少在一家英国大型投资银行中被用于授权内部交易。由此可知，静脉扫描仪已被用于验证用户身份以便出入警署，故B)为答案。"
+        },
+        {
+          "no": 50,
+          "stem": "As to the technology developed by his company, Simon Binns pointed out that__.",
+          "options": {
+            "A": "there was no use paying with someone else's finger",
+            "B": "customers didn't have to waste energy memorizing ID numbers",
+            "C": "no severe safety accidents arose in its system",
+            "D": "neither Sthaler nor the sellers preserved customers' card details"
+          },
+          "answer": "D",
+          "explanation": "推理判断题。最后一段末句提到，任何银行卡的详细信息都不会存储在零售商或斯塔勒公司那里，而是存储在Worldpay那里，这和网购时的存储方式一样。该段第一句提到，西蒙•宾斯是斯塔勒公司的商务总监。由此推测，斯塔勒公司和卖方都不会保留用户的银行卡信息，故答案为D)。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "Questions 51 to 55 are based on the following passage.\nThe Trades Union Congress(TUC)has urged the government to use productivity gains from the greater use of robots and artificial intelligence to reverse planned changes to the state pension age.\nBefore its annual congress in Brighton, the TUC said higher levels of productivity thanks to technological innovation ought to bring greater benefits for working people. It said recent progress had mainly benefited business owners, rather than being shared across the workforce through better wages and working conditions.\nAnalysis from the accountants PricewaterhouseCoopers suggests GDP could receive a 10% boost from productivity gains linked to artificial intelligence by 2030,helping to bolster the British economy as it seeks to escape a period of weak output growth. That could relieve the pressure on workers to stay in employment into their late 60s, according to the TUC. The government announced in July that it would increase the state pension age from 67 to 68 between 2037 and 2039. Frances O'Grady, the TUC general secretary, said:\"Robots and AI could let us produce more for less, boosting national prosperity. But we need a debate about who benefits from this wealth, and how workers get a fair share. \"\"\nThere have been previous waves of technological advances since the first Industrial Revolution, when inefficient jobs have been replaced by machines or the number of people required to do work has been reduced. Such advances have not led to an overall loss of jobs, but have disrupted the type of work people do.\nThere are concerns that the current phase of innovation could be more damaging, while the rewards from higher productivity have not necessarily translated into higher wages. The latest available figures show low levels of unemployment unseen since the mid-1970s， but growth in real wages remains negative as inflation outstrips（超过）a sluggish（迟缓的）earnings growth.\nIn 1950,almost one in three workers worked in manufacturing, while one in twelve worked in professional and technical services. By 2016 the proportions had reversed, but the jobs lost in manufacturing were not replaced by jobs of similar or better quality in the communities affected. Wages in former industrial areas were still 10%low the national average.\nThe increase in the state pension age, which was controversially brought forward by seven years by the Work and Pensions Secretary,David Gauke, is expected to affect about 7 million people in their late 30s and early 40s. As well as reversing the move on the pension age, the TUC said workers should be given the right to a midlife career review, while firms should invest more in workplace training. At present, the UK invests just half of the EU average, it said. O'Grady said:\"Robots are not just terminators. Some of today's jobs will not survive, but new jobs will be created. We must make sure that tomorrow's jobs are no worse than today's.\"",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "According to the TUC, what should be the result of the application of robots and artificial intelligence?",
+          "options": {
+            "A": "Technological advances.",
+            "B": "Higher levels of productivity.",
+            "C": "Benefits for working people.",
+            "D": "More wealth of business owners."
+          },
+          "answer": "C",
+          "explanation": "事实细节题。第一段提到，使用机器人和人工智能可以提高生产率;第二段第一句提到,英国劳工联合会说,技术革新带来了更高的生产力水平，这应该给工人阶层带来更多裨益。技术革新就是指使用机器人和人工智能，可见英国劳工联合会认为机器人和人工智能的应用应该给工人阶层带来福祉，故C)为答案。"
+        },
+        {
+          "no": 52,
+          "stem": "The author cites the data from PricewaterhouseCoopers to",
+          "options": {
+            "A": "testify the impact of robots and AI",
+            "B": "provide proofs for the TUC's argument",
+            "C": "analyze causes of economic growth",
+            "D": "illuminate policies of the government"
+          },
+          "answer": "B",
+          "explanation": "推理判断题。定位句引用了普华永道会计师事务所的数据，说明人工智能对英国经济的助力作用，而第二段中英国劳工联合会认为，生产率提高、经济发展应该给工人阶层带来福祉。由此推知,普华永道的数据为英国劳工联合会的论断提供了支持，故答案为B )。"
+        },
+        {
+          "no": 53,
+          "stem": "Which of the following statements is Frances OGrady most likely to agree with?",
+          "options": {
+            "A": "Technological advances should result in people's well-being.",
+            "B": "Sixty-seven should be the upper limit for the state pension age.",
+            "C": "The cost saved by robots and AI should be shared among people.",
+            "D": "The use of robots and AI is bound to reduce the number of jobs."
+          },
+          "answer": "A",
+          "explanation": "推理判断题。由定位句可知，奥格拉迪说机器人和人工智能让人们以更低的成本制造更多的产品,促进国家繁荣，但是人们需要探讨由此带来的财富谁会从中受益，并提出工人们应分得自己应得的一：份。由此可知，奥格拉迪也认为技术进步应该旨在提高人民福祉，故答案为A )。"
+        },
+        {
+          "no": 54,
+          "stem": "It can be inferred that the waves of technological advances_",
+          "options": {
+            "A": "were the outcome of the Industrial Revolution",
+            "B": "tended to be more damaging than constructive",
+            "C": "slowly raised the real income of working people",
+            "D": "exerted a profound influence on the labor structure"
+          },
+          "answer": "D",
+          "explanation": "推理判断题。第四段提到，第一次工业革命后曾有过数次技术进步浪潮，但是并没有整体减少工作岗位，只是扰乱了人们的工作类型。第五段继续讲述现在所经历的技术进步的影响。第六段前两句指出，不同产业的就业人员比例发生了彻底改变。由此可知,技术进步对劳动力结构产生了深刻影响，故答案为D)。"
+        },
+        {
+          "no": 55,
+          "stem": "What can we learn about the proposal of David Gauke?",
+          "options": {
+            "A": "It reflects the real needs of economic growth.",
+            "B": "It has produced a widespread influence.",
+            "C": "It meets with strong opposition from the TUC.",
+            "D": "It will help to create new types of jobs."
+          },
+          "answer": "C",
+          "explanation": "推理判断题。定位句提到，英国就业与养老金大臣大卫• 高珂提出将退休年龄延长七年,这一提议预计将影响众多劳动者;而随后第二句中作者明确指出，英国劳工联合会要求推翻这个关于退休年龄的提议，故答案为C )。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "在中国，数百万计的人通过网络视频直播（live streaming）与世界分享他们的生活。网络视频直播并不是一个新概念。在中国，各种各样的在线直播应用程序层出不穷。这些应用程序也被用于商业目的，个人和公司都用它们来销售各种各样的产品。明星们也使用视频直播直接与粉丝互动。网络直播在人们的生活中扮演着重要角色，不仅让人们的生活变得越来越多样，而且让人与人之间的交流更加便捷、有趣。",
+    "reference": "Millions of people in China are sharing their lives with the world by online live streaming, which is not a new concept. In China, a variety of online live streaming applications have emerged one after another, and they are also used for commercial purposes, with individuals and companies using them to sell a wide range of products. Stars also use live streaming to directly interact with their fans. Online live streaming plays an important role in people's life, for it not only enables people's life to become more and more diverse, but also makes the communication among people more convenient and interesting."
+  }
+}
