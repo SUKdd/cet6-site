@@ -1,0 +1,617 @@
+{
+  "id": "mock-03",
+  "kind": "mock",
+  "title": "新东方模拟卷03",
+  "audio": "audio/CET6_模拟卷03_听力.mp3",
+  "writing": {
+    "prompt": "Directions: Suppose you are asked to give advice on whether school campuses should be open to the pubic at any time or in a limited period of time. Write an essay to state your opinion. You should write at least150 words but no more than 200 words.",
+    "model": "My View on Visiting School Campus\nRecently, whether school campuses should be open to the public at any time or in a limited period of time has sparked furious discussions. Those in favor of the former argue that as public institutions, schools should give access to visitors so that they can not only share educational resources but also enjoy scenic beauty and amazing culture atmosphere. In my viewpoint, school campuses should accommodate free visitors only during weekends, legal holidays and summer or winter breaks.\nTo begin with, as a place for education, academic research and talent training instead of scenic spots, schools should give high priority to education and safety concerns. Abiding by this principle, the universities can run well. But this doesn't mean schools must deny all visitors at any time. Those who have an overwhelming desire to visit universities are warmly welcomed during school holidays.\nIn conclusion, the universities can receive the public in a limited period of time, thereby satisfying both students and visitors.",
+    "analysis": "①开门见山，直入主题，点明此篇作文谈\n论的话题。②用not only…but also…句型引出正方观点。③表明自己的观点，即校园应该在周末、 法定节假日和寒暑假时段限时开放。④⑤用To begin with 论证学校应该把重点放在教育与安全方面。\n⑥⑦用But 话锋一转，提出第二个论据，学校放假期间，大学欢迎所有访客参观。总结上文，得出限时开放校园的结论，与首段论点呼应。加分亮点give access to 对……开放\naccommodate 容纳scenic spots 景点\npriority 优先考虑"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "The specialty of an applied linguist.",
+        "B": "The definition of second language acquisition.",
+        "C": "The causes of second language learning difficulty.",
+        "D": "The language competence of children and adults."
+      },
+      "answer": "C",
+      "explanation": "【题干】What are the two speakers mainly talking about?\n【原文定位】We know that you are an applied linguist specializing in second language acquisition. Could you please tell us what second language acquisition is?"
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Because they are not highly motivated.",
+        "B": "Because they are not quite curious.",
+        "C": "Because they are not rightly encouraged.",
+        "D": "Because they are not fully confident."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why is it difficult for old children and adults to learn another language?\n【原文定位】For example, time and interest.Old children and adults often have less time and motivation to learn a second language. Besides, we find that learners will experience difficulty when their mother tongue and the second language they are learning differ."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "They differ greatly with regard to vocabulary.",
+        "B": "They cause no language learning problems.",
+        "C": "They are similar in terms of grammar.",
+        "D": "They are both complicated and analytic."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn about Czech and English?\n【原文定位】M: This may be one of the issues, but this cannot be the whole story, as not all differences between languages cause difficulty.Research has found that many Czech speakers learning English were puzzled by grammatical constructions in which the two languages do not differ. W: Oh, really?"
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "They should be effective in most situations.",
+        "B": "They should be used to teach different languages.",
+        "C": "They should be based on translation and grammar.",
+        "D": "They should be adapted according to different conditions."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the man think of second language teaching methods？\n【原文定位】M: There again.No method is absolutely effective in all situations. I mean, it all depends on specific conditions."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "Is should be close to a city with colourful nightlife.",
+        "B": "Is should make your life convenient and meaningful.",
+        "C": "Is should enable a person to enjoy nightclubs and discos.",
+        "D": "Is should match with the buyer’s character."
+      },
+      "answer": "D",
+      "explanation": "【题干】What dies the man say about the location of a house?\n【原文定位】M: Right.Because it is where you plan to spend a large part of your life, or, indeed, the rest of your life in some circumstances. If you are a very sociable person who enjoys nightclubs and discos, you may consider something close to a city."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "City outskirts.",
+        "B": "The downtown.",
+        "C": "The rural area.",
+        "D": "The coastal city."
+      },
+      "answer": "A",
+      "explanation": "【题干】What location dose the man suggest when considering transport?\n【原文定位】Indeed, we spend most of our life at work, and you don't want to spend two or more hours every day travelling to work, do you?Therefore, transport is of the utmost importance. City suburbs, however, are often conveniently located for commuting to work, or for shopping, without being in the heart of a busy city."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "They are more expensive than those in cities.",
+        "B": "They might be cheaper than those in cities.",
+        "C": "They are surprisingly low in price.",
+        "D": "They are especially large in size."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about suburban houses according to the man?\n【原文定位】W: But houses in the suburbs are far more expensive than those in cities. M: They seem to be, but actually houses located in cities can often exceed the price of suburban houses."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "A house should be away from a busy street or main road.",
+        "B": "A house should be close to famous schools.",
+        "C": "The number of children of a family decides where to live.",
+        "D": "A family affects the size of a house."
+      },
+      "answer": "D",
+      "explanation": "【题干】What can we learn from the conversation?\n【原文定位】If you have children, or plan to have children, location is a very important factor.Ana of course, remember that a family influences the size of the property. Questions 5 to 8 are based on the conversation you have just heard."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Asking him or her the same question repeatedly.",
+        "B": "Looking into his or her eyes when questioning.",
+        "C": "Analyzing his or her verbal expression.",
+        "D": "Observing his or her body language."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the traditional way of catching someone who is lying?\n【原文定位】Section B Passage One What is the best way to catch someone who is telling a lie?For a long time, the traditional method of identifying liars was to watch their body language, including facial expressions. What if person appears to be nervous?"
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "Giving him or her a cigarette.",
+        "B": "Talking with him or her.",
+        "C": "Investigating him or her in advance.",
+        "D": "Letting him or her to chat to others."
+      },
+      "answer": "B",
+      "explanation": "【题干】What is the best way to search out a liar according to the researchers in the UK?\n【原文定位】Talking, it seems, is the best way to smoke out a liar. That is what researchers in the United Kingdom found our recently."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "Using facial expressions is the most common way.",
+        "B": "Chatting is the most widely used way.",
+        "C": "Using body language only works by accident.",
+        "D": "Talking is the easiest way to use."
+      },
+      "answer": "C",
+      "explanation": "【题干】What dose the speaker say about identifying liars?\n【原文定位】The study found that these conversation-based techniques can help you recognize when a person is lying to you.However, using body language and facial expressions to catch someone in a lie is really hard. And it only works, seemingly, by chance."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Telling them to look both ways for cars.",
+        "B": "Telling them to follow other pedestrians.",
+        "C": "Telling them not to look around.",
+        "D": "Telling them not to race against time."
+      },
+      "answer": "A",
+      "explanation": "【题干】How do parents teach their children to cross the street safely?\n【原文定位】Passage Two Parents usually teach their children how to cross the street safely by looking both ways for cars. But do they also teach them to put away their cell phones?"
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "$ 15 to $ 24.",
+        "B": "$ 15 to $ 99.",
+        "C": "$ 24 to $ 99.",
+        "D": "$ 15 to $ 19."
+      },
+      "answer": "B",
+      "explanation": "【题干】How much will you be fined if you cross a Honolulu street while looking at your phone?\n【原文定位】Texting while crossing the street will soon be banned in the city. Beginning on October 24, you could be fined from $ 15 to $ 99 if you step into a Honolulu street while looking at your phone."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "To establish a friendly traffic system.",
+        "B": "To raise public awareness of safety.",
+        "C": "To build a more civilized city.",
+        "D": "To reduce the casualties of road accidents."
+      },
+      "answer": "D",
+      "explanation": "【题干】What is the purpose of Honolulu's law of banning distracted walking?\n【原文定位】The law's creators hope it will lower the number of people hit and killed by cars in the city. Mayor Kirk Caldwell told Reuters news agency: \"We hold the unfortunate distinction of being a major city with more pedestrians being hit in crosswalks, particularly our seniors, than almost any other city in the country.\" The law includes all electronic devices with screens: cell phones, tablets, gaming devices, digital cameras and laptop computers,The law does permit an exception."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "It is strict with the seniors.",
+        "B": "It includes most of the electronic devices.",
+        "C": "It is now welcomed by all the states.",
+        "D": "It permits an exception in an emergency."
+      },
+      "answer": "D",
+      "explanation": "【题干】What can we learn about the law?\n【原文定位】Mayor Kirk Caldwell told Reuters news agency: \"We hold the unfortunate distinction of being a major city with more pedestrians being hit in crosswalks, particularly our seniors, than almost any other city in the country.\" The law includes all electronic devices with screens: cell phones, tablets, gaming devices, digital cameras and laptop computers,The law does permit an exception. Pedestrians may use such devices in the street to call emergency services and rescue workers, such as firefighters and police officers."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "To make sure that they have a clear goal.",
+        "B": "To assist them in choosing a suitable college.",
+        "C": "To identify whether they should go to college to study further.",
+        "D": "To help them decide whether to go to college and what to study."
+      },
+      "explanation": "【原文定位】Also, most high schools in the United States and many other countries employ guidance counselors for this exact purpose.A big part of the job of a counselor is asking students what they want to do after high school. They ask these questions to help students decide if college is right for them, as well as identify what a student might want to study."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "Take some form of standardized test.",
+        "B": "Get a certificate of their language level.",
+        "C": "Apply for a visa in advance.",
+        "D": "Send in their resume and a cover letter."
+      },
+      "answer": "A",
+      "explanation": "【题干】What do most American colleges and universities ask applicants to do?\n【原文定位】Education USA offers non-US citizens advice and information about American colleges and universities.For example, most schools require students to take some form of standardized test. This test shows a student's level of academic performance."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "The adaptation process.",
+        "B": "The difficult courses.",
+        "C": "The tuition fee.",
+        "D": "The study-life balance."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is the biggest problem for college students according to Leizear?\n【原文定位】And, perhaps most importantly, Education USA helps students find ways to pay for their education.Leizear says paying for higher education can be the biggest barrier to college students, both in the United States and overseas. Most US colleges and universities offer students some form of financial assistance."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "It sells fresh vegetables and fruits to city dwellers.",
+        "B": "It endeavors to reduce Nigeria’s dependence on food imports.",
+        "C": "It focuses on growing healthy and green vegetables.",
+        "D": "It aims at health conscious people all over the country."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about Fresh Direct Nigeria?\n【原文定位】She is chief executive officer of a company called Fresh Direct Nigeria.It seeks to reduce the country's dependence on food imports by growing cabbage and other vegetables in containers. First Direct Nigeria is designed for the expanding class of health conscious people who in the city.A business called Grit Systems Systems Engineering manufactures a device for measuring energy use."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "Measuring water consumption.",
+        "B": "Measuring energy use.",
+        "C": "Collecting household waste.",
+        "D": "Reading bar codes."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the device made by Grit Systems Engineering used for?\n【原文定位】First Direct Nigeria is designed for the expanding class of health conscious people who in the city.A business called Grit Systems Systems Engineering manufactures a device for measuring energy use. The company is the idea of Ifedayo Oludapo."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "It is experiencing a recession.",
+        "B": "It is now rater stable.",
+        "C": "It depends on technology.",
+        "D": "It supports state-owned business."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the speaker say about the Nigerian economy?\n【原文定位】He won a prize of more than $ 8,000.Last week, the Nigerian economy entered into a recession for the first time in more than 20 years. Government revenue is sharply reduced because of the drop in oil prices worldwide."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "They can be as successful as him.",
+        "B": "They are rather energetic.",
+        "C": "They are rater promising.",
+        "D": "They need support from the world."
+      },
+      "answer": "C",
+      "explanation": "【题干】How does Mark Zucherberg think of the entrepreneurs and developers in Nigeria?\n【原文定位】He spoke at the end of his first visit to Nigeria. \"You know, this trip has really blown me away by the talent of the entrepreneurs and developers in this country and by the focus on building something that's gonna make a difference and gonna make a change. I think that if you keep on doing this you're not only gonna shape Nigeria and all of Africa, but the whole world.\" Nigerian government officials hope one of the startup companies can be as successful as Facebook."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Workers must obey the growing order of plants.",
+        "B": "Workers can control the plants’ growing speed.",
+        "C": "Plants are grown in sands.",
+        "D": "Plants are grown indoors."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the speaker say about vertical farms?\n【原文定位】Recording Three As experts warn of a coming food crisis, the vertical farming industry aims to create plants that offer more nutritional value and require fewer resources.In vertical farms, plants are grown indoors. Workers control the climate and closely monitor each plant's growth."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "It grows crops at the same rate throughout the year.",
+        "B": "It is a newly established indoor-farming company.",
+        "C": "It is now growing 250 kinds of greens and herbs.",
+        "D": "It needs more water to grow crops."
+      },
+      "answer": "A",
+      "explanation": "【题干】What can we learn about AeroFarms?\n【原文定位】AeroFarms grows crops at the same rate throughout the year. The methods it uses lower soil erosion."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "The number of calories.",
+        "B": "The nutrition levels.",
+        "C": "The different flavours.",
+        "D": "The cooking methods."
+      },
+      "answer": "B",
+      "explanation": "【题干】What should people focus on in terms of food according to Rosenberg?\n【原文定位】It makes eating your vegetables so much more exciting and so much more fun.\" Rosenberg said AeroFarms is helping the world deal with a growing food shortage.He said people must change their focus from the number of calories they consume to the nutrition levels of the foods they eat. Recent World Bank studies predict that an estimated global population of 9 billion in 2020 will require at least 50 percent more food."
+    }
+  ],
+  "cloze": {
+    "passage": "House dust amounts of just three micrograms were shown to affect the cells-far lower than the mass of dust children are exposed to daily. Small amounts of house dust containing compounds of environmental__26__could be playing a role in the growth of fat cells. Tesearchers from the American Chemical Society have found that compounds called endocrine-disrupting chemicals(EDCs)found in house dust can__27__fat cells to accumulate more fat. In the study, fat cells accumulated an__28__type of fat called triglycerides as a result of house dust being added to the lab petri dishes. EDCs are synthetic or__29__occurring compounds that can replicate the body's hormones. Evidence from animal studies has also suggested that early life__30__to some EDCs can cause weight gain in later life. EDCs are commonly found in consumer goods and eventually end up in indoor dust. House dust is then__31__,ingested and absorbed through the skin. An__32__50 milligrams accumulated house dust is consumed every day by children, according to the US Environmental Protection Agency. The researchers collected samples of indoor dust from 11 homes in North Carolina. Extracts from seven of the 11 dust samples triggered the fat cells to__33__into mature fat cells and accumulate triglycerides. Only one of the dust samples had no effect. In nine of the samples, the house dust spurred the cells to__34__and by doing so, create a larger pool of precursor fat cells. The fat cells used in the study were mouse cell models which are frequently used to test compounds for__35__effects on the accumulation of the triglyceride fats. In one of the 44 house dust contaminants tested, a substance commonly found in plastics was found to have the strongest fat-producing effects.",
+    "bank": {
+      "A": "additional",
+      "I": "inhaled",
+      "B": "artificially",
+      "J": "naturally",
+      "C": "connection",
+      "K": "pollutants",
+      "D": "develop",
+      "L": "positive",
+      "E": "divide",
+      "M": "potential",
+      "F": "estimated",
+      "N": "spur",
+      "G": "exhaled",
+      "O": "stir",
+      "H": "exposure"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "K",
+        "explanation": "空格前是形容词environmental，之后是谓语could be playing，故此处应填入名词。空格所在处意为\"含有环境_______的化合物\"，再结合上文的dust 可知，此处应填入K)pollutants\"污染物\"。"
+      },
+      {
+        "no": 27,
+        "answer": "N",
+        "explanation": "空格前是情态动词can，之后是名词词组fat cells，因此此处应填入动词原形。Spur sb./sth. to do sth.是固定搭配,意为\"促进、刺激、加速某人做某事/某事的形成\"，此处指室内灰尘会刺激脂肪细胞积聚更多的脂肪，故N) spur 为答案。"
+      },
+      {
+        "no": 28,
+        "answer": "A",
+        "explanation": "空格前是an，后面是名词type，故此处应填入元音开头的形容词。备选项中只有additional 和estimated 符合要求。此处提到，把室内灰尘加入实验室的器皿中后发现脂肪细胞积累了_______类型的脂肪，名为甘油三酸酯。此处应该是\"另一种\"的意思，故A) additional 为答案。"
+      },
+      {
+        "no": 29,
+        "answer": "J",
+        "explanation": "空格前为or，之后为现在分词occurring 作形容词修饰compounds，故此处应填入副词。or 之前的synthetic 指\"人工的，合成的\"，or 暗示前后语义相反，故答案为J) naturally\"自然地，天然形成地\"。"
+      },
+      {
+        "no": 30,
+        "answer": "H",
+        "explanation": "空格位于宾语从句中，且该从句缺少主语，因此此处需要填入名词。根据上下文语义，此处是指生命早期______内分泌干扰物对以后体重的影响，此处应是\"接触\"的意思，exposure to 为固定搭配，意为\"接触，暴露于……\"，故H) exposure 为答案。"
+      },
+      {
+        "no": 31,
+        "answer": "I",
+        "explanation": "空格前是is then，之后是ingested and absorbed，由and 可知，此处是三个并列的动词过去分词形式，与is 构成被动语态。备选项中只有estimated、exhaled 和inhaled 符合要求，根据上下文语义，此处指室内灰尘应是通过皮肤先吸入才能有之后的ingested and absorbed，故答案为I) inhaled\"呼入，吸入\"。"
+      },
+      {
+        "no": 32,
+        "answer": "F",
+        "explanation": "空格前是an，之后是50 milligrams,故此处应填入元音开头的形容词。备选项中符合要求的只有estimated。根据之后的语义，孩子每天吸入的室内灰尘_______50 毫克，可以推断此处应指\"估计、估算是50 毫克\"，故答案为F) estimated。"
+      },
+      {
+        "no": 33,
+        "answer": "D",
+        "explanation": "空格前是不定式符号to，之后是介词into。且根据前面的位谓语动词triggered 可知其搭配结构是trigger sht. to do sth.意为\"引发……去做……\"，故此处应填入动词原形。根据上下文语义，此处指脂肪细胞变成成熟的脂肪细胞，并积累了甘油三酸酯，表达事物发展的过程。结合各选项，只有D) develop 符合要求，develop into 为固定搭配，意为\"发展成……\"。"
+      },
+      {
+        "no": 34,
+        "answer": "E",
+        "explanation": "空格前是不定式符号to，推出此处应填入动词原形，空格所在的谓语是spurred，spur sth. to do sth.意为\"促进、刺激、加速某事……\"。根据下文中产生更多的钱脂肪细胞可知，此处是指刺激脂肪细胞分解，故答案为E) divide \"把……分成若干份\"。"
+      },
+      {
+        "no": 35,
+        "answer": "M",
+        "explanation": "空格前是for，之后是effects，故应填入形容修饰effects。根据上下文语义，此处指试验中用到的脂肪细胞是老鼠的细胞模型，经常用它来检测化合物对甘油三酸酯脂肪的潜在影响，故答案为M) potential\"潜在的，有可能的\"。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Have Smartphones Destroyed a Generation?",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "I've been researching generational differences for 25 years, starting when I was a 22-year-old doctoral student in psychology. Typically, the characteristics that come to define a generation appear gradually, and along a continuum. Beliefs and behaviors that were already rising simply continue to do so. Millennials, for instance, are a highly individualistic generation, but individualism had been increasing since the Baby Boomers turned on, tuned in, and dropped out. I had grown accustomed to line graphs of trends that looked like modest hills and valleys."
+      },
+      {
+        "label": "B",
+        "text": "Around 2012, I noticed abrupt shifts in teen behaviors and emotional states. The gentle slopes of the line graphs became steep mountains and sheer cliffs, and many of the distinctive characteristics of the Millennial generation began to disappear. In all my analyses of generational data-some reaching back to the 1930s-I had never seen anything like it."
+      },
+      {
+        "label": "C",
+        "text": "At first I presumed these might be blips(短暂的问题或变故)，but the trends persisted, across several years and a series of national surveys. The changes weren't just in degree, but in kind. The biggest difference between the Millennials and their predecessors was in how they viewed the world; teens today differ from the Millennials not just in their views but in how they spend their time. The experiences they have every day are radically different from those of the generation that came of age just a few years before them."
+      },
+      {
+        "label": "D",
+        "text": "What happened in 2012 to cause such dramatic shifts in behavior? It was after the Great Recession, which officially lasted from 2007 to 2009 and had a starker effect on Millennials trying to find a place in a sputtering economy. But it was exactly the moment when the proportion of Americans who owned a smartphone surpassed 50 percent."
+      },
+      {
+        "label": "E",
+        "text": "The more I pored over yearly surveys of teen attitudes and behaviors, and the more I talked with young people, the clearer it became that theirs is a generation shaped by the smartphone and by the concomitant(伴随的)rise of social media. I call them iGen. Born between 1995 and 2012, members of this generation are growing up with smartphones, have an Instagram account before they start high school, and do not remember a time before the internet. iGen's oldest members were early adolescents when the iPhone was introduced, in 2007, and high-school students when the iPad entered the scene, in 2010. A 2017 survey of more than 5,000 American teens found that three out of four owned an iPhone."
+      },
+      {
+        "label": "F",
+        "text": "The advent of the smartphone and its cousin the tablet was followed quickly by hand-wringing about the harmful effects of \"screen time.\" But the impact of these devices has not been fully appreciated, and goes far beyond the usual concerns about curtailed attention spans. The arrival of the smartphone has radically changed every aspect of teenagers' lives, from the nature of their social interactions to their mental health. These changes have affected young people in every corner of the nation and in every type of household. The trends appear among teens poor and rich; of every ethnic background; in cities, suburbs, and small towns. Where there are call towers, there are teens living their lives on their smartphone."
+      },
+      {
+        "label": "G",
+        "text": "To those of us who fondly recall a more analog adolescence, this may seem foreign and troubling. The aim of generational study, however, is not to succumb to nostalgia for the way things used to be; it's to understand how they are now. Some generational changes are positive, some are negative, and many are both. More comfortable in their bedrooms than in a car or at a party, today's teens are physically safer than teens have ever been. They're markedly less likely to get into a car accident and, having less of a taste for alcohol than their predecessors, are less susceptible to drinking's attendant ills."
+      },
+      {
+        "label": "H",
+        "text": "Psychologically, however, they are more vulnerable than Millennials were: Rates of teen depression and suicide have shyrocketed since 2011. It's not an exaggeration to describe iGen as being on the brink of the worst mental-health crisis in decades. Much of this deterioration can be traced to their phones. Even when a seismic(重要的)event-a war, a technological leap, a free concert in the mud-plays an outsize role in shaping a group of young people, no single factor ever defines a generation. Parenting styles continue to change, as do school curricula and culture, and these things matter. But the twin rise of the smartphone and social media has caused an earthquake of a magnitude we've not seen is very long time, if ever. There is compelling evidence that the devices we've placed in young people's hands are having profound effects on their lives-and making them seriously unhappy."
+      },
+      {
+        "label": "I",
+        "text": "The allure of independence was so powerful to previous generations. However, it now holds less sway over today's teens, who are less likely to leave the house without their parents. The shift is stunning: 12th-graders in 2015 were going out less often than eighth-graders did as recently as 2009."
+      },
+      {
+        "label": "J",
+        "text": "Today's teens are also less likely to date. The initial stage of courtship, which Gen Xers called \"liking\" (as in \"Ooh, he likes you!\"),kids now call \"talking\"-an ironic choice for a generation that prefers texting to actual conversation. After two teens have \"talked\" for a while, they might start dating. But only about 56 percent of high-school seniors in 2015 went out on dates; for Boomers and Gen Xers, the number was about 85 percent."
+      },
+      {
+        "label": "K",
+        "text": "The decline in dating tracks with a decline in sexual activity. The drop is the sharpest for ninth-graders, among whom the number of sexually active teens has been cut by almost 40 percent since 1991. The average teen now has had sex for the first time by the spring of 11th grade, a full year later than the average Gen Xer. Fewer teens having sex has contributed to what many see as one of the most positive youth trends in recent years: The teen birth rate hit an all-time low in 2016, down 67 percent since its modern peak, in 1991."
+      },
+      {
+        "label": "L",
+        "text": "Even driving, a symbol of adolescent freedom inscribed in American popular culture, from Rebel Without a Cause to Ferris Bueller's Day Off, has lost its appeal for today's teens. Nearly all Boomer high-school students had their driver's license by the spring of their senior year; more than one in four teens today still lack one at the end of high school. For some, Mom and Dad are such good chauffeurs that there's no urgent need to drive. \"My parents drove me everywhere and never complained, so I always had rides,\" a 21-year-old student in San Diego told me. \"I didn't get my license until my mom told me I had to because she could not keep driving me to school.\" She finally got her license six months after her 18th birthday. In conversation after conversation, teens described getting their license as something to be nagged into by their parents-a notion that would have been unthinkable to previous generations."
+      },
+      {
+        "label": "M",
+        "text": "Independence isn't free-you need some money in your pocket to pay for gas, or for that bottle of schnapps. iGen teens aren't working(or,managing their own money). Statistically, in the late 1970s, 77 percent of high-school seniors worked for pay during the school year; by the mid-2010s, only 55 percent did. The number of eighth-graders who work for pay has been cut in half. These declines accelerated during the Great Recession, but teen employment has not bounced back, even though job availability has."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Millennials and their former generations viewed the world in a way different from teens do today.",
+        "answer": "C",
+        "explanation": "定位句指出，千禧一代和其前辈的最大不同主要体现在如何看待世界。但是，当代青少年与他们的差别不仅是世界观不同，在如何利用时间方面也存在差异。题干中former generations 对应原文中的predecessors，题干是对定位句的同义转述，故选C)。"
+      },
+      {
+        "no": 37,
+        "statement": "It is obvious that iGen teene are deeply influenced by cellphone as well as social media.",
+        "answer": "E",
+        "explanation": "E）段定位句指出，当代青少年深受智能手机及社交媒体的影响，题干中的obvious 对应原文中的clearer;influrenced 对应原文中的shaped，题干是对定位句的同义转述，故选E)。"
+      },
+      {
+        "no": 38,
+        "statement": "Teens behavior changed suddenly at the time when over half of Americans had smartphones.",
+        "answer": "D",
+        "explanation": "D 段指，出2007--2009 年的经济大萧条对千禧一代影响很大。而恰逢此时，美国人拥有智能手机的比例超过了50%。约在2012 年，也就是经济大萧条之后，青少年的行为产生激变。题干中的changed suddenly 对应原文中的dramatic shifts; over half of Americans 对应原文中的the proportion of Americans…surpassed 50 percent,故选D)。"
+      },
+      {
+        "no": 39,
+        "statement": "Physically speaking, today's teens are much safer than ever before, which is one of the positive outcomes of smartphones.",
+        "answer": "G",
+        "explanation": "定位句指出，代际的变化既是有积极的一面，也有消极的一面。当代青少年更喜欢待在自己的房间而不是出去开车或参加聚会，因此人身安全比以往更有保障。题干中Physically…safer than ever before 对应原文中的physically safer than teens have ever been, 故选G)。"
+      },
+      {
+        "no": 40,
+        "statement": "The author's study is more than two decades, which shows that a generation has relatively stable characteristics.",
+        "answer": "A",
+        "explanation": "定位句指出，作者从22 岁攻读心理学博士开始至今研究代际差异已经25 年，发现一代人的特点是渐进改变的，而信仰和行为也呈现出相同的特点。题干是对定句句的推断总结，故选A)。"
+      },
+      {
+        "no": 41,
+        "statement": "Teen agers nowadays prefer chatting online for some time before they may have a date.",
+        "answer": "J",
+        "explanation": "J)段指出，现在的青少年不太愿意约会，以前的孩子在谈恋爱的起始阶段互称\"喜欢\"，现在则互称\"交谈\"。而在\"交谈\"一段时间后再开始约会。题干中的chatting online 对应原文中的\"talked\"; for some time 是对原文中的for a while 的同义转述，故选J)。"
+      },
+      {
+        "no": 42,
+        "statement": "Although many factors influence the teens today, nothing can be compared to those from the smartphone and social media.",
+        "answer": "H",
+        "explanation": "H)段指出，甚至一项重要活动都能塑造一代人，比如，战争、技术革新等。但是，智能手机与社交媒体带来的改变确实前所未有的。题干中的nothing can be compared to those from the smartphone and social media 是对定位句中the twin rise of the smartphone and social media has caused an earthquake of a magnitude 的同义转述，故选H)。"
+      },
+      {
+        "no": 43,
+        "statement": "Jobs for the young are sufficient today, but they are unwilling to work for pay.",
+        "answer": "M",
+        "explanation": "M 段指出，独立需要成本。以前，青少年会打零工存钱获取独立。但是，当代选择打工赚钱的青少年人数比例在减少。在经济大叔萧条后工作机会反弹的情况下，当代青少年选择打工赚钱的比例却并未回升。题干中Jobs for the young are sufficient 对应原文中的job availability has，故选M）。"
+      },
+      {
+        "no": 44,
+        "statement": "Today's American teenagers have been changed into a generation heavily dependent on their smartphone.",
+        "answer": "F",
+        "explanation": "F)段指出，智能手机和平板电脑带来了负面影响，影响了孩子的社交甚至影响了他们的精神健康。这一变化涉及各家各户，无论贫富、宗教、居住地。可以说他们是活在智能手机的一代。题干中的heavily dependent on… 对应原文中的living their lives on…,故选F)。"
+      },
+      {
+        "no": 45,
+        "statement": "Having driver's licence was once treated as important, but teens nowadays do not think much of it.",
+        "answer": "L",
+        "explanation": "L)段指出，驾照对现在的青少年而言不太有吸引力。婴儿潮一代刚上高中时就大多都有驾照，但如今的一代直到高中将结束时，还有超过25%的青少年没有拿到驾照。题干中的not think much of it 对应原文中的has lost its appeal,故选L)。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "The internet mirrors society, reflecting our strengths and weaknesses. A healthy society and a healthy internet share the same vital forces: individuals taking action, making things, solving problems, and ultimately building our own environment. We need both technology and social commitment to create spaces where healthy democracies will flourish.\nAs citizens, we have a right and a responsibility to participate in democracy for it to work. Today we see technology-specifically the internet-enabling rich new ways to participate in democracy. The internet lets citizens swiftly tune in to world events, discuss the implications, organize campaigns, project their voices, and force change. Through the internet, democratically elected leaders can more easily hear diverse voices. By making political activities more transparent, the internet helps citizens hold politicians more accountable. It has created a sea change for democratic political discourse, offering a global soapbox(即兴演讲台)like none other.\nWe also see the internet magnifying the polarization of our societies and the rise of vitriol, hate speech and misinformation. This amplification is made possible by the internet and centralized social media platforms, which combine to create mass echo chambers. However the core issues live within the nature of our societies themselves. So today the internet reflects richness, divisiveness and areas where hope and opportunities to improve one's own life are not as widely available as we would like.\nThe ease with which \"fake news\" can be disseminated(散布)online presented an opportunity to capitalize on existing social discontent by distributing misinformation for financial gain. We saw this happen in the latest US election cycle when egregiously fabricated stories published solely for profit circulated widely in social media Pizzagate. The Pope endorses a presidential candidate. Florida imposes Sharia law. Though these stories were clearly false, each was published online, consumed, shared and viewed by millions of people. And yet we need to ask: How different are these articles from standard \"clickbait\"(标题党)that sensationalizes the truth in order to drive traffic?\nThe stakes are high when bad actors misappropriate the internet and position fake news to drown out facts for personal gain. Misinformation spread online has the power to influence people's understanding of real world events. Millions of internet users have no way to quickly assess whether claims are true or false. All of this adds up to loss of trust in core institutions as a source of good information and trustworthy community. But the loss is further compounded. Democracy relies on the free flow of good information and human connection, and when people believe they can't trust anyone, democracy is weakened.\nTechnology alone will not solve the problem, but technology combined with human intent, economic investment, and development policies can make immense positive changes.\nThe world today is in a disruptive state, and it's clear that the connection of technology to social impact is deeply needed so that communities of goodwill can grow, trust in the internet and information will rebound and democracy will thrive. We have to apply ourselves to this challenge. Otherwise we will have wasted a rare and precious opportunity.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "What can be inferred from the new approaches provided by the internet to take part in democracy?",
+          "options": {
+            "A": "The modern information explosion gives a voice to citizens.",
+            "B": "The internet allows dissenting voices to be heard by all leaders.",
+            "C": "Politicians become more responsible because of government websites.",
+            "D": "Democratic political discourse has been altered dramatically by the internet."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的new approaches 和take part in democracy 定位到原文第二段第二至六句。详解：推理判断题。本题考查互联网所提供的参与民主的新途径的信息。第二段第二句提到，如今我们看到科技--尤其是互联网--提供了大量参与民主的新途径。接下来的四句分别从四个方面进行论述。该段末句指出，它使民主政治言论发生了翻天覆地的变化，提供了一个与众不同的全球即时演讲台，前面三句都在介绍互联网提供的参与民主的新途径。由此推测，末句中的it 指代互联网，故答案为D)。A)\"现代信息爆炸让公民发出自己的声音\"是对第二段第三句的曲解，该句指出互联网让公民迅速了解世界大事、讨论其影响、组织竞选、表达观点，并促使改变，这些与现代信息爆炸没有关系，故排除；B)\"互联网让所有领导人听到不同的声音\"与原文表述不符，该段第四句提到互联网，民主选举出的领导人能够更容易地听到不同的声音，而不是所有领导人，选项过于绝对，故排除；C)\"由于政府的网站，政治家们变得更负责了\"，原文并未提及政府的网站，而是指通过使政治活动更加透明，互联网帮助公民促使政治家更负责，故排除。"
+        },
+        {
+          "no": 47,
+          "stem": "What does the word “vitriol” in Para. mean?",
+          "options": {
+            "A": "Bitter remarks.",
+            "B": "Public praise.",
+            "C": "Complimentary words.",
+            "D": "Retrospective fear."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的\"vitriol\" in Para. 3 定位到第三段第一句。详解：语义理解题。本题考查vitriol 的词义。定位句提到，我们也看到互联网加剧了社会的两极分化和vitriol、 仇恨言论及错误信息的泛滥。结合句意可知，该句在讲述互联网的负面影响而。而vitriol 与hate speech 和misinformation 并列，由此推测，vitriol 的词义应该是\"仇恨言论\"和\"错误信息\"类似的贬义词。因此，该词与A) 的意义相近，意为\"刻薄评论\"，故为答案。B)\"公众的称赞\"和C)\"恭维话\"均为褒义词，明显与原文不符，故排除；D)\"后怕\"为中性词，并且原文内容无关，故排除。"
+        },
+        {
+          "no": 48,
+          "stem": "By citing the examples of Pizzagate, the Pope and Florida, the author intends to show that_______.",
+          "options": {
+            "A": "the made-up stories can circulate quickly among the public",
+            "B": "fabricated stories are more common in American political season",
+            "C": "the profit motive drives fake news spread widely online",
+            "D": "false news is completely different from standard “clickbait”"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的Pizzagate、the Pope 和Florida 定位到原文第四段前五句。详解：事实细节题。本题考查作者以三个例子为证说明的观点。作者在该段中举了三个例子，通常来讲，例子支撑其所在位置前后的观点。作者在该段第一句提到，\"假新闻\"能在网上轻易传播，这为那些利用人们对现有社会的不满，散布错误信息并从中牟利的人提供了机会。紧接着第二句中指出该问题也出现在最近的美国选举周期中。随后以比萨门事件、教皇公开支持一名总统候选人、佛罗里达强行实施伊斯兰教法为例，阐述了美国选举周期中，仅仅为了牟利而被过分捏造的故事在社交媒体上大肆流传，故答案为C)\"牟利动机促使假新闻在网上广为流传\"。A)\"捏造的故事在公众中迅速传播\"与该段内容不符，该段主要在讲述捏造的故事在网上广为流传，而不是在公众中迅速传播，故排除；B)\"捏造的故事在政治季更常见\"是对该段第二句的曲解，该句只是提到在最近的美国选举周期中也出现了在网上散布错误信息来牟利的现象，并未强调该问题在政治季更常见，故排除；D)\"假新闻与常规型'标题党'截然不同\"与原文表述相反，该段末句发问：这些文章与为了带来流量而炒作真相的常规型\"标题党\" 又有何区别呢？表明假新闻与常规型\"标题党\"本质上是一样的，都是为了吸引流量而歪曲或炒作，故排除。"
+        },
+        {
+          "no": 49,
+          "stem": "When someone spread misinformation online to cover up the truth for their own profit, it has negative effects on___.",
+          "options": {
+            "A": "people’s comprehension of what happened in the offline and online world",
+            "B": "network users’ verifying the authenticity of information posted online",
+            "C": "public faith in crucial government institutions",
+            "D": "the free flow of reliable information"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的spread misinformation online 、cover up the truth 和negative effects 定位到原文第五段。详解：推理判断题，本题考查人们为了私利而在网上传播错误信息掩盖事实所带来的负面影响。定位段第一句提到，当惯犯们为了谋取私利而滥用互联网并发布假新闻来淹没事实时，代价是很大的。接下来的五句分别从四个方面介绍了其风险。该段第三句提到，数百万的互联网用户无法快速判断这些说法的真假，由此可知，这给互联网用户判断网上信息的真假带来了负面影响，故答案为B)。A)\"人们对现实世界和网络世界所发生的事情的理解\"与原文表述不符，该段第二句指出网上传播的错误信息足以影响人们对现实世界事件的理解，并未提及网络世界事件，故排除；C)\"重要政府机构的公信力\"是对该段第四句的曲解，该句提到这一切造成人们对作为良好信息和可靠社区来源的核心机构丧失了信心，由as a source of good information and trustworthy community 可知，此处的核心机构是指新闻机构，而不是政府机构，故排除；D)\"可靠信息的自由流动\"，该段末句提到民主依赖于真实信息的自由流通和人际沟通，但当人们不信任他人时，民主就被削弱了。由此可知，为了私利而在网上传播错误信息掩盖事实是对民主造成了负面影响，而不是对可靠信息的自由流动，故排除。"
+        },
+        {
+          "no": 50,
+          "stem": "What is the author’s attitude towards the power of the internet?",
+          "options": {
+            "A": "Positive.",
+            "B": "Negative.",
+            "C": "Subjective.",
+            "D": "Objective."
+          },
+          "answer": "D",
+          "explanation": "定位：根据题干定位到原文第二段和第三段。详解：观点态度题。本题考查作者对互联网力量的评价。第二段提到互联网的优点：提供了大量参与民主的新途径。然后作者又在第三段提到互联网的缺点：加剧了我们社会的两极分化和刻薄抨击、仇恨言论及错误信息的泛滥。由此可以判断作者对互联网力量持客观态度，既有褒奖也有批评，故D)为答案。A)\"肯定的\"和B)\"否定的\" 都过于片面，均排除；C)\"主观的\"与原文表述相反，故排除。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "The night of December 16, 1773, dozens of Massachusetts colonists quietly boarded three ships and dumped what would now be close to $ 1 million worth of British tea into Boston Harbor.\nThe Sons of Liberty painted their faces and dressed like Native Americans. They barely spoke, to avoid revealing their identities. \"There appeared to be an understanding that each individual should volunteer his services, keep his own secret, and risk the consequence for himself,\" one of them wrote. It worked. Only a single person was caught.\nWhat if the British had access to modern surveillance technology? What if they'd had access to face recognition?\nFrom the Boston Tea Party to the printing of Common Sense, the ability to dissent-and to do it anonymously-was central to the founding of the United States. Anonymity was no luxury: It was a crime to advocate separation from the British Crown. It was a crime to dump British tea into Boston harbor. This trend persists. Our history is replete(充满)with moments when it was a \"crime\" to do the right thing, and legal to inflict injustice.\nThe latest crime-fighting tools, however, may eliminate people's ability to be anonymous. Historically, surveillance technology has tracked our technology: our cars, our computers, our phones. Face recognition technology tracks our bodies. And unlike fingerprinting or DNA analysis, face recognition is designed to identify us from far away and in secret.\nFace recognition is not just about finding terrorists. It's about finding citizens. As a result of simply having a driver's license, over half of all American adults are enrolled in a criminal face recognition network. While the details are murky, it appears that Baltimore County police used face recognition to identify people protesting the death of Freddie Gray.\nAs law enforcement develops increasingly powerful surveillance tools, we need to ask ourselves: Are we building a world where no dissent is anonymous? A world where the Sons of Liberty are each arraigned(传讯)as British tea still floats in Boston harbor?\nThe answer to these questions has to be \"no.\" In the midst of a heated debate about encryption and the need for privacy and security in our communications, it's tempting to think that the solutions to these problems will originate in Silicon Valley. They won't. You can encrypt your hard drive. You can encrypt your emails and texts. You cannot encrypt your face.\nThere may be technical means to avoid face recognition. Coincidentally, one of them echoes the face paint worn by the Sons of Liberty. But face recognition's threat to freedom will not be addressed through a simple change in default settings. It will be addressed only through hard conversations, and legislation, in Congress and state legislatures.\n\"Writing and talk do not prove me,\" wrote Walt Whitman in his Song of Myself. \"I carry the plenum(充分)of proof and everything else in my face.\" We have grown accustomed to the monitoring of our technology and communications. There is something different, something intractable and ominous, about the tracking of our bodies.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "What can be inferred from the event of Boston Tea Party?",
+          "options": {
+            "A": "Massachusetts natives sneaked onto the ships loaded with British tea.",
+            "B": "The value of the tea thrown into water was nearly $ 1 million then.",
+            "C": "The participants took great pains to conceal their identities.",
+            "D": "The people involved in it were all brought to justice."
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的the event of Boston Tea Party 和各选项定位到原文第一、二段。详解：推理判断题。本题考查波士顿倾茶事件的相关信息。第四段第一句提到波士顿倾茶事件（Boston Tea Party），结合上文可知，第一、二段介绍了该事件的具体内容。第二段前两句提到，这些自由之子，脸上涂着油彩，乔装成美洲原著居民。他们几乎不说话，以防暴露身份。由此可知，这些参与者竭尽全力隐藏他们的身份，故答案为C)。A)\"马萨诸塞洲的原著民偷偷溜上了装有英国茶叶的轮船\"是对第一段的曲解，该段指出悄悄登上了三艘船的是几十名马萨诸塞州的殖民者，而不是原著居民，故排除；B)\"扔进水中的茶叶当时价值近100 万美元\"与原文表述不符，第一段提到这些茶叶价值相当于现在的近100 万美元，故排除；D)\"该事件的参与者全部被绳之以法\"，第二段末句提到只有一个人被抓住了，而不是全部参与者被抓，故排除。"
+        },
+        {
+          "no": 52,
+          "stem": "What’s the author’s main purpose in writing the fourth paragraph?",
+          "options": {
+            "A": "To show the importance of anonymity.",
+            "B": "To evaluate two historical events.",
+            "C": "To introduce an ongoing trend.",
+            "D": "To criticize the injustice in history."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的the fourth paragraph 定位到原文第四段。详解：主旨大意题。本题考查作者地写第四段的目的。该段开篇通过两个历史事件引出匿名表达意义的重要性，接着阐述原因--主张脱离英国王室曾是犯罪，把英国茶叶倾入波士顿港曾是犯罪，接着指出历史充满了这种不公正的时刻。因此，作者意在表明当做正确的事是犯罪时，匿名表达异议至关重要，故A)为答案。B)\"评价两个历史事件\"是对第四段第一句的曲解，该句提到波士顿倾茶事件和《常识》的印刷这两个历史事件，但该句并没有对这两个历史事件进行评价，而是表明在这两个事件中匿名表达异议曾对美国的建国极为重要，故排除；C)\"介绍一个持续的趋势\"并非作者写该段的目的，作者在第四句提到这一趋势持续至今，是为了强调和过去一样，匿名并非过分的要求，故排除；D)\"批判历史上的不公正\"，该段末句提到我们的历史充满了这种时刻：做正确的事是犯罪，做不公正的事却合法，但作者并不是为了批判历史上的不公正，而是为了强调正是因为充满历史充满了这种不公正的时刻，所以匿名表达异议才显得尤为重要，故排除。"
+        },
+        {
+          "no": 53,
+          "stem": "Which of the following tools is likely to deprive people of the ability to be anonymous?",
+          "options": {
+            "A": "Traditional monitoring technology.",
+            "B": "Face recognition technology.",
+            "C": "Fingerprint recognition technology.",
+            "D": "DNA analysis."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的tools 和ability to be anonymous 定位到原文第五段。详解：事实细节题。本题考查令人们无法匿名的工具。该段第一句提到，打击犯罪的最新工具可能会令人们无法匿名。第三、四句指出与指纹识别和DNA 分析不同，人脸识别技术追踪我们的身体，能在远距离秘密的识别我们，由tracks our bodies 和identify us from away and in secret 可知，使人们无法匿名的是人脸识别技术，故答案为B)，同时排除C)和D)。A)\"传统的监视技术\"，该段第二句提到历史上，监视技术已追踪了我们的科技产品：我们的汽车、电脑和电话，这种监视技术是传统技术，而不是最新工具，并且只能追踪我们身边的东西，不能让人们无法匿名，故排除。"
+        },
+        {
+          "no": 54,
+          "stem": "By citing the example of Baltimore County police, the author intends to show_____.",
+          "options": {
+            "A": "the tool used by authorities to pursue terrorists",
+            "B": "the adoption of face recognition for tracking citizens",
+            "C": "the number of criminals registered online",
+            "D": "the way to search for Freddie Gray’s killer"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的Baltimore County police 定位到原文第六段。详解：事实细节题。本题考查作者在第六段中所举例子的用途。通常来讲，例子支撑其所在位置前后的观点。作者在该段前两句提到人脸识别技术不仅与搜寻恐怖分子有关。它还涉及搜寻公民。紧接着第三句中指出只有只要有驾照，超过半数的美国成年人被录入罪犯脸部识别网。随后以巴尔的摩县的警方为例，阐述了人脸识别技术被用于确认抗议弗雷迪·格雷之死的民众身份，故答案为B)\"使用人脸识别技术追踪公民\"。A)\"当局用来追踪恐怖分子的工具\"，该段第一句虽然提到人脸识别技术也用于搜寻恐怖分子，但此后却说明了该技术的另一个用途--用于搜寻公民，故排除；C)\"在线登记罪犯数目\"是对该段第三句的曲解，该句提到只要有驾照，超过半数的美国成年人被录入罪犯脸部识别网，并未指出在线登记的罪犯数目，故排除；D)\"搜索杀死弗雷迪·格雷凶手的方法\"与原文表述不符，该段末句提到巴尔的摩县的警方搜索的是抗议弗雷迪·格雷之死的民众，故排除。"
+        },
+        {
+          "no": 55,
+          "stem": "The threat that face recognition poses to humanity can only be solved through_______.",
+          "options": {
+            "A": "the research of Silicon Valley",
+            "B": "the make-up of the Sons of Liberty",
+            "C": "the slight change on the face",
+            "D": "dialogues and law-making in legislative body"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的The threat 和can only be solved 定位到原文第九段最后两句。详解：推理判断题。本题考查人脸识别技术对人类造成的威胁的解决方法。该段最后一句提到只有通过国会和各州立法机关的艰难对话以及立法才能得以解决，结合上一句可知，该句中的It 是指人脸识别技术对自由造成的威胁，故答案为D)。A)\"硅谷的研究\"，第八段第二句至三句提到，在关于加密和交流中需要隐私及安全的激烈讨论之中，人们很容易认为这些问题的解决方法将来自硅谷，但他们却不会，由此可知，硅谷无法解决人脸识别技术所造成的威胁，故排除；B)\"自由之子的化妆\"，第九段前两句提到也许会有避开人脸识别技术的技术手段，碰巧的是，其中的一种与自由之子装扮的面部彩绘类似，由此可知，自由之子的化妆只能避开人脸识别的技术手段，但无法解决该技术对自由造成的威胁，故排除；C)\"人脸的轻微改变\"与原文表述相反，该段第三句提到人脸识别技术对自由造成的威胁不会通过对默认设置的一个简单改变就得到解决，结合上一句可知，这里的default settings 是指\"人脸\"，由此推测，人脸的轻微改变无法解决人脸识别技术对自由造成的威胁，故排除。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "世界机器人大会在北京圆满召开了。会议的主题是\"合作创新，共同建设智能社会\"。全球的顶级机器人专家和机器人产品汇聚于此。5 天的会议邀请了来自全球150 家机器人公司的代表。参会的机器人种类繁多，既有工业机器人，也有服务机器人，例如可以用来帮忙做家务、照顾孩子的机器人。中国是机器人领域的一个领跑者，去年的出货量达到68，000 台，而中国市场上工业机器人的销量连续5 年都以35%的速度递增。",
+    "reference": "The World Bobot Conference has officially kicked off in Beijing with the theme \"Collaborative Innovation toward the Building of an Intellectual Society\". The conference brings together the world's top experts in robotics and the most advanced robots. The 5-day conference invites representatives from 150 robot companies around the world. A variety of robots are on display, ranging from industrial robots to service ones such as those that can help do household chores and help with childcare. China is a leader in global robot field with 68,000 robots sold last year. The sales volume of industrial robots in Chinese market has been increasing at an average rate of 35% in the past 5years.",
+    "analysis": "1.第一句中，会议的名词中专有名词翻译时需要注意\"大会\"的译法；\"圆满召开\"可用词组kick off 表达。2.第二句中，会议的主题可与第一句合译为一句，注意对主题的具体内容翻译要准确。3.第三句中，\"汇聚\"可译为bring together。4.第五句中，\"既有……也有……\"可用range from…to…表述。5.第六句中，需要注意数值的翻译法；\"销量\"可译为the sales volume。"
+  }
+}

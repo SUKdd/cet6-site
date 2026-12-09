@@ -1,0 +1,454 @@
+{
+  "id": "huanqiu-710",
+  "kind": "mock",
+  "title": "环球青藤710分模拟卷",
+  "audio": "",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the advantages and disadvantages of artificial intelligence. You should write at least 150 words but no more than 200 words. The Advantages and Disadvantages of Artificial Intelligence",
+    "model": "The Advantages and Disadvantages of Artificial Intelligence Artificial intelligence is no longer a laboratory curiosity; it is embedded in the phones we carry, the diagnoses doctors make and the drafts machines produce. Its appeal is easy to explain. Because AI never tires and never loses concentration, it handles repetitive or dangerous work with a consistency no human team can match, and it detects patterns in vast data sets that would otherwise remain invisible. For hospitals, factories and universities alike, this means lower costs, fewer errors and more time for genuinely creative work. Yet the same technology carries risks that deserve equal attention. Algorithms trained on biased data can reproduce that bias at scale, and the opacity of deep learning makes such errors hard to trace, let alone challenge. There is a human cost as well: when routine tasks are automated, workers whose skills are no longer required may find their experience devalued, and uncritical reliance on machine suggestions can quietly erode our own judgement. In my view, AI is neither a saviour nor a threat but an amplifier of our own choices. Whether it serves us depends less on the technology than on the rules, the training and the oversight we build around it."
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "Celebrate his 10th wedding anniversary.",
+        "B": "Celebrate his promotion in Barcelona.",
+        "C": "Give his wife a pleasant surprise.",
+        "D": "Ask for leave to visit Barcelona."
+      }
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "He is unable to find some inexpensive accommodation.",
+        "B": "There are few warm places to go at this time of the year.",
+        "C": "There is so much for him to do before going on vacation.",
+        "D": "He is afraid Barcelona may not be so fabulous as expected."
+      }
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "Rent a car to drive into the city and scenic spots so as to save the expenses on transportation.",
+        "B": "Spend a couple of nights in a glamorous hotel and the rest of the week in inexpensive places.",
+        "C": "Find all-inclusive accommodation to eliminate the need to pay for food and drinks.",
+        "D": "Stay in a hotel away from the coast where the accommodation is less expensive."
+      }
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "She is sure to like the cathedral.",
+        "B": "She is a romantic at heart.",
+        "C": "She is no good at logistics.",
+        "D": "She is scared of heights."
+      }
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "They often share each other's experiences.",
+        "B": "They enjoy interacting with patients.",
+        "C": "They always do things tricky.",
+        "D": "They are both pharmacists."
+      }
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "The doctor ended up admitting his mistake.",
+        "B": "The patient consulted another doctor.",
+        "C": "The patient actually took her advice.",
+        "D": "The doctor double-checked with her."
+      }
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "A proposal for applying flu shots more effectively.",
+        "B": "A new medication therapy management program.",
+        "C": "A novel strategy to persuade stubborn patients.",
+        "D": "A therapy for patients with similar conditions."
+      }
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Inability to send text messages.",
+        "B": "Distrust in pharmaceutical experts.",
+        "C": "Medication non-adherence.",
+        "D": "Need for constant reminding."
+      }
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Accomplish their goals.",
+        "B": "View things positively.",
+        "C": "Overstate their importance.",
+        "D": "Dominate job interviews."
+      }
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "It reflects a strong sense of obligation to others.",
+        "B": "It signifies a universal model of motivation.",
+        "C": "It may differ in various cultures.",
+        "D": "It may have been underestimated."
+      },
+      "answer": "C"
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "It was under-investigated.",
+        "B": "It was more predictable.",
+        "C": "It was taken for granted.",
+        "D": "It was more subtle."
+      }
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "It is any incidental happening in plants and animals or ice crystals.",
+        "B": "It is any basic physical or chemical work in designing substances.",
+        "C": "It is any symmetrical and colorful stripes or spots on organisms.",
+        "D": "It is any regularly repeated arrangement of shapes or colors."
+      }
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "Materials undergoing certain processes.",
+        "B": "Materials exposed to various natural forces.",
+        "C": "Materials impacted by any change of molecules.",
+        "D": "Materials going through extremely radical transformations."
+      }
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "The beauty of molecular clustering.",
+        "B": "The way for appreciating patterns.",
+        "C": "The creation of patterns.",
+        "D": "The factors affecting clusters."
+      }
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "A pattern by accident.",
+        "B": "Patterns for specific purposes.",
+        "C": "Patterns with random imperfections.",
+        "D": "A pattern with artificial intervention."
+      }
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "Eliminating all the old habits at once.",
+        "B": "Making a permanent lifestyle change.",
+        "C": "Realizing all the life goals one has set.",
+        "D": "Improving multiple areas of one's life."
+      }
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "They were more likely to implement a particular behavior.",
+        "B": "They were more likely to make plans for their future.",
+        "C": "They tended to be committed to a single goal.",
+        "D": "They tended to focus on one thing at a time."
+      }
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "The ability to make the process automatic.",
+        "B": "A practical timetable for implementation.",
+        "C": "A lot of conscious effort to remember to do it.",
+        "D": "Concentration on the benefits it will provide."
+      }
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "It resembles that of Earth in many inconceivable ways.",
+        "B": "It has a haze much thicker than previously believed.",
+        "C": "It is 333.4 degrees Fahrenheit cooler than earlier estimates.",
+        "D": "It is far beyond any quick measurements."
+      }
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "The accumulation of solid particles in the air.",
+        "B": "The distribution of gases in its atmosphere.",
+        "C": "The clouds of particles reflecting sun rays.",
+        "D": "The aggravated effects of climate change."
+      },
+      "answer": "B"
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "If spectrums of light can be better detected by telescope.",
+        "B": "If Pluto's hazy atmosphere can be more easily observed.",
+        "C": "If Pluto's hazy atmosphere scatters strong sunlight.",
+        "D": "If the light from the telescope confirms their idea."
+      }
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "Parents can play a decisive role in cultivating their children's musical talent.",
+        "B": "Children are embarrassed by parents' failure to appreciate their music.",
+        "C": "Parents can mould their 8-to-10-year-old children's music taste.",
+        "D": "Children aged 8 to 10 are old enough to produce poetic lyrics."
+      }
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "They start to show their own musical preference.",
+        "B": "They tend to be more influenced by their peers.",
+        "C": "They tend to gravitate away from their homes.",
+        "D": "They are more open to new genres of music."
+      }
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Enabling children to be receptive to music experts' suggestions.",
+        "B": "Helping children develop the ability to manage their emotions.",
+        "C": "Familiarising children with different schools of music.",
+        "D": "Introducing children to a variety of musical styles."
+      }
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "By enhancing children's appreciation of their music.",
+        "B": "By pushing their music hard enough upon children.",
+        "C": "By attending their concerts and live music events with children.",
+        "D": "By introducing their music to children as early as possible."
+      },
+      "answer": "C"
+    }
+  ],
+  "matching": {
+    "title": "Do Parents Invade Children's Privacy When They Post Photos Online?",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When Katlyn Burbidge's son was 6 years old, he was performing some ridiculous song and dance typical of a first-grader. But after she snapped a photo and started using her phone, he asked her a serious question: \"Are you going to post that online?\" She laughed and answered, \"Yes, I think I will.\" What he said next stopped her. \"Can you not?\""
+      },
+      {
+        "label": "B",
+        "text": "That's when it dawned on her: She had been posting photos of him online without asking his permission. \"We're big advocates of bodily autonomy and not forcing him to hug or kiss people unless he wants to, but it never occurred to me that I should ask his permission to post photos of him online,\" says Burbidge, a mom of two in Wakefield, Massachusetts. \"Now when I post a photo of him online, I show him the photo and get his okay.\""
+      },
+      {
+        "label": "C",
+        "text": "When her 8-month-old is 3 or 4 years old, she plans to start asking him in an age-appropriate way, \"Do you want other people to see this?\" That's precisely the approach that two researchers advocated before a room of pediatricians ( 儿科医生) last week at the American Academy of Pediatrics meeting, when they discussed the 21st century challenge of \"sharenting,\" a new term for parents' online sharing about their children. \"As advocates of children's rights, we believe that children should have a voice about what information is shared about them if possible,\" says Stacey Steinberg, a legal skills professor at the University of Florida Levin College of Law in Gainesville."
+      },
+      {
+        "label": "D",
+        "text": "Whether it's ensuring that your child isn't bullied over something you post, that their identity isn't digitally \"kidnapped\", or that their photos don't end up on a half dozen child pornography ( 色情) sites, as one Australian mom discovered, parents and pediatricians are increasingly aware of the importance of protecting children's digital presence. Steinberg and Bahareh Keith, an assistant professor of pediatrics at the University of Florida College of Medicine, say most children will likely never experience problems related to what their parents share, but a tension still exists between parents' rights to share their experiences and their children's rights to privacy."
+      },
+      {
+        "label": "E",
+        "text": "\"We're in no way trying to silence parents' voices,\" Steinberg says. \"At the same time, we recognize that children might have an interest in entering adulthood free to create their own digital footprint.\" They cited a study presented earlier this year of 249 pairs of parents and their children in which twice as many children as parents wanted rules on what parents could share. \"The parents said, 'We don't need rules-we're fine,' and the children said, 'Our parents need rules,'\" Keith says. \"The children wanted autonomy about this issue and were worried about their parents sharing information about them.\""
+      },
+      {
+        "label": "F",
+        "text": "Although the American Academy of Pediatrics offers guidelines recommending that parents model appropriate social media use for their children, it does not explicitly discuss oversharing by parents. \"I think this is a very legitimate concern, and I appreciate their drawing our attention to it,\" David Hill, a father of five, says. He sees a role for pediatricians to talk with parents about this, but believes the messaging must extend far beyond pediatricians' offices. \"I look forward to seeing researchers expand our understanding of the issue so we can translate it into effective education and policy,\" he says."
+      },
+      {
+        "label": "G",
+        "text": "There's been little research on the topic, Steinberg wrote in a law article about this issue. While states could pass laws related to sharing information about children online, Steinberg feels parents themselves are generally best suited to make these decisions for their families. \"While we didn't want to create any unnecessary panic, we did find some concerns that were troublesome, and we thought that parents or at least physicians should be aware of those potential risks,\" Steinberg says. They include photos repurposed for inappropriate or illegal means, identity theft, embarrassment, bullying by peers or digital kidnapping."
+      },
+      {
+        "label": "H",
+        "text": "But that's the negative side, with risks that must be balanced against the benefits of sharing. Steinberg pointed out that parental sharing on social media helps build communities, connect spread-out families, provide support and raise awareness around important social issues for which parents might be their children's only voice."
+      },
+      {
+        "label": "I",
+        "text": "A C.S. Mott survey found among the 56 percent of mothers and 34 percent of fathers who discussed parenting on social media, 72 percent of them said sharing made them feel less alone, and nearly as many said sharing helped them worry less and gave them advice from other parents. The most common topics they discussed included kids' sleep, nutrition, discipline, behavior problems and day care and preschool."
+      },
+      {
+        "label": "J",
+        "text": "\"There's this peer-to-peer nature of health care these days with a profound opportunity for parents to learn helpful tips, safety and prevention efforts, pro-vaccine messages and all kinds of other messages from other parents in their social communities,\" says Wendy Sue Swanson, a pediatrician and executive director of digital health at Seattle Children's Hospital, where she blogs about her own parenting journey to help other parents. \"They're getting nurtured by people they've already selected that they trust,\" she says."
+      },
+      {
+        "label": "K",
+        "text": "\"How do we weigh the risks, how do we think about the benefits, and how do we alleviate the risks?\" she says. \"Those are the questions we need to ask ourselves, and everyone can have a different answer.\""
+      },
+      {
+        "label": "L",
+        "text": "Some parents find the best route for them is not to share at all. Bridget O'Hanlon and her husband, who live in Cleveland, decided before their daughter was born that they would not post her photos online. When a few family members did post pictures, O'Hanlon and her husband made their wishes clear. \"It's been hard not to share pictures of her because people always want to know how babies and toddlers (学走路的孩子) are doing and to see pictures, but we made the decision to have social media while she did not,\" O'Hanlon said. Similarly, Alison Jamison of New York decided with her husband that their child had a right to their own online identity. They did use an invitation-only photo sharing platform so that friends and family, including those far away, could see the photos, but they stood firm, simply refusing to put their child's photos on other social media platforms."
+      },
+      {
+        "label": "M",
+        "text": "\"For most families, it's a journey. Sometimes it goes wrong, but most of the time it doesn't,\" says Swanson, who recommends starting to ask children permission to post narratives or photos around ages 6 to 8. \"We'll learn more and more what our tolerance is. We can ask our kids to help us learn as a society what's okay and what's not.\""
+      },
+      {
+        "label": "N",
+        "text": "Indeed, that learning process goes both ways. Bria Dunham, a mother in Somerville, Massachusetts, was so excited to watch a moment of brotherly bonding while her first-grader and baby took a bath together that she snapped a few photos. But when she considered posting them online, she took the perspective of her son: How would he feel if his classmates' parents saw photos of him chest-up in the bathtub? \"It made me think about how I'm teaching him to have ownership of his own body and how what is shared today endures into the future,\" Dunham says. \"So I kept the pictures to myself and accepted this as one more step in supporting his increasing autonomy.\" Questions 36 to 45 are based on the passage above."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Steinberg argued parental sharing online can be beneficial."
+      },
+      {
+        "no": 37,
+        "statement": "According to an expert, when children reach school age, they can help their parents learn what can and cannot be done."
+      },
+      {
+        "no": 38,
+        "statement": "One mother refrained from posting her son's photos online when she considered the matter from her son's perspective."
+      },
+      {
+        "no": 39,
+        "statement": "According to a study, more children than parents think there should be rules on parents' sharing."
+      },
+      {
+        "no": 40,
+        "statement": "Katlyn Burbidge had never realized she had to ask her son's approval to put his photos online."
+      },
+      {
+        "no": 41,
+        "statement": "A mother decided not to post her son's photo online when he asked her not to."
+      },
+      {
+        "no": 42,
+        "statement": "A woman pediatrician tries to help other parents by sharing her own parenting experience."
+      },
+      {
+        "no": 43,
+        "statement": "There are people who decide simply not to share their children's photos online."
+      },
+      {
+        "no": 44,
+        "statement": "Parents and physicians should realize sharing information online about children may involve risks."
+      },
+      {
+        "no": 45,
+        "statement": "Parents who share their parenting experiences may find themselves intruding into their children's privacy.",
+        "answer": "D"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "When I re-entered the full-time workforce a few years ago after a decade of solitary self-employment, there was one thing I was looking forward to the most: the opportunity to have work friends once again. It wasn't until I entered the corporate world that I realized, for me at least, being friends with colleagues didn't emerge as a priority at all. This is surprising when you consider the prevailing emphasis by scholars and trainers and managers on the importance of cultivating close interpersonal relationships at work. So much research has explored the way in which collegial (同事的) ties can help overcome a range of workplace issues affecting productivity and the quality of work output such as team-based conflict, jealousy, undermining, anger, and more.\nPerhaps my expectations of lunches, water-cooler gossip and caring, deep-and-meaningful conversations were a legacy of the last time I was in that kind of office environment. Whereas now, as I near the end of my fourth decade, I realize work can be fully functional and entirely fulfilling without needing to be best mates with the people sitting next to you.\nIn an academic analysis just published in the profoundly-respected Journal of Management, researchers have looked at the concept of \"indifferent relationships\". It's a simple term that encapsulates ( 概括) the fact that relationships at work can reasonably be non-intimate, inconsequential, unimportant and even, dare I say it, disposable or substitutable.\nIndifferent relationships are neither positive nor negative. The limited research conducted thus far indicates they're especially dominant among those who value independence over cooperation, and harmony over confrontation. Indifference is also the preferred option among those who are socially lazy. Maintaining relationships over the long term takes effort. For some of us, too much effort.\nAs noted above, indifferent relationships may not always be the most helpful approach in resolving some of the issues that pop up at work. But there are nonetheless several empirically proven benefits. One of those is efficiency. Less time chatting and socializing means more time working and churning (产出).\nThe other is self-esteem. As human beings, we're primed to compare ourselves to each other in what is an anxiety-inducing phenomenon. Apparently, we look down on acquaintances more so than friends. Since the former is most common among those inclined towards indifferent relationships, their predominance can bolster individuals' sense of self-worth.\nEgo aside, a third advantage is that the emotional neutrality of indifferent relationships has been found to enhance critical evaluation, to strengthen one's focus on task resolution, and to gain greater access to valuable information. None of that might be as fun as after-work socializing but, hey, I'll take it anyway.",
+      "questions": [
+        {
+          "no": 46,
+          "options": {
+            "A": "Making new friends with his workmates was not as easy as he had anticipated.",
+            "B": "Cultivating positive interpersonal relationships helped him expel solitary feelings.",
+            "C": "Working in the corporate world requires more interpersonal skills than self-employment.",
+            "D": "Building close relationships with his colleagues was not as important as he had expected."
+          }
+        },
+        {
+          "no": 47,
+          "options": {
+            "A": "Inharmonious relationships have an adverse effect on productivity.",
+            "B": "Harmonious relationships are what many companies aim to cultivate.",
+            "C": "Close collegial relationships contribute very little to product quality.",
+            "D": "Conflicting relationships in the workplace exist almost everywhere."
+          }
+        },
+        {
+          "no": 48,
+          "options": {
+            "A": "They should be cultivated.",
+            "B": "They are virtually irrelevant.",
+            "C": "They are vital to corporate culture.",
+            "D": "They should be reasonably intimate."
+          }
+        },
+        {
+          "no": 49,
+          "options": {
+            "A": "They feel uncomfortable when engaging in social interactions.",
+            "B": "They often find themselves in confrontation with their colleagues.",
+            "C": "They are unwilling to make efforts to maintain workplace relationships.",
+            "D": "They lack basic communication skills in dealing with interpersonal issues."
+          }
+        },
+        {
+          "no": 50,
+          "options": {
+            "A": "They provide fun at work.",
+            "B": "They help control emotions.",
+            "C": "They help resolve differences.",
+            "D": "They improve work efficiency."
+          },
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "Officials at the White House announced a new space policy focused on managing the increasing number of satellites that companies and governments are launching into space. Space Policy Directive-3 lays out general guidelines for the United States to mitigate (缓解) the effects of space debris and track and manage traffic in space.\nThis policy sets the stage for the Department of Commerce to take over the management of traffic in space. The department will make sure that newly launched satellites don't use radio frequencies that would interfere with existing satellites, and schedule when such new satellites can be launched. This only applies to American space activities, but the hope is that it will help standardize a set of norms in the dawning commercial spaceflight industry throughout the world.\nSpace, especially the space directly around our planet, is getting more crowded as more governments and companies launch satellites. One impetus for the policy is that companies are already starting to build massive constellations ( 星座), comprising hundreds or thousands of satellites with many moving parts among them. With so much stuff in space, and a limited area around our planet, the government wants to reduce the chances of a collision. Two or more satellites slamming into each other could create many more out-of-control bits that would pose even more hazards to the growing collection of satellites in space.\nAnd it's not like this hasn't happened before. In 2009 an old Russian craft slammed into a communications satellite, creating a cloud of hundreds of pieces of debris and putting other hardware at risk. Journalist Sarah Scoles reports that NASA currently tracks about 24,000 objects in space, and in 2016 the Air Force had to issue 3,995,874 warnings to satellite owners alerting them to a potential nearby threat from another satellite or bit of debris.\nThat's why this new policy also includes directions to update the current U.S. Government Orbital Debris Mitigation Standard Practices, which already require any entity that launches a satellite or spacecraft to vigorously analyze the likelihood that any of their actions, from an unexpected failure or normal operations, will create more space debris. It includes accounting for any piece of debris they plan to release over 5mm that might stay in orbit for 25 years or more. It might seem surprising to think about an item staying in space for that long, but the oldest satellite still in orbit-Vanguard 1-turned 60 in 2018.\nAgencies and companies throughout the world are working on developing technology that would dispose of or capture space debris before it causes serious damage. But for now, the U.S. government is more focused on preventing new debris from forming than taking the trash out of orbit.",
+      "questions": [
+        {
+          "no": 51,
+          "options": {
+            "A": "To lay out general guidelines for space exploration.",
+            "B": "To encourage companies to join in space programs.",
+            "C": "To make the best use of satellites in space.",
+            "D": "To improve traffic conditions in space."
+          }
+        },
+        {
+          "no": 52,
+          "options": {
+            "A": "Reduce debris in space.",
+            "B": "Monitor satellite operations.",
+            "C": "Regulate the launching of new satellites.",
+            "D": "Update satellite communications technology."
+          }
+        },
+        {
+          "no": 53,
+          "options": {
+            "A": "Set international standards for the space flight industry.",
+            "B": "Monopolize space industry by developing a set of norms.",
+            "C": "Facilitate commercial space flights throughout the world.",
+            "D": "Promote international collaboration in space exploration."
+          }
+        },
+        {
+          "no": 54,
+          "options": {
+            "A": "Give an estimate of how long its debris will stay in space.",
+            "B": "Account for the debris it has released into space at any time.",
+            "C": "Provide a detailed plan for managing the space debris it creates.",
+            "D": "Make a thorough analysis of any possible addition to space debris."
+          }
+        },
+        {
+          "no": 55,
+          "options": {
+            "A": "Recycle used space vehicles before they turn into debris.",
+            "B": "Develop technology to address the space debris problem.",
+            "C": "Limit the amount of debris entering space.",
+            "D": "Cooperate closely to retrieve space debris."
+          },
+          "answer": "B"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "科技进步使中国的医疗事业得到快速发展。近年来，远程医疗使优质医疗资源惠及更多患者。医学专家可以通过视频为偏远地区患者提供咨询，指导当地医生制定并实施治疗方案。人工智能辅助诊断系统帮助医生识别患者的早期症状，提高诊断准确率。电子健康档案的普及让医生能够快速了解患者病史，避免重复检查。线上医疗咨询平台极大地方便了患者就诊。科技与医疗的深度融合更好地满足了人民的健康需求。",
+    "reference": "Advances in science and technology have brought about the rapid development of China's medical services. In recent years, telemedicine has made high-quality medical resources accessible to more patients. Through video links, medical experts can provide consultations for patients in remote areas, guiding local doctors in developing and implementing treatment plans. AI-assisted diagnosis systems help doctors identify patients' early symptoms, thereby improving the accuracy of diagnosis. The widespread adoption of electronic health records enables doctors to quickly review patients' medical histories, thus avoiding repeated examinations. Online medical consultation platforms have also greatly facilitated patients' access to medical care. Overall, the deep integration of technology and healthcare has better met people's health needs."
+  }
+}

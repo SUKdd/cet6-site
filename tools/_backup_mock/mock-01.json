@@ -1,0 +1,621 @@
+{
+  "id": "mock-01",
+  "kind": "mock",
+  "title": "新东方模拟卷01",
+  "audio": "audio/CET6_模拟卷01_听力.mp3",
+  "writing": {
+    "prompt": "Directions: Suppose you are asked to give advice on whether shared bikes will be the most popular transportation means in the near future. Write an essay to state your opinion. You should write at least150 words but no more than 200 words.",
+    "model": "My View on Shared Bikes\nShared bikes in different colors have flooded on the city streets almost overnight. Despite the convenience they offer, it is highly unlikely that shared bikes will be the most popular means of transportation in the near future.\nFirstly, equipped with GPS and digital locks, shared bikes are only available to the target customers. That means users must have a smartphone, download apps and know how to unlock the bikes. Moreover, bike-sharing thrives only in traffic-clogged cities where it is the best method to solve the problem of the last-mile transportation. Secondly, as shared bikes pour into or out of populated regions, they, like cars, can inevitably create new traffic problems. Thirdly, huge investments must be used to maintain service, update apps and expand operations. In other words, more and more start-ups will flounder because of lack of investment.\nTo summarize, bike-sharing is a must in today's urban transportation system but it won't be a leader in transportation means.",
+    "analysis": "①②开门见山，直入主题，并提出自己的观点：\n共享单车不会成为最流行的交通工具。③④用Firstly 和Moreover 论证共享单车只能为目标客户所用，在交通拥挤的大城市需求更大。\n⑤用Secondly 论证如果共享单车多度聚集会造成新的交通问题。⑥用Thirdly 论证如果缺少资金，共享单车会陷入举步维艰的地步。⑦总结上文，指出共享单车是城市交通系统中必不可少的，但不会成为最主流的交通工具。加分亮点flood（大量地）涌入，淹没traffic-clogged cities 交通拥堵的城市last-mile transportation 最后一英里交通\nflounder 举步维艰，挣扎must 必不可少的东西"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "He is a fitness instructor.",
+        "B": "He is a classmate of the woman.",
+        "C": "He helped the woman several times.",
+        "D": "He ran into the woman in the street."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about the guy the woman dated with?\n【原文定位】W: Well, a guy from one of my classes asked me out on a date. At first I had a crush on him, but after a couple of dates, I knew he wasn't my type."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "The artistic type.",
+        "B": "The smart type.",
+        "C": "The social type.",
+        "D": "The indoor type."
+      },
+      "answer": "C",
+      "explanation": "【题干】What type of man appeals to the woman?\n【原文定位】W: Well, I like guys that like to have a good time and make me laugh, but this guy just wanted to stay at home and play video games all the time. M: Well, I think it's good that you don't go for guys who play video games all the time."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "They care whether their lovers share the same interest with them.",
+        "B": "They don’t want their lovers to watch movies they might hate.",
+        "C": "They both quarreled with their lovers when watching movies.",
+        "D": "They like to watch the same kinds of movies."
+      },
+      "answer": "A",
+      "explanation": "【题干】What do the two speakers have in common?\n【原文定位】W: Well, our first date started well because we talked about how much each of us likes movies. But it turned out we don't like the same kinds of movies."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "She doesn’t like an energetic type.",
+        "B": "She doesn’t like a quiet type.",
+        "C": "She doesn’t like a humorous type.",
+        "D": "She doesn’t like a muscular type."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the woman say about her choice of date?\n【原文定位】But you have to promise me your friend isn't an athletic type. I really don't like muscles."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "People should understand it.",
+        "B": "People should support it.",
+        "C": "People should fight against it.",
+        "D": "People should doubt about it."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does the man think of accepting students on financial grounds?\n【原文定位】M: Well, once you accept students on financial grounds, one wonders whether you have to pass them as well. But this development in education is one that we have to contend with."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "Those learning independently.",
+        "B": "Those mastering advanced technologies.",
+        "C": "Those qualifying for leading positions.",
+        "D": "Those adapting to new professions."
+      },
+      "answer": "D",
+      "explanation": "【题干】What type of graduates do universities need to produce?\n【原文定位】M: I think their graduates must be able to shift from one profession to another, because they are trained in a very independent way. If you can do that, you raise the level of the flexibility of the mind."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Those who have great vision.",
+        "B": "Those who want to be scholars.",
+        "C": "Those who have concern for humanity.",
+        "D": "Those who aspire to work for society."
+      },
+      "answer": "C",
+      "explanation": "【题干】What kind of people does the man think society needs?\n【原文定位】M: No doubt that.We need people who will think about the future, about the past, and also people who will think about society. If a society doesn't have philosophers, or people who think about the value of life, it's a very sad society indeed."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Adjusting to challenges.",
+        "B": "Constructing better buildings.",
+        "C": "Developing independent thinking.",
+        "D": "Possessing profound mind."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is the cornerstone of the old generation's heritage to education?\n【原文定位】M: Adapting to new challenges is perhaps the true cornerstone of our generation's heritage to education. And the future of education in a country rests not so much on the construction of better buildings, labs, etc., but in the development of an ever-adaptive mind."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Because it is the main language of business.",
+        "B": "Because it is widely used in the world.",
+        "C": "Because it is the mother tongue of Shakespeare.",
+        "D": "Because it is accepted as the Internet language."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why do people consider English as the unofficial world language?\n【原文定位】Many people consider English as the unofficial \"world language\" because it is so widely used. English is the main language of business and aviation."
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "To motivate people to learn other languages.",
+        "B": "To celebrate multilingualism and different cultures.",
+        "C": "To accelerate the progression of globalization.",
+        "D": "To promote different cultures around the world."
+      },
+      "answer": "B",
+      "explanation": "【题干】Which is the UN's purpose of creating Language Days?\n【原文定位】The aim was to celebrate multilingualism-the use of different languages around the world-and different cultures. Another goal was to campaign for equal use of all six official languages throughout the United Nations."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "The official world languages.",
+        "B": "TOEEL program.",
+        "C": "Shakespeare’s birthday.",
+        "D": "English Language Day."
+      },
+      "answer": "D"
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "They are shrinking fast.",
+        "B": "They are growing fast.",
+        "C": "They depend on tourism.",
+        "D": "They depend on gold exports."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the speaker say about cities in sub-Saharan Africa?\n【原文定位】Passage Two Cities in sub-Saharan Africa are growing rapidly. But will this lead to economic growth?"
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "It has been shrinking.",
+        "B": "It depends on import.",
+        "C": "It has been local.",
+        "D": "It relies on the government."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does the report say about trade in poor African cities?\n【原文定位】The report suggests that trade in these cities has remained local because most countries in sub-Saharan Africa depend on natural resource exports, leaving urban economies without tradable goods and turning them into \"consumption cities.\" Spatial disorganization is also a key factor; due to inadequate public transport and infrastructure, these cities are some of the costliest places in the world to live and do business. The report urges African policymakers and governments to act quickly to reform land markets and regulations."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "Reform land markets and regulations.",
+        "B": "Reform trade patterns.",
+        "C": "Attract foreign investments.",
+        "D": "Find more tradable goods."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the first report appeal to African policymakers and governments to do ?\n【原文定位】The report urges African policymakers and governments to act quickly to reform land markets and regulations. Early and coordinated infrastructure investments that improve urban transport and allow interdependence among sites, structures, and basic services could help build more connected, productive, and prosperous African cities."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "To build a sustainable urban space.",
+        "B": "To accelerate economic growth.",
+        "C": "To make a beautiful urban space.",
+        "D": "To make the most of natural resources."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is the purpose of environmentally friendly urban planning?\n【原文定位】To build a sustainable urban space, the authors call for more environmentally friendly urban planning and an improved understanding of urbanization's impact on the environment. Developing innovative financial planning schemes, such as payments for ecosystem services, would enable cities to recover the costs of more sustainable urban environment from those who benefit the most from using these resources."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "It causes type 1 diabetes.",
+        "B": "It causes type 2 diabetes.",
+        "C": "It is a compound.",
+        "D": "It controls blood sugar levels."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the speaker say about insulin?\n【原文定位】Insulin controls levels of sugar in the blood. Diabetes is a major cause of blindness, kidney failure, heart attacks and stroke."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "It can cause people to become obese.",
+        "B": "It can damage the kidneys and upset the stomach.",
+        "C": "It can damage the eyes and cause strokes.",
+        "D": "It can cause sudden heart attacks."
+      },
+      "answer": "B",
+      "explanation": "【题干】What are the side effects of the current first-line therapy of type 2 diabetes?\n【原文定位】It can damage the kidneys and upset the stomach. Enter broccoli."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "Broccoli is not the alternative of metformin.",
+        "B": "Just eating broccoli is not enough to prevent or treat diabetes.",
+        "C": "Pills are still the only choice of treating diabetes.",
+        "D": "Eating two kilograms of broccoli every day can treat diabetes."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the speaker warn diabetics about at the end of this passage?\n【原文定位】But here, we have really scientifically-based proof that it has an effect on type 2 diabetes.\" But do not think that just eating broccoli is enough to prevent or treat diabetes. You would have to eat about five kilograms every day to get enough sulforaphane."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "They emphasize technology.",
+        "B": "They emphasize personal connections.",
+        "C": "They emphasize practical skills.",
+        "D": "They emphasize teamwork."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does Jacquelline Fuller say about new jobs?\n【原文定位】On Wednesday, she said, \"the way we work is changing.\" She noted, \"new jobs require and depend on technology. We want to make sure that as many people as possible can make the most of the new jobs, industries and opportunities that are emerging.\" She also said, \"Google is providing $50 million over two years to provide financial help for groups working on finding people jobs.Google's money will first go to non-profit groups in the United States and Europe.\" Later, Fuller said, \"groups in other parts of the world will get money."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "Low-wage workers in the United States.",
+        "B": "For-profit groups in the US and Europe.",
+        "C": "Non-profit groups in the US and Europe.",
+        "D": "Low-income workers in the service industry."
+      },
+      "answer": "C",
+      "explanation": "【题干】Who will get Google's financial assistance first?\n【原文定位】We want to make sure that as many people as possible can make the most of the new jobs, industries and opportunities that are emerging.\" She also said, \"Google is providing $50 million over two years to provide financial help for groups working on finding people jobs.Google's money will first go to non-profit groups in the United States and Europe.\" Later, Fuller said, \"groups in other parts of the world will get money. Google is looking for groups that can do one of three things: help connect job seekers with jobs; do research to find what kind of job training works best at putting people into jobs; or provide help for low-wage workers who work in the service industry, such as restaurant employees, cleaners and store clerks."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "From the government.",
+        "B": "From charity organizations.",
+        "C": "From domestic workers.",
+        "D": "From sponsors."
+      },
+      "answer": "C",
+      "explanation": "【题干】Where does the National Domestic Workers Alliance get its money?\n【原文定位】Low-income workers often do not get paid when they are unable to work.\" Fuller talked about the National Domestic Workers Alliance, which is already getting financial help from Google.The alliance collects money from domestic workers through a small monthly payment. Domestic workers often work in people's homes, providing services such as cleaning."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "About 500.",
+        "B": "About 1,000",
+        "C": "Over 500.",
+        "D": "Less than 1,000."
+      },
+      "answer": "A",
+      "explanation": "【题干】How many experts being questioned are inclined to use technology instead of people?\n【原文定位】In 2014,Pew questioned over 1,000 experts in technology, the economy and job creation about the effects of new technology. The experts were divided, Pew said.About half expected robots and other technology to take jobs away from large numbers of people."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "299-to-1.",
+        "B": "271-to-1.",
+        "C": "59-to-1.",
+        "D": "20-to-1."
+      },
+      "answer": "B",
+      "explanation": "【题干】What was the chief executive-to-worker pay ration in 2016?\n【原文定位】The Economic Policy Institute published the repot written by Lawrence Mischel and Jessica Schieder.They say the average business leader's pay was 271 times what an average worker earns at the companies they studied. This chief executive-to-worker pay ratio is smaller than it has been in the past few years."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "The concerns of low-and middle-income workers.",
+        "B": "The concerns of high-income workers.",
+        "C": "The situation of domestic economy.",
+        "D": "The situation of job market."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the Economic Policy Institute study?\n【原文定位】The Economic Policy Institute is a research organization that studies the concerns of low-and middle-income workers. According to the website Salary."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "By reducing the number of low-paying jobs.",
+        "B": "By increasing people’s sense of happiness.",
+        "C": "By increasing the buying power of people.",
+        "D": "By balancing income levels."
+      },
+      "answer": "C",
+      "explanation": "【题干】How could raising the minimum wage for the lowest-paid workers help the economy?\n【原文定位】It said that raising the minimum wage for the lowest-paid workers could help the economy by increasing the amount of money people have to spend. Questions 23 to 25 are based on the recording you have just heard."
+    }
+  ],
+  "cloze": {
+    "passage": "Tiny pieces of gold could be used in the fight against cancer, new research has suggested. Scientists at Edinburgh University have just completed a study which shows the__26__metal increased the effectiveness of drugs used to treat lung cancer cells. Minute fragments, known as gold nanoparticles(纳米粒子), were__27__in a chemical device by the research team. While this has not yet been tested on humans, it is hoped such a device could one day be used to reduce side effects of current chemotherapy treatments by__28__targeting diseased cells without damaging healthy tissue. Gold is a safe chemical element and has the ability to__29__chemical reactions. Researchers at the University of Edinburgh discovered properties of the metal that allow these catalytic abilities to be accessed in living things without any side effects. The device was shown to be effective after being__30__in the brain of a zebrafish, suggesting it can be used in living animals. The study was carried out in__31__with researchers at the University of Zaragoza's Institute of Nanoscience of Edinburgh's CRUK Edinburgh Centre, said: \"We have discovered new__32__of gold that were previously unknown and our findings suggest that the metal could be used to__33__drugs inside tumours very safely. There is still work to do before we can use this on__34__, but this study is a step forward. We hope that a similar device in humans could one day be implanted by surgeons to activate chemotherapy directly in tumours and reduce harmful effects to healthy organs.\" The next steps will be to see if this method is__35__to use in people, what its long-and short-term side effects are, and if it's a better way to treat some cancers.",
+    "bank": {
+      "A": "accelerate",
+      "I": "precisely",
+      "B": "cautiously",
+      "J": "previous",
+      "C": "collaboration",
+      "K": "properties",
+      "D": "elaboration",
+      "L": "release",
+      "E": "encased",
+      "M": "relieve",
+      "F": "implanted",
+      "N": "safe",
+      "G": "patients",
+      "O": "unsafe",
+      "H": "precious"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "H",
+        "explanation": "空格位于the 之后，名词metal 之前，故应填入形容词作定语。文章第一段首句提到研究发现金子有可能被用来治疗癌症，根据常识，金子是一种贵重的金属，故此处应填入H)precious\"有价值的，珍贵的\"。"
+      },
+      {
+        "no": 27,
+        "answer": "E",
+        "explanation": "空格所在句主语为fragments，空格位于were 之后，句末有动作发出者the research team，故此处应填入动词的过去分词，与were 构成被动语态。结合原文，此处指纳米粒子被包裹在化学仪器里，be encased in 为固定搭配，意为\"包裹于……\"，故E)为答案。"
+      },
+      {
+        "no": 28,
+        "answer": "I",
+        "explanation": "空格前是介词by，空格后是动词现在分词targeting，故此处应填入副词来修饰动词。该句意为\"尽管该仪器还未在人体上试验，但大家都期待，该仪器未来能在不损害健康细胞的前提下，通过_____击中染病细胞，来减少目前化学疗法产生的副作用\"。I)precisely\"确切地，精确地\"与减少副作用构成语义一致，故为答案。"
+      },
+      {
+        "no": 29,
+        "answer": "A",
+        "explanation": "空格前是动词不定式标志词to，故此处应填入动词原形。文章第二句提到金子能提高药效，结合上下文语义，此处指黄金\"加速化学反应\"，以促进药品发挥效力，故答案为A)accelerate\"加速\"。"
+      },
+      {
+        "no": 30,
+        "answer": "F",
+        "explanation": "空格谓语分词结构中，且空格前是动词being，故此处应填入动词的过去分词。此处指把仪器植入斑马鱼的脑中，be implanted in 为固定搭配，意为\"被植入……中\"，故F)为答案。"
+      },
+      {
+        "no": 31,
+        "answer": "C",
+        "explanation": "空格前为介词in，之后是介词with，由此推出此处应该填入名词，构成介词短语。该处意为\"该研究是由研究者们合作实施……\"，in collaboration with 为固定搭配，意为\"与……合作\"，故C)为答案。"
+      },
+      {
+        "no": 32,
+        "answer": "K",
+        "explanation": "空格前是形容词new，之后是介词of，此句谓语为have discovered，故此处应填入名词作宾语，而后面的定语从句的谓语为were，提示此处的名词为复数形式。备选复数名词中只有K）properties 符合语义要求，故为答案，properties of gold 意为\"黄金的属性\"。"
+      },
+      {
+        "no": 33,
+        "answer": "L",
+        "explanation": "空格谓语宾语从句中，空格前的谓语为be used to，因此需要填入动词原形。该句意为\"金子可以被用来安全地在肿瘤内部释放药物\"，故L)release\"释放，排放\"为答案。选项中的M)relieve\"减轻，缓解（疼痛或不快的感觉）\"为干扰项，与上下文语义不符，故排除。"
+      },
+      {
+        "no": 34,
+        "answer": "G",
+        "explanation": "空格前面为介词on，根据语法判断，此处应填入名词。根据上下文语义：\"把金子用于______之前，我们还有许多工作要做，但是这项研究是一个进步\"。此处应该是指病人，这也是研究的目的，故答案为G)patients\"病人，患者\"。"
+      },
+      {
+        "no": 35,
+        "answer": "N",
+        "explanation": "空格前为is，之后是介词to，此处可填入形容词作表语或动词过去分词构成被动语态。该句意为\"下一步要观察这个方法用于人体是否安全\"。上文也提到了这个方法的安全性问题，故N）safe 为答案。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "The Amazon-Walmart Showdown That Explains the Modern Economy",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "With Amazon buying the high-end grocery chain Whole Foods, something retail analysts have known for years is now apparent on everyone: The online retailer is on a collision course with Walmart to try to be the predominant seller of pretty much everything you buy. Each one is trying to become more like the other-Walmart by investing heavily in its technology, Amazon by opening physical bookstores and now buying physical supermarkets. But this is more than a battle between two business titans. Their rivalry sheds light on the shifting economics of nearly every major industry."
+      },
+      {
+        "label": "B",
+        "text": "That in turn has been a boon(福音)for consumers but also has more worrying implications for jobs, wages and inequality. To understand this epic shift, you can look not just to the grocery business, but also to my closet, and to another retail acquisition announced Friday morning."
+      },
+      {
+        "label": "C",
+        "text": "Men's dress clothing, mine included, can be a little boring. Like many male office workers, I lean toward clothes that are sharp but not at all showy. Nearly every weekday, I wear a dress shirt that is either light blue, white or has some subtle check pattern, usually paired with slacks and a blazer. The description alone could make a person doze. I used to buy my dress shirts from a Hong Kong tailor. They fit perfectly, but ordering required an awkward meeting with a visiting salesman in a hotel suite. They took six weeks to arrive, and they cost around $120 each, which adds up fast when you need to buy eight or 10 a year to keep up with wear and tear(破损)。 Then several years ago I realized that a company called Bonobos was making shirts that fit me nearly as well, that were often sold three for$220, or $ 73 each, and that would arrive in two days."
+      },
+      {
+        "label": "D",
+        "text": "Bonobos became my main shirt provider, at least until recently, when I learned that Amazon was trying to get into the upper-end men's shirt game. The firm's \"Buttoned Down\" line, offered to Amazon Prime customers, use high-quality fabric and is a good value at $ 40 for basic shirts. I bought a few; they don't fit me quite as well as the Bonobos, but I do prefer the stitching(针脚), I'm on the fence as to which company will provide my next shirt order, and a new deal this week makes it interesting: Walmart is buying Bonobos. Walmart's move might seem a strange decision. It is not a retailer people typically turn to for $ 88 summer weight shirts in Ruby Wynwood Plaid or $ 750 Italian wool suits. Then again, Amazon is best known as a reseller of goods made by others."
+      },
+      {
+        "label": "E",
+        "text": "Walmart and Amazon have had their sights on each other for years, each aiming to be the dominant seller of goods-however consumers of the future want to buy them. It increasingly looks like that \"however\" is a hybrid of physical stores and online-ordering channels, and each company is coming at the goal from a different starting point."
+      },
+      {
+        "label": "F",
+        "text": "Amazon is the dominant player in online sales, and is particularly strong among affluent consumers in major cities. It is now experimenting with physical bookstores and groceries as it looks to broaden its reach. Walmart has thousands of stores that sell hundreds of billions of dollars' worth of goods. It is particularly strong in suburban and rural areas and among low- and middle-income consumers, but it's playing catch-up with online sales and affluent urbanites."
+      },
+      {
+        "label": "G",
+        "text": "Why are these two mega-retailers both trying to sell me shirts? The short answer is because they both want to sell everything. More specifically, Bonobos is known as an innovator in exactly this type of hybrid of online and physical store sales. Its website and online customer service are excellent, and it operates stores in major cities where you can try on garments and order items to be shipped directly. Because all the actual inventory is centralized, the stores themselves can occupy minimal square footage. So the actual inventory is centralized, the stores themselves can occupy minimal square footage. Because all the actual inventory is centralized, the stores themselves can occupy minimal square footage. So the acquisition may help Walmart build expertise in the very areas where it is trying to gain on Amazon. You can look at the Amazon acquisition of Whole Foods through the same lens. The grocery business has a whole different set of challenges from the types of goods that Amazon has specialized in; you can't store a steak or a banana the way you do books or toys. And people want to be able to make purchases and take home on the spur of the moment."
+      },
+      {
+        "label": "H",
+        "text": "Just as Walmart is using Bonobos to get access to higher-end consumers and a more technologically savvy way of selling clothes, Amazon is using Whole Foods to get the expertise and physical presence it takes to sell fresh foods. But bigger dimensions of the modern economy also come into play."
+      },
+      {
+        "label": "I",
+        "text": "The apparel business has long been a highly competitive industry in which countless players could find a niche(商机). Any insight that one shirt-maker developed could be rapidly copied by others, and consumer prices reflected the retailer's real estate costs and branding approach as much as anything. That helps explain why there are thousands of options worldwide for someone who wants a decent-quality men's shirt. In that world, any shirt-maker that tried to get too big rapidly faced diminishing returns. It would have to pay more and more to lease that tried to get too big rapidly faced diminishing returns. It would have to pay more and more to lease the real estate for-flung stores, and would have to outbid competitors to hire all the experienced shirt-makers. The expansion wouldn't offer any meaningful cost savings and would entail a lot more headaches trying to manage it all."
+      },
+      {
+        "label": "J",
+        "text": "But more and more businesses in the modern economy, rather than reflecting those diminishing returns to scale, show positive returns to scale: The biggest companies have a huge advantage over smaller players. That tends to tilt markets toward a handful of players or even a monopoly, rather than an even playing field with countless competitors."
+      },
+      {
+        "label": "K",
+        "text": "The most extreme example of this would be the software business, where a company an invest bottomless sums in a piece of software, but then sell it to each additional customer for practically nothing. The apparel industry isn't that extreme-the price of making a shirt is still linked to the cost of fabric and the workers to do the stitching-but it is moving in that direction. And that helps explain why Walmart and Amazon are so eager to put a shirt on my back."
+      },
+      {
+        "label": "L",
+        "text": "Already, retailers need to figure out how to manage sophisticated supply chains connecting Southeast Asia with stores in big American cities so that they rarely run out of product. They need mobile apps and websites that offer a seamless user experience so that nothing stands between a would-be purchaser and an order. Larger companies that are good at supply chain management and technology can spread those more-or-less fixed costs around more total sales, enabling them to keep prices lower than a niche player and entrench their advantage."
+      },
+      {
+        "label": "M",
+        "text": "These positive returns to scale could become even more pronounced. Perhaps in the future, rather than manufacture a bunch of shirts in Indonesia and Malaysia and ship them to the United States to be sold one at a time to urban office workers, a company will have a robot manufacture shirts to my specifications somewhere nearby."
+      },
+      {
+        "label": "N",
+        "text": "If that's the future of clothing, and quite a few companies are working on just that, apparel will become a landscape of high fixed costs and enormous returns to scale. The handful of companies with the very best shirt-making robots will win the market, and any company that can't afford to develop shirt-making robots, or isn't very good at it, might find itself left in the cold."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Traditionally, Amazon is popular among consumers in big cities while Walmart is widely located in rural areas.",
+        "answer": "F",
+        "explanation": "F)段提到，亚马逊备受大城市的富有人群喜爱，而沃尔玛更受偏远地区和郊区的中低收入人群钟爱。题干中的in big cities 和in rural areas 分别对应定位句中的in major cities 和in suburban and rural areas，故选F)。"
+      },
+      {
+        "no": 37,
+        "statement": "Bonobos is selling apparel to the author in a relatively lower price than the Hong Kong tailor.",
+        "answer": "C",
+        "explanation": "C)段指出，作者过去经常在香港裁缝处制衣，每件花费约120 美元，而Bonobos 公司的衬衣每件仅需73 美元，即后者比前者的价格低，题干中的in a relatively lower price 是定位句中两者价格的对比结果，故选C)。"
+      },
+      {
+        "no": 38,
+        "statement": "Walmart bought Bonobos in that it will help Walmart overtake Amazon.",
+        "answer": "G",
+        "explanation": "G)段指出，Bonobos 公司的线上销售和线下销售结合得很好，因此，沃尔玛对其收购的原因就是要在与亚马逊的竞争中处于有利地位。题干中的bought 和overtake 对应定位句中的acquisition 及gain on，故选G）。"
+      },
+      {
+        "no": 39,
+        "statement": "The tendency of markets being occupied by big companies indicates that small companies have no advantages.",
+        "answer": "J",
+        "explanation": "J）段指出，现代经济中，规模化显示积极收益，即大公司相比于小公司更有优势。市场倾向集中，甚至于垄断。题干是对定位句的概括总结，故选J)。"
+      },
+      {
+        "no": 40,
+        "statement": "Nowadays, apparel is probably produced in developing countries and then transported back to the US for the white collars.",
+        "answer": "M",
+        "explanation": "M)段指出，规模效益显著。当前，在印度尼西亚和马来西亚生产的服装被运到美国后卖给城市中的办公室职员。题干中的developing countries 是对Indonesia 和Malaysia 的概括；white collars 对应原文中的urban office workers，故选M)。"
+      },
+      {
+        "no": 41,
+        "statement": "With available high technologies providing user experience, retailers can get more potential buyers.",
+        "answer": "L",
+        "explanation": "L)段指出，零售商需要通过移动手机终端和网站提供用户体验，实现买家与订单的无缝连接。题干中的available high technologies 是对定位句中mobile apps and websites 的概括总结；potential buyers 对应原文中的a would-be purchaser，故选L)。"
+      },
+      {
+        "no": 42,
+        "statement": "Despite the intense competition, the apparel industry can still discover opportunities.",
+        "answer": "I",
+        "explanation": "定位句指出，服装业长期以来竞争激烈，而且无数的参与者都能从中发现商机。题干中的the intense competition 对应原文中的highly competitive；discover opportunities 是对原文find a niche 的同义转述，故选I)。"
+      },
+      {
+        "no": 43,
+        "statement": "Robots making clothing would compel the clothing companies unable to develop robots well to face difficulties.",
+        "answer": "N",
+        "explanation": "N)段指出，服装业固定成本高，规模效益显著。在未来，拥有制衣机器人的公司将有优势赢得市场，反之，无足够资金研发制衣机器人或不擅长这方面的公司则极有可能被淘汰。题干中的Robots making clothing 和face difficulties 分别对原文中shirt-making robots 和find itself left in the cold 的同义转述，故选N)。"
+      },
+      {
+        "no": 44,
+        "statement": "The price for a shirt depends on many factors, including the cost of fabric and the labor force.",
+        "answer": "K",
+        "explanation": "K)段将服装业与软件业的相同趋势做类比，同时指出，制衣的价格与面料及制衣工人的成本相关。题干中的the labor force 对应原文中的the workers to do the stitching，故选K)。"
+      },
+      {
+        "no": 45,
+        "statement": "Amazon buying Whole Foods shows that the online retailer is now beginning to focus on physical stores.",
+        "answer": "A",
+        "explanation": "A)段指出，亚马逊公司收购高端的食品连锁店--全食超市对沃尔玛造成冲击。二者越来越趋同，沃尔玛大力投资技术，亚马逊不仅开了实体书店，而且又在收购实体超市。题干是对亚马逊决策行为的概括总结，故选A)。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "A US Energy Department report calls for incentives to boost coal-fired and nuclear power plants following a stream of closures that it said undermined reliable sources of electricity. The findings of the study, released late on Wednesday, drew scorn from renewable energy advocates but praise from the coal and unclear industries. The report dovetails with(与……相吻合)President Donald Trump's promise to revive the ailing mining sector. But it differs from conclusions presented in an earlier draft, which had said big increases in renewable power generation remained possible without undermining grid reliability. The administration had not yet reviewed the early draft, which was written by department staff.\nEnergy Secretary Rick Perry commissioned the study in April to evaluate whether \"regulatory burdens\" imposed by past administrations, including that of former President Barack Obama, had hurt the grid by forcing shutdowns of baseload（基本负载）plants, which provide nonstop power, like those fired by coal and nuclear fuel. Obama had introduced a number of regulations intended to slash emissions of carbon dioxide, which are blamed for climate change. This accelerate the retirement of coal-fired power plants and bolstered the newly-developed solar and wind sectors, which depend heavily on weather conditions for their power output.\n\"It is apparent that in today's competitive markets certain regulations and subsidies are having a large impact on the functioning of markets, and thereby challenging our power generation mix,\" Perry said in a letter introducing the study. \"It is important for policy makers to consider their intended and unintended effects.\"\nThe study, conducted by the department's staff, said cheap natural gas was the main driver of the closure of baseload coal and nuclear plants, a trend that was putting areas of the country at greater risk of power outages. The department recommended giving baseload plants pricing advantages for their power, as well as making it easier and cheaper to get permits to build more such projects.\nHoward Crystal, a spokesman for the Center for Biological Diversity which advocates for clean energy, called the recommendations \"dangerously misguided\". \"The reality is that we can protect our planet and our energy supplies by embracing wind and solar,\" he said.\nSome coal and nuclear energy groups welcomed the final report's findings. \"This is a much-needed, pragmatic look at US electricity reliability and resilience(复原力), including the priority of maintaining critical clean baseload power as electricity markets change,\" said Rich Powell, director of ClearPath, which advocates for unclear and hydropower. Last week, Neil Chatterjee, the newly appointed chairman of the Federal Energy Regulatory Commission, said coal plants needed to be \"properly compensated to recognize the value they provide to the system.\"",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "It can be inferred from the first paragraph that______.",
+          "options": {
+            "A": "US Energy Department will provide subsidy to power plants",
+            "B": "the recently-released report has caused much controversy",
+            "C": "President Trump promised to boost traditional energy industry",
+            "D": "it is unreal for renewable power plants to keep the grid reliable"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的from the first paragraph 定位到原文第一段。详解：推理判断题。本题考查文章首段的隐含信息。由定位段第二句可知，周三发布的这份研究结果遭到可再生能源拥护者的鄙视，而煤炭和核能行业则对其称赞。由此推测，这份报告引发了不少争议，故答案为B)。A)\"美国能源部将向发电厂提供津贴\"曲解了原文第三段首句的意思，佩里只是在该句提到津贴对电力行业的影响，故排除；C)\"特朗普总统许诺支持传统能源企业\"是对定位段第三句的曲解，特朗普只是想要重振矿业，故排除；D) \"让可再生能源发电厂维持电网稳定是不现实的\"与原文意思不符，该句只是说大面积关停传统发电厂会影响电力的稳定供应，故排除。"
+        },
+        {
+          "no": 47,
+          "stem": "What it the attitude of Energy Secretary Rick Perry toward regulations Obama introduced in energy industry?",
+          "options": {
+            "A": "Pretty positive.",
+            "B": "Somewhat doubtful.",
+            "C": "Rather critical.",
+            "D": "Totally indifferent."
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的Rick Perry 和Obama 定位到第二段最后四句和第三段第一句。详解：观点态度题。本题考查能源部长佩里对前总统奥巴马先关法规的态度。第二段最后两句提到，前总统奥巴马曾经制定的法令加速了废除火力发电厂的进程。紧接着在第三段首句提到，某些法令对市场运作影响巨大，导致发电能源结构面临挑战，可见他对这些法令是持批评态度的，故答案为C)。同时可知A)\"十分赞同\"、B)\"有些怀疑\"和D)\"完全不在意\"不符合原文，故均排除。"
+        },
+        {
+          "no": 48,
+          "stem": "According to Energy Department, what makes it necessary to boost coal-fired and nuclear power plants?",
+          "options": {
+            "A": "The promise to revive mining sector.",
+            "B": "The urgency to maintain grid reliability.",
+            "C": "The large impact of cheap natural gas.",
+            "D": "The growing needs for sustainable power."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的Energy Department 和necessary to boost 定位到原文第一段第一句和第四段第一句。详解：事实细节题。本题考查美国能源部提议支持传统电厂的必要性。第一段第一句提到，美国能源部指出，火力发电厂和核能发电厂的大量关闭影响了稳定的电力供应，故而提议对此类发电厂给予支持；而第四段第一句再次强调，关闭基荷煤电厂及核能发电厂将国家的众多地区置于电能短缺的危机之中。可见，能源部支持这类传统电厂是保持电力供应持续稳定的迫切需要，故答案为B)。A)\"复苏采矿行业的承诺\"，能源部的报告与特朗普复苏矿业的承诺相一致，这是作者对此报告的判断，并非能源部的看法，故排除；C)\"廉价天然气的巨大影响\"是对第四段第一句的曲解，原文是廉价的天然气是关停活力和核能电厂的主要原因，故排除；D)\"对可再生电能需求的增长\" 不符合原文意思，原文没有提到电能需求是否增长，故排除。"
+        },
+        {
+          "no": 49,
+          "stem": "What did Mr. Crystal scold of being “dangerously misguided”?",
+          "options": {
+            "A": "The findings of the study released on Wednesday.",
+            "B": "The conclusions written in an earlier draft.",
+            "C": "The regulations brought in by President Obama.",
+            "D": "The comments of Mr. Perry on clean energy."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的Mr. Crystal 和\"dangerously misguided\"定位到原文第五段第一句。详解：事实细节题。本题考查清洁能源支持者霍华德·克里斯特尔的观点。定位句提到，支持清洁能源的生物多样性发中心发言人霍华德·克里斯特尔称，这些建议受到了\"危险的误导\"。根据上下文承接关系，这些建议应该就是第四段最后一句中提到的能源部建议给予基荷发电厂价格优势，同时令此类项目的获批建设更容易和更价廉，而这与作者在第一段提到的周三发布的研究结果是一致的，故答案为A)。B)\"一份早期起草案中的结论\"，由原文第一段倒数第二句可知，那份草案的结论是支持清洁能源的，故排除；C)\"奥巴马总统制定的法规\"，根据第二段和第三段相关信息，其也是支持清洁能源，要求关停传统电厂，故排除；D)\"佩里先生对清洁能源的评价\"，原文中并没有正面提到佩里对清洁能源的看法，故排除。"
+        },
+        {
+          "no": 50,
+          "stem": "The debate between supporters and opponents of the report focuses on______.",
+          "options": {
+            "A": "whether clean power plants should be prioritized",
+            "B": "whether baseload plants should be compensated",
+            "C": "whether traditional energy industry should be boosted",
+            "D": "whether administrative means should be applied"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的supporters 和opponents 定位到原文各相关段落。详解：事实细节题。本题考查能源部报告的支持者和反对者双方争论的焦点。通过梳理，可知首段前半部分和第四段提到的美国能源部的先进报告、第二和第三段中能源大臣佩里的看法以及最后一段中煤炭和核能集团的观点都是赞成对传统电厂给予支持和鼓励，而反对派的观点则集中在第五段，代表性的看法是风能和太阳能既能满足能源供应，也能保护环境，因此反对再次复兴传统电厂，可见双方争议的焦点为是否应该支持传统电厂，故答案为C)。A)\"是否应该优先发展清洁能源电厂\"和D)\"是否应该使用行政手段\"都只是文中出现在细节信息，故排除；B)\"是否应该补偿基荷发电厂\"，补偿只是支持的一种手段，该项范围过窄，不能概括双方的观点，故排除。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "The United States boasts the best public universities in the world. No young person should be turned away because they were born into a family without enough money for tuition; nor should getting a degree consign(交付；委托)a person to decades of crippling debt. For the sake of fairness, class mobility, and the ideal of equality of opportunity, I believe generous financial aid should be available to all needy students for whom a four-year degree is the best way to achieve the American dream.\nBut I also know America is overwhelmingly led by people with college degrees and white collar backgrounds-people who overvalue their own path to success and rig the system against others who'd thrive under a different approach. Our elites are too often blind to the value of education that is received away from college, whether through apprenticeships or vocational schools or on-the-job training. They don't always understand that there are lots of blue-collar jobs that are more fulfilling, better paying, and more in demand than lots of white-collar jobs. And they are blind to the wisdom in cultural enclaves where a young person is not considered \"culturally competent\" until knowing how to perform CPR, help a stranger change a flat, or work alongside people from different social classes without taking offense when their etiquette is different than the etiquette at UCLA or Berkeley.\nSo rather than promising free tuition, I have a more inclusive proposal: No matter your race or class or gender, you should be able to afford a degree from a public university without crippling debt if that path best maximizes your potential; and we should all value the important work being done at universities.\nThe future I want to see begins with redoubling America's efforts at civic education in high school. Everyone with a high-school diploma should have learned all the tools they need to meaningfully participate as citizens in America's government-by-the-people. In fact, adults who want to study American civics now should have that opportunity.\nNext, for everyone who earns their diploma or GED, I propose financial aid for college or for an alternative investment in education that will help them toward any career that they choose, so long as they demonstrate that they're making an informed decision. Yes, we'll need to be watchful to fraudsters(行骗者)eager to get a piece of that money without offering valuable knowledge in return. But the problem will be no greater than under the status quo, when so much of the money that flows to public universities is wasted on administrative expansion and luxurious campus installations.\nFinally, so that those who pursue routes other than four-year colleges are treated more fairly, I propose legal reforms to eliminate obstacles like professional-licensing requirements that amount to no more than credentialism( 文凭至上主义),and a shift away from insisting on a bachelor's degree for jobs that shouldn't require one.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "The first paragraph indicates that the best way to realize personal value in America is by_________.",
+          "options": {
+            "A": "paying up all the debts",
+            "B": "improving social mobility",
+            "C": "acquiring equal opportunity",
+            "D": "receiving higher education"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的The first paragraph 和realize personal value 定位到原文第一段最后一句。详解：推理判断题。本题考查关于实现个人价值的问题。定位段最后一句的后半部分提到，对所有有需要的学生而言，要实现美国梦的最佳途径就是获得四年大学的文凭，而所谓实现美国梦就是在美国实现个人价值，可见其最佳方式就是接受高等教育，故D)为答案。A)\"付清所有债务\"是对该段第二句的曲解，原文的意思是不应该让求学的学子背负上沉重的债务，故排除；作者建议对经济困难的学子提供资助，并认为考虑到社会流动性这是应该做的，与实现个人的价值的途径也无关，故排除B)\"提高社会流动性\"；而C)\"获得平等的机会\"原文并未提及，故排除。"
+        },
+        {
+          "no": 52,
+          "stem": "According to the author, what may be the problem of the elites?",
+          "options": {
+            "A": "They are not open-minded enough.",
+            "B": "They misunderstand the job market.",
+            "C": "They scorn people of lower classes.",
+            "D": "They can’t adapt to the multi-culture."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的the author 定位到原文第二段。详解：事实细节题。本题考查作者对社会精英的分析。定位断对掌控美国社会的精英们进行了剖析，指出他们对自己的成功之路太过看重，因而在教育发展、职业选择、社会文化内容的理解方面都局限于将自己的价值观作为判断依据，可见作者认为他们的眼界不够开阔，故答案为A)。B)\"他们错误的理解了劳动力市场\"，认为白领工作一定优于蓝领工作，是社会精英的一种偏见，但这不能完全代表对劳动力市场的误解，故排除；C)\"他们瞧不起社会阶层较低的民众\"，原文并没有明确说明这些社会精英的阶层和等级观念，故排除；D)\"他们不能适应多元化文化\"，虽然作者在该段最后一句提到了文化包容性的问题，但是这不能用于概括作者对社会精英阶层的整体看法，故排除。"
+        },
+        {
+          "no": 53,
+          "stem": "It is implied that the aim to reinforce high school education is to_______.",
+          "options": {
+            "A": "maximize citizens’ potential",
+            "B": "reform American civic education",
+            "C": "involve people in public affairs",
+            "D": "cultivate eligible citizens"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的reinforce high school education 定位到第四段第一、二句。详解：推理判断题。本题考查加强美国高中教育的目的。定位句提到，美国人应加倍致力于高中阶段的公民教育，作者理想中的未来是每一个获得高中文凭的人都已学习在美国民治社会中作为公民积极参与其中所需的全部技能。由此推测，加强高中教育的目的就是培养出有能力参与社会政治生活的合格公民，故答案为D)。A)\"最大程度的开发公民潜能\"和B)\"改革美国的公民教育\"在原文定位段中均没有提及，故排除；C)\"让人们参与到公共事务之中\"在原文中并没有直接提到，在作者看来，教育的目的在于让国民具备这方面的技能，故排除。"
+        },
+        {
+          "no": 54,
+          "stem": "The author suggests that the key to effective financial aid should lie in________.",
+          "options": {
+            "A": "investing more in education",
+            "B": "facilitating the career choice",
+            "C": "remaining alert to cheaters",
+            "D": "improving campus facilities"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的financial aid 定位到原文第五段第一句。详解：事实细节题。本题考查作者对有效经济援助的建议。定位句提到，作者建议给每一个获得文凭或普通教育水平的人提供大学教育的经济援助或进行类似的教育投资，目的在于帮助这些人恰当地选择职业，可见作者认为有效的经济援助需要帮助人们进行职业选择，故答案为B)。A)\"增加对教育的投资\"在原文中并未提及，故排除；C)\"对骗子保持警惕\"是对定位段第二句的曲解，原文的意思是在进行有效资助的同时也要警惕骗子，但这并非其有效性的关键所在，故排除；定位段最后一句提到现在的资金被投入到奢华的校园设施上，这是作者所反对的，故排除D)\"改善校园设施\"。"
+        },
+        {
+          "no": 55,
+          "stem": "What is the conclusion of the last paragraph?",
+          "options": {
+            "A": "The four-year college education may not be worthwhile.",
+            "B": "Professional-licensing demands are basically irrational.",
+            "C": "Credentialism has become an obstacle of legal reform.",
+            "D": "Diploma requirements should be set up to real needs."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的the last paragraph 定位到原文最后一段。详解：推理判断题。本题考查文章最后一段所做出的论断。作者在定位段中提出建议，要求消除文凭至上主义的职业认证壁垒，还特别指出，消除本不需要学士学位的工作对文凭的要求，可见作者认为文凭要求要根据实际需要而设立，故答案为D)。A)\"四年的大学教育或许并不值得\"，原文第一段就指出，要实现美国梦，最佳的途径就是接受四年大学教育，可见作者不可能认为高等教育不值得，故排除；B)\"职业认证要求从根本上说是不合理的\"，作者在该段后半部分明确提到只有文凭至上的职业认证壁垒才是合不合理的，不能对职业认证一概而论，故排除；C)\"文凭至上主义已经成为法律改革的障碍\"是对定位段第一句的曲解，原文建议进行法律改革，消除文凭至上主义的职业认证壁垒，而不是文凭至上主义成为法律改革的壁垒，故排除。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "中国人的饭局讲究最多，从座位的安排到上菜的顺序，从谁先动第一筷到什么时候可以离席，都有明确的规定。在中国人的饭局上，里面中间对着门的位置要给最重要的人坐，上菜时按照先凉后热、先简后繁的顺序。吃饭时，要等坐在正中间的人动第一筷后，其他人才能跟着开吃。中国人的好客，在酒席上发挥得最充分。人与人的感情往往在敬酒时变得深厚。饭局开始时，主人通常要讲上几句话，之后便开始敬酒。主人先将自己杯中的酒一饮而尽，客人一般也要喝完。",
+    "reference": "Dining in China is featured with courtesy and manners. From seating arrangements to the sequence of courses to be served and from who to initiate the dinner to when to leave the table-everything is clearly defined. At the Chinese dinner table, the medial position facing the door is for the VIP, and the courses are served in the cold-to-hot and simple-to-complex order. Eating won't start until the person sitting right in the middle has a taste of the food. At the dinner table, the Chinese hospitality is at its best, as interpersonal relationships among diners are bound to deepen when wineglasses are raised. At the outset of the eating, the host, as a rule, delivers a short speech of welcome before he toasts his guests. He drinks his wine up and his guests follow suit.",
+    "analysis": "1.第一句是一个长句，可译为两句。\"讲究\"可译为be featured with courtesy and manners。2.\"从座位的安排……明确的规定\"首先要确定主句，然后其他成分以状语形式翻译。\"座位的安排\"可译为seating arrangements；\"先动第一筷\"可译为initiate the dinner。3.第三句中，\"要等……才……\"用not…until…句式译出。4.第四句中，\"好客\"是个难词，可译为hospitality；\"发挥得最充分\"可译为词组at its best。5.第六句中，要注意区分英汉句子的不同，\"……之后\"在英语中习惯用before 来表达。6.第七句中，\"一饮而尽\"可译为drink one's wine up: \"也要喝完\"可用词组follow suit\"照着做，仿效\"来表达。"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "id": "mock-06",
+  "kind": "mock",
+  "title": "新东方模拟卷06",
+  "audio": "audio/CET6_模拟卷06_听力.mp3",
+  "writing": {
+    "prompt": "Directions:For this part,you are allowed 30 minutes to write an essay on how to be a civilized tourist.You are required to write at least 150 words but no more than 200 words. Part I",
+    "model": "参考范文\nHow to Be a Civilized Tourist?\nIn recent years, there have been numerous complaints from various uncivilized behavior of Chinese tourists. Accordingly, how to be a civilized concern.\nIn my view, traveling in a civilized way is the obligation of each citizen. abide by the public order and social ethics wherever we are. It's common behavior as spitting, littering, vandalizing, jaywalking and jumping a queue of conduct. Secondly, traveling can always cause culture shock, so it is of our destination. Having cultural sensitivity and being equipped with tourist. Last but not least, keep in mind that being a tourist also comes where we go, it's our duty to act as an ambassador for our country and\nIn a word, civilized tourism starts from every individual!",
+    "analysis": "travel destinations around the world about the tourist has become the focus of public\nFirst of all, each of us should consciously sense that putting an end to such improper should be part of an individual's daily code important to be aware of the culture and beliefs necessary knowledge will ensure us to be a good with personal responsibilities. Regardless of to leave a good impression on the locals."
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "It has caused the death of at least 10 more children this week.",
+        "B": "It has claimed 73 lives so far for the season.",
+        "C": "It is as widespread as the 2009 epidemic.",
+        "D": "It has caused a serious epidemic in the US."
+      }
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Doctors haven't found out the virus causing the flu yet.",
+        "B": "The current vaccine doesn't work well against the dominant virus.",
+        "C": "The flu has run out of control and circulated around the world.",
+        "D": "People haven't realized the seriousness of the flu yet."
+      }
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "The workaholics.",
+        "B": "The alcoholics.",
+        "C": "Those who lack physical exercise.",
+        "D": "Pregnant women."
+      }
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "Take antiviral medicines.",
+        "B": "Stay indoors.",
+        "C": "Drink more warm water.",
+        "D": "Be hospitalized immediately."
+      }
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "Most of them are poor at numeracy.",
+        "B": "Most of them have no customer awareness.",
+        "C": "Many of them are unqualified for thriving in the workplace.",
+        "D": "Many of them have no clear occupational planning."
+      }
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "Making training plans for employees in her company.",
+        "B": "Recruiting young qualified graduates for her company.",
+        "C": "Doing remedial training for new employees in her company.",
+        "D": "Running numeracy lessons for employees in her company."
+      }
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Offering high-qualified teaching.",
+        "B": "Developing students'numeracy skill.",
+        "C": "Helping students achieve all-round development.",
+        "D": "Being strict with students' academic achievement."
+      }
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "The poor teaching quality of schools nowadays.",
+        "B": "The decreasing number of graduates nowadays.",
+        "C": "The reduction of cost in business payroll nowadays.",
+        "D": "The reduction of funding for further education nowadays."
+      }
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "They had declined for almost two decades.",
+        "B": "They had risen for almost two decades.",
+        "C": "They had declined for five years.",
+        "D": "They had risen for five years."
+      }
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "It did not examine teens'use of smartphones.",
+        "B": "It involves many other possible influencing factors.",
+        "C": "It proves the serious influence of social media on teen suicide.",
+        "D": "It provides weak evidence for social media influencing teen suicide."
+      }
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "They are the main factors influencing teen suicide.",
+        "B": "They are being unfairly criticized.",
+        "C": "Kids should be forbidden to use them.",
+        "D": "Kids'use of them should be reasonably limited."
+      }
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Stop selling energy drinks to customers under 16.",
+        "B": "Ask customers to present their IDs when buying soft drinks.",
+        "C": "Announce new energy drink restrictions.",
+        "D": "Reduce the number of soft drinks containing caffeine."
+      }
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "They were first announced last year.",
+        "B": "They are a voluntary measure.",
+        "C": "They are caused by a nationwide soda tax.",
+        "D": "They will end at the beginning of March."
+      }
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "Because they contain too much sugar.",
+        "B": "Because their nutrition value is exaggerated.",
+        "C": "Because the additives contained are bad to health.",
+        "D": "Because the caffeine contained can prevent sleep."
+      }
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "Because supermarket chains will not follow the rules.",
+        "B": "Because kids might lie about their age.",
+        "C": "Because energy drinks are still available in small stores.",
+        "D": "Because customers do not support them."
+      }
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "How to control emotions in daily life.",
+        "B": "How to think and act optimistically.",
+        "C": "How to study grammar efficiently.",
+        "D": "How to deal with emotions under pressure."
+      }
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "By advising yourself to think in different perspectives.",
+        "B": "By slowing down your reaction to stress gradually.",
+        "C": "By keeping a psychological distance between you and your emotions.",
+        "D": "By distracting you from the thing that makes you stressful."
+      }
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "His own experience of being nervous during a flight.",
+        "B": "His desire as a mental health expert to help patients.",
+        "C": "His failure in curing people suffering from depression.",
+        "D": "His new strategies for controlling emotions under pressure."
+      }
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Two.",
+        "B": "Four.",
+        "C": "Six.",
+        "D": "Twelve."
+      }
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "The ability to cope well with long-term mental and emotional problems.",
+        "B": "The ability to collect the needed information from the space.",
+        "C": "The ability to make maps of the planets being studied.",
+        "D": "The ability to adapt well to the living structure in the space."
+      }
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "It takes 20 minutes for a radio signal to travel from Mars to Earth.",
+        "B": "It is a method of training the crew members'patience.",
+        "C": "It takes 20 minutes to prepare for communications.",
+        "D": "It is essential for making sure the content of communications is clear."
+      }
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "The one in Hawaii includes women research subjects.",
+        "B": "The one in Hawaii is conducted in a special structure.",
+        "C": "The one in Hawaii lasts for nearly three years.",
+        "D": "The one in Hawai provides an environment most like Mars."
+      }
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Having a good start every day.",
+        "B": "Having strong self-confidence.",
+        "C": "Having a sense of direction.",
+        "D": "Having specialist knowledge."
+      }
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Our brains and muscles have just had enough rest during the night.",
+        "B": "People who rise early in the morning have a clear head.",
+        "C": "Our willpower and attention span are strongest in the morning.",
+        "D": "People are influenced by the saying\"The early bird gets the worm.\""
+      }
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "It helps us review our mistakes.",
+        "B": "It helps us make full use of our time.",
+        "C": "It helps us set our goals.",
+        "D": "It helps us get prepared."
+      }
+    }
+  ],
+  "matching": {
+    "title": "Inequality Quantified: Mind the Gender Gap",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Female scientists have made steady gains in recent decades, but they face persistent career challenges. US universities and colleges employ far more male scientists than female ones and men earn significantly more in science occupations."
+      },
+      {
+        "label": "B",
+        "text": "As an aspiring engineer in the early 1970s,Lynne Kiorpes was easy to spot in her undergraduate classes. Among a sea of men,she and a handful of other women made easy targets for a particular professor at Northeastern University in Boston,Massachusetts.On the first day of class,\"he looked around and said'I see women in the classroom. I don't believe women have any business in engineering, and I'm going to personally see to it that you all fail.'\"He wasn't bluffing. All but one of the women in the class ultimately left engineering;Kiorpes went on to major in psychology. Such blatant （公然 的）sexism is almost unthinkable today，says Kiorpes，now a neuroscientist at New York University.But Kiorpes,who runs several mentoring programmes for female students and postdoctoral fellows, says that subtle bias persists at most universities. And it drives some women out of science careers."
+      },
+      {
+        "label": "C",
+        "text": "By almost any metric, women have made great gains in closing the scientific gender gap,but female scientists around the world continue to face major challenges. According to the US National Science Foundation, women earn about half the doctorates in science and engineering in the United States but comprise only 21% full science professors and 5% of full engineering professors. And on average, they earn just 82% of what male scientists make in the United States-even less in Europe. Scientific leaders say that they continue to struggle with ways to level the playing field and encourage more women to enter and stay in science."
+      },
+      {
+        "label": "D",
+        "text": "One of the most persistent problems is that a disproportionate（不成比例的）fraction of qualified women drop out of science careers in the very early stages. A 2006 survey of chemistry doctoral students by the Royal Society of Chemistry in London,for example,found that more than 70% of first-year female students said that they planned a career in research; by their third year, only 37had that goal, compared with 59% of males."
+      },
+      {
+        "label": "E",
+        "text": "Many experts say that a big factor driving this trend is the lack of role models in the upper divisions of academia （学术界），which have been slow to change.The Roval Society of Chemistry has found，for instance，that female chemistry students are more likely than males to express low self-confidence and to report dissatisfaction with mentorship. Female students conclude consciously and unconsciously that these careers are not for them because they don't see people like them. That effect-the sense of not belonging-is very, very powerful. The attrition continues at later stages. In biology,for example, women comprised 36% of assistant professors and only 27% of tenure candidates in a 2010 study by the US National Research Council.\"We're not talking about a lack of talent here. Part of the story is that women leave earlier.\""
+      },
+      {
+        "label": "F",
+        "text": "Many of the UK chemistry students viewed research as an all-consuming attempt that was incompatible with raising a family. Meeting the demanding schedule of academic research can seem dispiriting for both mothers and fathers. But family choices seem to weigh more heavily on the career goals of women."
+      },
+      {
+        "label": "G",
+        "text": "It is found that male and female postdocs without children are equally likely to decide against research careers, each leaving at a rate of about 20%But female postdocs who become parents or plan to have children abandon research careers up to twice as often as men in similar circumstances. Furthermore,women who do become faculty members in astronomy,physics and biology tend to have fewer children than their male colleagues-1.2 versus 1.5,on average-and also have fewer children than they desire."
+      },
+      {
+        "label": "H",
+        "text": "In response to these concerns, many universities have taken steps to establish family-friendly policies such as providing child-care assistance and extending tenure clocks for new parents. Shirley Tilghman,president of Princeton University in New Jersey, believes that such initiatives provide crucial support for women, but that other solutions are still needed.\"I don't think there's a single obstacle,\"she says.\"I think there's a whole series of phenomena that add up.\""
+      },
+      {
+        "label": "I",
+        "text": "At Yale University in New Haven, Connecticut,microbiologist Jo Handelsman is one of many researchers who think that gender discrimination continues to be a significant part of the problem. In a much-talked-about experiment last year, her team showed that science faculty members of both sexes exhibit unconscious biases against women. Handelsman's group asked 127 professors of biology, chemistry and physics at 6 US universities to evaluate the CVs of two fictitious（虚构的））college students for a job as a laboratory manager.The professors said they would offer the student named Jennifer US$3,730 less per year than the one named John, even though the CVs were identical. The scientists also reported a greater willingness to mentor John than Jennifer."
+      },
+      {
+        "label": "J",
+        "text": "Her findings match well with the results of a survey done in 2010 by the American Association for the Advancement of Science. Of the 1,300 or so people who responded,52% women said that they had encountered gender bias during their careers, compared with just 2% of men."
+      },
+      {
+        "label": "K",
+        "text": "Still, other concrete evidence of bias is hard to find. Some measures show female scientists outperforming male rivals in landing interviews and job offers early in their careers. The National Research Council study showed that women accounted for 19% the interview pool and received 32% job offers for tenure-track electrical-engineering positions. Women fared just as well as men in tenure evaluations,but female assistant professors in many disciplines seemed less likely to reach tenure consideration compared with men."
+      },
+      {
+        "label": "L",
+        "text": "Several groups, such as the UK Medical Research Council and biomedical research charity the Wellcome Trust, have since investigated their grant programmes and found negligible or very subtle effects of gender. The Canadian Medical Research Council found no differences in success rate in most of its research grant programmes,but reported lower success rates for women in some training grants. In the United States,women are slightly more successful than men in obtaining grants from the National Science Foundation,but the trend is reversed for the National Institutes of Health (NIH). The NIH also gives women smaller awards on average."
+      },
+      {
+        "label": "M",
+        "text": "Information provided to Nature by the NIH through a Freedom of Information Act request indicates that the percentage of women on review panels has improved marginally over the past decade,from 25in 2003 to 30in 2012. Those figures roughly parallel the percentage of women applying for and receiving grants in that time."
+      },
+      {
+        "label": "N",
+        "text": "The inequalities also extend to salaries. In the European Union,female scientists earned on average between 25% and 40%ss than male scientists in the public sector in 2006.Although the average pay gap is smaller in the United States， the disparity（不平等）is particularly large in physics and astronomy，where women earn 40%ss than men.For young academic scientists, however, those differences may be fading. The National Research Council found an 8pay gap at the level of full science and engineering professors but no significant differences among junior faculty members. Some experts argue, however, that the salary gap may reflect other continued trends,such as the fact that a disproportionate share of women move into non-tenure positions or faculty jobs at lower-status universities."
+      },
+      {
+        "label": "O",
+        "text": "Tilghman says that Princeton and many other universities have grown increasingly conscious of the need to track and rectify gender gaps in salary and other institutional support.\"Absolutely， it needs eternal vigilance（警惕），\" she says. \"But we're in a much better place.\""
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Changes in the senior sectors of academia are emphasized to narrow the gender gap in science."
+      },
+      {
+        "no": 37,
+        "statement": "Many universities have adopted family-friendly policies in order to help women scientists out of the family-or-career dilemma."
+      },
+      {
+        "no": 38,
+        "statement": "The gender gap concerning scientific research grants is comparatively slight."
+      },
+      {
+        "no": 39,
+        "statement": "During the early 1970s,female students in science may encounter declared sexism that is unimaginable nowadays."
+      },
+      {
+        "no": 40,
+        "statement": "A Yale University research revealed unconscious prejudice against female students even among women faculty."
+      },
+      {
+        "no": 41,
+        "statement": "Despite the considerable progress that has been made,efforts are still needed for equal rights of women in the scientific community."
+      },
+      {
+        "no": 42,
+        "statement": "The phenomenon of unequal pay for female scientists exists in both the United States and EU countries."
+      },
+      {
+        "no": 43,
+        "statement": "It is problematic that a considerable proportion of women give up their scientific work in the initial phase."
+      },
+      {
+        "no": 44,
+        "statement": "Even though they perform better than their male rivals, female scientists can hardly obtain equal career development opportunities."
+      },
+      {
+        "no": 45,
+        "statement": "Compared with their male peers, female scientific workers are more likely to give up their research careers when they become parents or plan to get pregnant."
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Is science infinite? Can it keep giving us profound insights into the world forever? Or is it already bumping into limits? In his 2011 book The Beginning of Infinity physicist David Deutsch made the case for boundlessness. When I asked him about consciousness, he replied:\"I think nothing worth understanding will always remain a mystery. And consciousness seems apparently worth understanding.\"\nAt a meeting I just attended in Switzerland,\"The Mystery of Human Consciousness,\"another famous British physicist,Martin Rees, challenged Deutsch's optimism.In that essay Rees calls The Beginning of Infinity \"provocative and excellent\" but disputes Deutsch's central claim that science is boundess. Science \"will hit the buffers（缓冲区）at some point,\"Rees warns.\nThere are two reasons why this might happen. The optimistic one is that we clean up and understand certain areas (such as atomic physics)to the point that there's no more to say.A second, more worrying possibility is that well reach the limits of what our brains can grasp. There might be concepts, crucial to a full understanding of physical reality.Efforts to understand very complex systems,such as our own brains, might well be the first to hit such limits. Perhaps complex collectives of atoms, whether brains or electronic machines,can never know all there is to know about themselves.\nThe riddle of consciousness is a synecdoche for the riddle of humanity. What are we,really? For most of our history, religion has given us the answer. Most modern scientists reject these religious explanations, but they cannot agree on an alternative. They have proposed a bewildering variety of answers to the question of what we really are.\nScience will never resolve these disagreements and converge on a single, true theory of what we are, for two reasons.One is that we will never have a\"consciousness meter,\"an objective means of measuring consciousness in non-human things. The other is that we are too varying, too creative, to be captured by a single theory. Science itself keeps transforming us,with technologies as diverse as brain implants,genetic therapy and ideas as diverse as queer theory and integrated information theory. To be human means to be a work in progress.\nDeutsch's claim that science is infinite also has a contradiction at its core. He wants science to solve the deepest mysteries, like consciousness, and yet to have more mysteries to solve,forever. That is a radical assertion about the structure of nature, which to my mind reflects wishful thinking rather than hardheaded realism.\nDeutsch is both wrong and right. He is wrong that science can solve every mystery,and especially consciousness. We will never understand,once and for all, who we are. But Deutsch is right that science is potentially infinite,if infinite means never-ending. It is precisely because we can never achieve total self-knowledge that we will keep seeking it forever.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "Which of the following statements may David Deutsch agree with?",
+          "options": {
+            "A": "The case study of physics should be unlimited.",
+            "B": "The scientific mysteries are worth understanding.",
+            "C": "The puzzle of consciousness will be worked out.",
+            "D": "Science will finally hit a bottleneck somewhere."
+          }
+        },
+        {
+          "no": 52,
+          "stem": "The real reason for science to \"hit the buffers\"may be that ____.",
+          "options": {
+            "A": "science will inevitably experience its bottleneck period",
+            "B": "the cognitive ability of humanity cannot be boundless",
+            "C": "people are over-optimistic about the development of science",
+            "D": "complicated systems are unable to be fully understood"
+          }
+        },
+        {
+          "no": 53,
+          "stem": "According to the author, the riddle of consciousness____",
+          "options": {
+            "A": "has been properly worked out by religious theories",
+            "B": "is made more perplexing by modern science",
+            "C": "will be solved in science's debate against religion",
+            "D": "is the utmost challenge of human understanding"
+          }
+        },
+        {
+          "no": 54,
+          "stem": "What does the author mean by saying\"To be human means to be a work in progress.\"(Line 5, Para.5)?",
+          "options": {
+            "A": "Human consciousness is hard to be measured.",
+            "B": "Human consciousness is forever advancing.",
+            "C": "Humanity is working hard to make progress.",
+            "D": "Humanity is always changing and developing."
+          }
+        },
+        {
+          "no": 55,
+          "stem": "What does the author think of Deutsch's point of view?",
+          "options": {
+            "A": "Partially acceptable.",
+            "B": "Completely irrational.",
+            "C": "Somewhat groundless.",
+            "D": "Quite encouraging."
+          }
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "喝中国茶有两种方式;大碗茶给人一种随意的感觉;功夫茶（gongfu tea）则令人对茶道有所体会。功夫茶不是一种茶叶或茶的名字，而是一种极具传统文化特色的冲泡手艺，在中国古代被视为长生不老之药。人们叫它功夫茶是因为它的冲泡过程很注重茶壶、茶叶、水质甚至泡茶的工序、倒茶的动作与喝茶的方式。制作功夫茶主要使用的茶叶是乌龙茶（oolong tea），因为它能满足功夫茶色、香、味的要求。"
+  }
+}

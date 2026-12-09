@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六级刷题站</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand" id="goHome">六级刷题站</div>
+  <nav class="nav">
+    <button data-view="papers" class="active">题库</button>
+    <button data-view="wrong">错题本</button>
+    <button data-view="words">单词本</button>
+  </nav>
+  <div class="tools">
+    <div class="acct-wrap">
+      <button id="acctBtn" class="btn">登录</button>
+      <div id="acctPanel" class="acct-panel hidden"></div>
+    </div>
+    <label class="switch" title="选中文字后自动弹出释义">
+      <input type="checkbox" id="toggleSel" checked>
+      <span>划词翻译</span>
+    </label>
+  </div>
+</header>
+
+<main id="app">
+  <section id="view-papers" class="view"></section>
+  <section id="view-paper" class="view hidden"></section>
+  <section id="view-wrong" class="view hidden"></section>
+  <section id="view-words" class="view hidden"></section>
+</main>
+
+<div id="selPopup" class="sel-popup hidden"></div>
+<div id="ctxMenu" class="ctx-menu hidden"></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="translate.js"></script>
+<script src="account.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,521 @@
+{
+  "id": "mock-10",
+  "kind": "mock",
+  "title": "新东方模拟卷10",
+  "audio": "audio/CET6_模拟卷10_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay based on the picture below.You should start your essay with a brief description of the picture and then discuss the importance of grammar in English learning. You should give sound arguments to support your views and write at least 150 words but no more than 200 words. PLEASE HELP ME WiTH MY ENGLISH, GRAMMAR.",
+    "model": "e\n参考范文\nGrammar or Grandma\nThe picture depicts a scene where a girl asks her grandma to help a word similar to \"grandma\" in pronunciation. Clearly the girl is badly Nowadays some people advocate that grammar is not important in concerned, grammar still plays a vital role in the learning of English.\nFor one thing, grammar is of great importance in reading and understand the structure of a complicated sentence can you get hold of the sentence even if you know all the words. For another, grammar is Your intentions may not be properly comprehended without correct grammar, even conflicts. Therefore, when expressing yourself, you should use not\nTo sum up, grammar is useful and crucial in both receiving and delivering master grammar in order to have a better command of English.",
+    "analysis": "her with English while calling her \"grammar\"，in need of help with her English grammar. English learning. However, as far as I am\nlistening comprehension. Only when you its meaning. Otherwise, you cannot understand also very important in speaking and writing. which may lead to confusion or perhaps only correct words but also correct grammar.\nmessages. You should exert yourself to"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "Your heart rate is lowered.",
+        "B": "It becomes harder to relax.",
+        "C": "You become too tired to sleep.",
+        "D": "Sleep rhythms are disrupted."
+      },
+      "answer": "B",
+      "explanation": "【题干】According to the man, what happens when you turn and twist to get comfortable?\n【原文定位】M： That's not right. What happens is that your heart rate actually increases, making it more difficult to iclax."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Having a rest frequently during the day.",
+        "B": "The lack of sleep on weekends.",
+        "C": "The lack of exercise in the evening.",
+        "D": "Eating cheese before going to bed."
+      },
+      "answer": "A",
+      "explanation": "【题干】According to the man, what sometimes causes people to have trouble sleeping?\n【原文定位】M： Do you rest frequently during the day? Do you get virtually no exercise, or do you exercise too much late in the day?"
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "They might actually cause more serious sleeping problems.",
+        "B": "They help produce a substance that induces sleep.",
+        "C": "You must not drink milk if you take them.",
+        "D": "They make it unnecessary to take naps."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the man say about sleeping pills?\n【原文定位】M： Don't bother with sleeping pills； they can actually cause worse insomnia later. W： I thought sleeping pills would help."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "At a doctor's office.",
+        "B": "In a biology lab.",
+        "C": "At a radio station.",
+        "D": "In a lecture hall."
+      },
+      "answer": "C",
+      "explanation": "【题干】Where is the talk most probably happen?\n【原文定位】What're your suggestions for our audiences? M： The best thing to do is to drink milk or eat cheese or tuna fish."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "A movie.",
+        "B": "A book.",
+        "C": "A poem.",
+        "D": "A drama."
+      },
+      "answer": "A",
+      "explanation": "【题干】What are the two speakers talking about?\n【原文定位】Conversation Two W： What do you think about the movie? M： Well..."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "It is as good as the previous ones.",
+        "B": "It is more fantastic than the previous ones.",
+        "C": "It is funnier than the previous ones.",
+        "D": "It is worse than the previous ones."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the man think of Harry Potter V?\n【原文定位】1 think Harry Potter N is an excellent piece of work. But it is not as good as the previous ones."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "The funny dialogues.",
+        "B": "The special effects.",
+        "C": "The outstanding actors.",
+        "D": "The mysterious roles."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does the man think are vital to the success of this movie?\n【原文定位】W： Well, one of the most spectacular things about it is the special effects. M： You're right."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "The overall plot.",
+        "B": "The theme song.",
+        "C": "The boring writing.",
+        "D": "The character development."
+      },
+      "answer": "C",
+      "explanation": "【题干】According to the man, what is the weakness of this movie?\n【原文定位】The writing is a little boring and this may bn the only one weakness of this movie. W ： Well, maybe."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Improve themselves.",
+        "B": "Get rid of empty dreams.",
+        "C": "Follow the cultural tradition.",
+        "D": "Attempt something impossible."
+      },
+      "answer": "A",
+      "explanation": "【题干】What do people usually wish to do at the beginning of a new year?\n【原文定位】We see it as a chance fo〉renewal. We begin to dream of new possible selves."
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "By finding sufficient support for implementation.",
+        "B": "By taking into account their own ability to change.",
+        "C": "By constantly keeping in mind their ultimate goals.",
+        "D": "By making detailed plans and carrying them out."
+      },
+      "answer": "D",
+      "explanation": "【题干】How can people turn their new year's resolutions into reality?\n【原文定位】It's not that change is impossible but that it won't last unless our resolutions are supported with plans for implementation. We have to make our intentions manageable by detailing the specific steps that will carry us to our goal."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "To show people how to get their lives back to normal.",
+        "B": "To show how difficult it is for people to lose weight.",
+        "C": "To remind people to check the calories on food bags.",
+        "D": "To illustrate how easily people abandon their goals."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why does the speaker mention the example of sweets and cookies?\n【原文定位】\" So you abandon the goal and return to your bad habits. e Passage Two Americans suffer from an overdose of work."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Germany.",
+        "B": "Japan.",
+        "C": "The US.",
+        "D": "The UK."
+      },
+      "answer": "B",
+      "explanation": "【题干】In which country do industrial employees work the longest hours?\n【原文定位】Today, it exceeds every country but Japan where industrial employees 10ad 2 155 hours a year compared with 1 951 in the US and 1 603 in the former West Germany. Between 1969 and 1989, employed Americans added an average of 138 hours to their yearly work schedules."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "By doing odd jobs at weekends.",
+        "B": "By working long hours every day.",
+        "C": "By putting in more hours each week.",
+        "D": "By taking shorter vacations each year."
+      },
+      "answer": "D"
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "To combat competition and raise productivity.",
+        "B": "To provide them with more job opportunities.",
+        "C": "To help them maintain their living standards.",
+        "D": "To prevent them from holding a second job."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why do corporations press their employees to work longer hours according to the speaker?\n【原文定位】As corporations have experienced stiff (激烈的)competition and slower growth of productivity, they have pressed employees to work longer. Cost-cutting lay-offs in the 1980s reduced the professional and managerial ranks, leaving fewer people to get the job done."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "Change their jobs.",
+        "B": "Earn more money.",
+        "C": "Reduce their working hours.",
+        "D": "Strengthen the government's role."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does the speaker say many Americans prefer to do?\n【原文定位】For the first time, large numbers of people say they want to cut back on working hours even if it means earning less money. But most employers are unwilling to let them do so."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "Try different classes to make sure which major fits you.",
+        "B": "Never change majors once you've just started the course.",
+        "C": "Change majors once a year to prepare for your future career.",
+        "D": "Make a right decision about majors before you start college."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the speaker suggest we do with our majors?\n【原文定位】Sure, you have the right to change the majors during the course of your college career, but it's desirable to make a right decision faster. If you're not sure what subjects to choose, then try to visit a couple of classes in order to understand what is better for you."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "Learning how to change majors.",
+        "B": "Deciding which professor to follow.",
+        "C": "Learning how to manage time.",
+        "D": "Making sure how to learn."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is the key component to academic success?\n【原文定位】First of all, you nned to learn how to manage your time, because it is a key component to academic success. Then you'll be able to organize your study, social and private life."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "Different experiences in Europe.",
+        "B": "Different social and sport organizations.",
+        "C": "Different majors in your college.",
+        "D": "Different part-time jobs."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can help college students discover their interests?\n【原文定位】Different social and sport organizations can help you express yourself and discover your interests. As a student, the first course you need is to make friends and get involved in different student communities."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "We can spend most time having fun in college.",
+        "B": "We are able to find our spouse in college.",
+        "C": "We can keep healthy mentally and physically in college.",
+        "D": "We can develop our personalities and make friends in college."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the speaker say about college life?\n【原文定位】During your study, you develop your personality and meet new friends. Moreover, you can have fun, fall in love and enjoy the greatest four years of your life."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "Practicing in a friendly environment.",
+        "B": "Writing articles on relevant subjects.",
+        "C": "Giving members the chance to practice.",
+        "D": "Going to different weekly meetings."
+      },
+      "answer": "A",
+      "explanation": "【题干】What's the best way to improve English speaking?\n【原文定位】Speaking English in public meetings is necessary for many students and employees. The best way to improve is to practice public speaking in a friendly environment."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "Sending all messages simultaneously to the audience.",
+        "B": "Learning from a famous public-speaking professor.",
+        "C": "Simplifying and breaking down the presentation.",
+        "D": "Using a book named Speaking of Speech."
+      },
+      "answer": "C",
+      "explanation": "【题干】What's Mr. LeBeau^ approach to teaching public speaking for non-native speakers?\n【原文定位】English language learners around the world use his book Speaking of Speech, which tells about a method of teaching public speaking for non-native speakers. Mr."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "The visual message shown to the audience.",
+        "B": "The physical message sent through body movements.",
+        "C": "The three basic messages sent by presenters.",
+        "D": "The verbal message presenters say to the audience."
+      },
+      "answer": "D",
+      "explanation": "【题干】What's the story message?\n【原文定位】The story message is the content of our presentation. So another way we can think of the story message is that it's the verbal message； it's what we say to the audience."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "They affect all agricultural production worldwide.",
+        "B": "They impact most part of the crops in the field.",
+        "C": "They destroy up to 22of the crops before harvest.",
+        "D": "They destroy about 10to 16of the world's crops in the field."
+      },
+      "answer": "D",
+      "explanation": "【题干】How bad are plant diseases to the crops?\n【原文定位】Plant diseases alone destroy an estimated 10 to 16 percent of the world's crops in the field, experts say, and plant diseases destroy another 6 to i2 percent after harvest. A new study examines the movement of crop pests and diseases, and how it will affect agricultural production worldwide."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Unusual insects.",
+        "B": "Crop pests and diseases.",
+        "C": "Different organisms.",
+        "D": "Only viruses and bacteria."
+      },
+      "answer": "C",
+      "explanation": "【题干】What did Dan Bebber and his research team study?\n【原文定位】Dan Bebber and his reseaich team studied 612 different organisms-from viruses and bacteria to insects like beetles and butterflies. They found that since 1960, crop pests and diseases have been moving toward the poles at an average rate of about 3 kilometers each year."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "It will put the productive farmland in danger.",
+        "B": "It may improve conditions for some invasive species.",
+        "C": "It is a warning sign for people to do something.",
+        "D": "It may push crop pests moving toward the poles."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does Gene Kritsky say about climate change?\n【原文定位】He says climate change may improve conditions for some invasive species. It means that species in other parts of the world that might do well in warmer temperatures can now do well in the breadbasket of America."
+    }
+  ],
+  "matching": {
+    "title": "A Best Friend? You Must Be Kidding",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "From the time they met in kindergarten until they were 15,Robin Shreeves and her friend Penny were inseparable. They rode bikes,played kickball in the street,swam all summer long and listened to music on the stereo.They told each other secrets like which boys they thought were cute, as best friends always do."
+      },
+      {
+        "label": "B",
+        "text": "Today,Ms. Shreeves,of suburban Philadelphia, is the mother of two boys. Her 10-year-old has a best friend. In fact,he is the son of Ms. Shreeves's own friend, Penny. But Ms. Shreeves's younger son,8, does not.His favorite playmate is a boy who was in his preschool class, but Ms. Shreeves says that the two don't get together very often because scheduling play dates can be complicated; they usually have to be planned a week or more in advance.\"He'll say,'I wish I had someone I can always call,'\"Ms. Shreeves said."
+      },
+      {
+        "label": "C",
+        "text": "One might be tempted to feel some sympathy for the younger son. Afterall,from Tom Sawyer and Huck Finn to Harry Potter and Ron Weasley, the childhood \"best friend\"has long been romanticized in literature and pop culture-not to mention in the sentimental memories of countless adults."
+      },
+      {
+        "label": "D",
+        "text": "But increasingly, some educators and other professionals who work with children are asking a question that might surprise their parents: Should a child really have a best friend?"
+      },
+      {
+        "label": "E",
+        "text": "Most children naturally seek close friends.In a survey of nearly 3,000 Americans aged 8 to 24 conducted last year by Harris Interactive,94 percent said they had at least one close friend.But the classic best-friend bond-the two special pals who share secrets and exploits, who attract each other on the playground and who head out the door together every day after school-signals potential trouble for school officials intent on discouraging anything that hints at exclusivity，in part because of concerns about cliques（帮派）and bullying."
+      },
+      {
+        "label": "F",
+        "text": "\"I think it is kids'preference to pair up and have that one best friend. As adults-teachers and counselors-we try to encourage them not to do that,\" said Christine Laycob, the director of counseling at Mary Institute and St.Louis Country Day School in St.Louis.\"We try to talk to kids and work with them to get them to have big groups of friends and not to be so possessive about friends.\"\"Parents sometimes say Johnny needs that one special friend,\"she continued.\"We say he doesn't need a best friend.\""
+      },
+      {
+        "label": "G",
+        "text": "For many child-rearing experts, the ideal situation might well be that of Matthew and Margaret Guest,12-year-old twins in suburban Atlanta,who almost always socialize in a pack. One typical Friday afternoon,about 10 boys and girls filled the Guest family backyard.Kids were jumping on the trampoline（蹦床），shooting baskets and playing hide-and-seek. Neither Margaret nor Matthew has ever had a best friend.\"I just really don't have one person I like more than others,\"Margaret said.\"Most people have lots of friends.\"Matthew said he considers 12 boys to be his good friends and he sees most of them\"pretty much every weekend\". Their mother,Laura Guest,said their school tries to prevent bullying through workshops and posters. And extracurricular activities keep her children group-oriented-Margaret is on the swim team and does gymnastics;Matthew plays football and baseball."
+      },
+      {
+        "label": "H",
+        "text": "As the calendar moves into summer, efforts to manage friendships don't stop with the closing of school. In recent years Timber Lake Camp,a co-ed sleep-away camp in Phoenicia,N.Y.,has started employing\"friendship coaches\"to work with campers to help every child become friends with everyone else. If two children seem to be too focused on each other, the camp will make sure to put them on different sports teams, seat them at different ends of the dining table or, perhaps, have a counselor invite one of them to participate in an activity with another child whom they haven't yet gotten to know. \"I don't think it's particularly healthy for a child to rely on one friend.\"said Jay Jacobs, the camp's director. \"If something goes wrong, it can be devastating. It also limits a child's ability to explore other options in the world.\" D But such an attitude worries some psychologists who fear that children will be denied the strong emotional support and security that comes with intimate friendships.\"Do we want to encourage kids to have all sorts of superficial relationships?Is that how we really want to rear our children?\"asked Brett Laursen, a psychology professor at Florida Atlantic University whose specialty is peer relationships.\"Imagine the implication for romantic relationships. We want children to get good at leading close relationships,not superficial ones.\" Many psychologists believe that close childhood friendships not only increase a child's self-esteem and confidence, but also help children develop the sklls for healthy adult relationships-everything from empathy, the ability to listen and console, to the process of arguing and making up. If children's friendships are designed and cleaned by adults, the argument goes: How is a child to prepare emotionally for both the affection and rejection likely to come later in life? J)\"No one can teach you what a great friend is, what a fair-weather friend is,what a betraying friend is except to have a great friend, a fair-weather friend or a betraying friend,\"said Michael Thompson,a psychologist who is an author of the book Best Friends,Worst Enemies:Understanding the Social Lives of Children.\"When a teacher is trying to tone down a best-friend culture,I would like to know why,\" Dr. Thompson said.\"Is it causing misery for the class? Or is there one girl who does have friends but just can't bear the thought that she doesn't have as good a best friend as another? That to me is normal social pain. If you're intervening in the lives of kids who are just experiencing normal social pain, you shouldn't be.\" K)Schools insist they don't intend to break up close friendships but rather to encourage courtesy, respect and kindness to all.\"I don't see schools really in the business of trying to prevent friendships as far as they are trying to give students an opportunity to interact socially with other students in a variety of different ways,\" said Patti Kinney, who was a teacher and a principal in an Oregon middle school for 33 years and is now an official at the National Association of Secondary School Principals. L)Still,school officials admit they watch close friendships carefully for adverse effects.\"When two children discover a special bond between them, we honor that bond, provided that neither child overtly or covertly excludes or rejects others,\"said Jan Mooney,a psychologist at the Town School, a nursery through eighth grade private school on the Upper East Side of Manhattan.\"However, the bottom line is that if we find a best friend pairing to be destructive to either child,or to others in the classroom, we will not hesitate to separate children and to work with the children and their parents to ensure healthier relationships in the future.\""
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Some psychologists believe that close friendships can offer strong emotional support and security.",
+        "answer": "I",
+        "explanation": "同义转述题。由定位句可知，一些心理学家对校方阻止亲密友谊的态度感到担忧，他们认为亲密的友谊会带来强有力的情感支持和安全感。题干中的offer是对定位句中comes w ith的同义转述，故答案为I）。"
+      },
+      {
+        "no": 37,
+        "statement": "Ms. Shreeves's younger son does not play with his favorite playmate very often due to the complexity of scheduling play dates.",
+        "answer": "B",
+        "explanation": "同义转述题。由定位句可知，施里夫斯女士8 岁的小儿子并不经常和他最好的玩伴一起玩，因为安排玩耍时间非常复杂,通常需要提前一周或更长时间。题干是对定位句的同义转述，故答案为B）。"
+      },
+      {
+        "no": 38,
+        "statement": "Patti Kinney thinks that schools are not against close friendships but trying to help kids socialize with all fellow students.",
+        "answer": "K",
+        "explanation": "细节推断题。由定位句可知，帕蒂•金尼认为，校方并没有阻止学生们交朋友，他们只是给予学生们机会用不同的方法去和其他同学社交。由此可知，帕蒂• 金尼认为，校方所做的只是帮助孩子跟所有的同学社交而已。题干是对定位句的推断,故答案为K）。"
+      },
+      {
+        "no": 39,
+        "statement": "For school officials, the best-friend bond can be troublesome partly because it may result in cliques or bullying.",
+        "answer": "E",
+        "explanation": "同义转述题。由定位句可知，校领导认为，太过亲密的友谊有潜在危险，部分原因在于学生可能会拉帮结派或者欺负其他同学。题干中的can be troublesome 是对定位句中 signals potential trouble 的同义转述，其余内容与定位句信息基本一致，故答案为E）。"
+      },
+      {
+        "no": 40,
+        "statement": "According to Dr. Thompson,kids should experience for themselves normal social pain without the intervention of adults.",
+        "answer": "J",
+        "explanation": "细节归纳题。由定位句可知，汤普森博士认为，即使过分亲密的友谊带来了某些负面影响，那也是孩子应该经历的正常的社交疼痛，大人们不应该干预。题干中的 without the intervention of adults 是对定位句中you shouldn;t b e 的同义转述，故答案为J）。"
+      },
+      {
+        "no": 41,
+        "statement": "Christine Laycob believes that adults should discourage kids from being possessive about friends.",
+        "answer": "F",
+        "explanation": "细节推断题。由定位句可知，克里斯汀•莱科布提到，大人应该让孩子跟大集体一起玩，让他们不要对朋友有过强的占有欲。题干中的discourage kids from being possessive 是对定位句 中\" get them.. . not to be so possessive\"的同义转述，故答案为F）。"
+      },
+      {
+        "no": 42,
+        "statement": "Brett Laursen encourages children to have close relationships rather than superficial ones.",
+        "answer": "I",
+        "explanation": "细节归纳题。由定位句可知，布雷特•劳尔森认为我们应该希望孩子拥有亲密的友谊而不是肤浅的友谊。题干是对定位句的归纳，故答案为D 。"
+      },
+      {
+        "no": 43,
+        "statement": "Many child-rearing experts advocate that children socialize in a pack like Matthew and Margaret.",
+        "answer": "G",
+        "explanation": "同义转述题。由定位句可知，许多育儿专家认为交朋友最理想的情况应该是像马修和玛格丽特Section C 这对双胞胎那样和一群人一i起玩耍。题干中的advocate 是对定位句中 the ideal situation might well b e 的同义转述，故答案为G）。"
+      },
+      {
+        "no": 44,
+        "statement": "If an intimate friendship brings about adverse effects, school officials will take measures to separate the intimate friends.",
+        "answer": "L",
+        "explanation": "细节归纳题。由L）段可知，校方密切注意亲密的友谊可能会带来的负面影响，一旦真的产生负面影响，他们会采取措施将这样的朋友分开。题干是对L）段内容的概述，故答案为L）。"
+      },
+      {
+        "no": 45,
+        "statement": "In Timber Lake Camp, campers are prevented from relying on one friend too much.",
+        "answer": "H",
+        "explanation": "细节归纳题。由H）段可知，廷伯莱克夏令营聘用专业的\"友谊教练\"来帮助宿营者同夏令营里的所有孩子交朋友,他们采取了一些措施避免过分亲密友谊的产生。该段倒数第三句提到其负责人的一句话:\"我认为孩子过分依赖某个朋友是不太健康的。\" 题干是对H）段的概述，故答案为H）。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Clues suggesting that Quasimodo, the tragic hero of Victor Hugo's novel The Hunchback of Nore Dame, is based on a historical figure have been uncovered in the memoirs of Henry Sibson,a 19th-century British sculptor who was employed at the cathedral at around the time the book was written and who described a hunchbacked （驼背的） stonemason also working there.\nThe documents were acquired by the Tate Archive in 1999 after they were discovered in the attic of a house in Cornwall. However, the references to a\"hunchbacked sculptor\"working at Notre Dame were just discovered,as the memoirs were catalogued ahead of the archive's 40th anniversary this year.\nThe seven-volume memoirs documented Sibson's time in Paris during the 1820s,when he was employed by contractors to work on repairs to Notre Dame Cathedral.In the course of work, he met with Trajan,a carver under the government sculptor whose name he forgot,all that he knew was that he was humpbacked and he did not like to mix with carvers. In a later entry,Sibson again mentioned the sculptor, this time recalling his name as\"Mon.Le Bossu\".Le Bossu is French for\" the hunchback\".\nAdrian Glew, the Tate archivist, who made the discovery, said:\"When I saw the references to the humpbacked sculptor at Notre Dame,and saw that the dates matched the time of Hugo's interest in the Cathedral, the hairs on the back of my neck rose and I thought I should look into it.\"\nHugo began writing The Hunchbuck of Notre Dame in 1828 and the book was published three years later. He had a strong interest in the restoration of the Cathedral, with architecture features as a major theme in the book. Hugo publicly opposed the original neoclassical（新古典主义的）scheme for Notre Dame's restoration led by the architect Etienne-Hippolyte Godde-the same scheme which Sibson describes Le Bossu and Trajan working on-favoring a more Gothic style for the cathedral. The publication of The Hunchback of Notre Dame in 1831, which made Hugo one of France's most acclaimed authors, was widely credited with prompting the Gothic restoration of the Cathedral in 1844, designed by the architect Eugene Viollet-le-Duc,which Hugo had championed.\nProfessor Sean Hand, the head of the Department of French Studies at the University of Warwick,and an expert on Hugo, said:\"It is a fascinating discovery. Many scholars have tried to link Quasimodo's deformities with certain medical conditions, but I have never seen any reference to a historical character that he may have been based upon. It sounds entirely plausible,and if Hugo was indeed inspired by this deformed stonemason at Notre Dame,it further renews our appreciation of his amazing imaginative powers to take details from real life and weave them into magical literature.\"",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "What has been found in the memoirs of Henry Sibson?",
+          "options": {
+            "A": "The background information of the 19th-century France.",
+            "B": "The imagination and mythical creation of Victor Hugo.",
+            "C": "The real-life inspiration behind the deformed Quasimodo.",
+            "D": "The private life and associations of Victor Hugo."
+          },
+          "answer": "C",
+          "explanation": "细节辨认题。定位段提到,人们在19世纪英国雕塑家亨利• 西布森的回忆录中发现的线索表明，雨果的小说《巴黎圣母院》中的人物卡西莫多并非作者的虚构想象,而是有现实原型的。因此,答案为C）。"
+        },
+        {
+          "no": 47,
+          "stem": "When did people discover the references to the hunchbacked sculptor working at Notre Dame?",
+          "options": {
+            "A": "After the documents were discovered in the attic of a house in Cornwall.",
+            "B": "After the documents were acquired by the Tate Archive in 1999.",
+            "C": "Long before the ceremony of the Tate Archive's 40th anniversary.",
+            "D": "Just as the staff catalogued the memoirs before the ceremony of the Tate Archive's40th anniversary."
+          },
+          "answer": "D",
+          "explanation": "细节辨认题。第二段指出，这些文件最早是在康沃尔郡的一栋房屋阁楼上发现的，之后,泰特档案馆于1999年获得这些档案，然而直到今年档案馆成立 周年前夕，工作人员在给这些回忆录编目录4 0 时,才发现了卡西莫多的原型。因此,答案为D）。"
+        },
+        {
+          "no": 48,
+          "stem": "What made Adrian Glew look into the memoirs?",
+          "options": {
+            "A": "The appearance of the carver Trajan.",
+            "B": "The restoration of Notre Dame.",
+            "C": "The mention of working with government sculptors.",
+            "D": "The same dates as the time of Hugo's interest in Notre Dame."
+          },
+          "answer": "D",
+          "explanation": "细节辨认题。定位段指出，当艾德里安•格鲁看到回忆录中提到这位在巴黎圣母院工作的驼背雕塑家,并看到日期与雨果对巴黎圣母院表现出兴趣的时间相吻合时，他觉得应该调查一下。因此，答案为D）。"
+        },
+        {
+          "no": 49,
+          "stem": "The publication of The Hunchbauck of Notre Dame was thought to result in ____",
+          "options": {
+            "A": "the Gothic restoration of Notre Dame in 1844",
+            "B": "the neoclassical restoration of Notre Dame",
+            "C": "the championship of Eugene Viollet-le-Duc",
+            "D": "the reputation of Le Bossu's and Trajan's work"
+          },
+          "answer": "A",
+          "explanation": "细节辨认题。定位句提到，《巴黎圣母院》的出版不仅使雨果成为法国最著名的作家之一,也使人们普遍认为它促成了 1844年巴黎圣母院的哥特式重修。题干中的was thought to result in 是对定位句中was widely credited with prompting 的同义转述，故答案为A）。"
+        },
+        {
+          "no": 50,
+          "stem": "How does Professor Sean Hand think of the discovery?",
+          "options": {
+            "A": "It needs further evidence to prove the relationship.",
+            "B": "It sounds reliable with regard to the story.",
+            "C": "It is significant for estimating Hugo's life.",
+            "D": "It is an appreciative effort but may draw no valuable conclusions."
+          },
+          "answer": "B",
+          "explanation": "推理判断题。最后一段提到，雨果研究专家肖恩• 汉德认为，这一发现非常令人着迷，听起来也完全可信,如果雨果真是从这位石匠身上找到了写作的灵感，只能令人更欣赏他从现实生活中提取素材并使之成为文学杰作组成部分的能力。由最后一句中的plausible\"似乎是真的\"可推断答案为B）。（46）19世纪英国雕塑家亨利• 西布森的回忆录中有线索表明，维克多• 卡西莫多是基于一位历史人物塑造出来的。西布森在这本书创作前后受聘于巴黎圣母院，他描述说有一位驼背的石匠也在那里工作。（47）人们在一栋位于康沃尔郡的房屋阁楼中发现了这些档案，之后，泰特档案馆于直到今年档案馆成立4 0 周年前夕，工作人员在给这些回忆录编目录时，才发现其中提到了在巴黎圣母院工作的\"驼背雕塑家\"。19世纪2 0 年代，西布森受承包商雇用修复巴黎圣母院大教堂，这个七卷本的回忆录记录了他在巴黎度过的那段时光。在工作期间，他遇上了雕工图拉真，图拉真在一位政府雕塑家手下工作，关于这位政府雕塑家，西布森不记得他的名字，只知道他驼背，而且不喜欢与其他雕工待在一起。在之后的一个条目里，西布森再次提到这位雕塑家，这次回忆起他的名字为\"Le Bossu先生\"，Le Bossu在法语中表示\"驼背\"。（48）艾德里安• 格鲁是泰特档案馆的档案保管员，他发现了卡西莫多这个人物的现实原型。他说:\"当我看到回忆录中提到在巴黎圣母院工作的驼背雕塑家，并看到日期与雨果对巴黎圣母院表现出兴趣的时间相吻合时，我脖子后面的毛发都立了起来，我觉得我应该调查一下。\" 雨果于1828年开始创作《巴黎圣母院》，并于三年后完成此书出版。他对巴黎圣母院的修复非常感兴趣，并把建筑风格作为小说的一个重要主题。雨果曾公开反对最初由建筑家艾蒂安-伊波利特• 主义修复计划 这正是西布森在回忆录中描述的Le Bossu先生和图拉真在做的工作划。（49）1831年《巴黎圣母院》的出版使雨果成为法国最著名的作家之一，人们也普遍认为这部小说促成了黎圣母院的哥特式修复。这次修复由建筑家尤金• 奥莱■■勒■■迪克设计，他是雨果拥护的对象。沃里克大学法国研究室负责人肖恩•汉德教授是研究雨果的专家，他说：\"这一发现令人着迷。许多学者试图将卡西莫多的畸形与某些疾病相联系，但是我从未看到任何人指出他也许是以某位历史人物为原型创作出来的。（50）这听起来完全真实可信，如果雨果真是从这位在巴黎圣母院工作的畸形石匠的身上获取了灵感取们欣赏他令人惊讶的想象力，从现实生活中提取素材，并使之成为文学杰作组成部分的能力。\" Passage Two"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "Everyone remembers the whitewashing scene in The Adventures of Tom Sawyer.But how many recall the scene that precedes it? Having escaped from Aunt Polly, Tom is teaching himself to whistle when he spies a\"newcomer\"in his village-a newcomer with\"a citified air\". They quarrel and wrestle in the dirt. Tom wins the battle but returns home late and is thus commanded to whitewash the famous fence.\nAfter this incident, the reader's sympathies are meant to lie with Tom. But imagine how a boy like Tom Sawyer would be regarded today. As far as I can tell, that fight is not just\"inappropriate behavior\", to use current educational terminology（术语），but is also one of the many symptoms of\"oppositional defiant disorder\"（ODD），a condition that Tom manifests throughout the book.And Tom is not merely ODD: He clearly has attention deficit hyperactivity disorder(ADHD) as well, judging by his inability to concentrate in school.\nIn fact,Tom manifests many disturbing behaviors. He blames his half-brother for his poor decisions, demonstrating an inability to take responsibility for his actions. He provokes his peers,of ten using aggression.He deliberately ignores rules and demonstrates defiance toward adults. He is frequently dishonest,at one point even pretending to be dead. Worst of all, he skips school-behavior that might,in our time,lead him to be diagnosed with conduct disorder.\nI am not being entirely sarcastic here: I have reread\"Tom Sawyer\"several times in recent years,precisely because Twain draws such fascinating portraits of children whose behavior is familiar,even if we now describe it differently. As a mother of boys,I find this weirdly reassuring:Although ADHD and ODD are often dismissed as recently\"invented\"disorders, they describe personality types and traits that have always existed. A certain kind of boy has always had trouble paying attention in school.\nBut if the behavior or actions of the children and the parents are familiar,the society surrounding them is not. Tom Sawyer turns out fine in the end. In 19th-century Missouri, there were still many opportunities for impulsive kids who were bored and fidgety （坐立不安的）in school∶ The very qualities that made him so tiresome-curiosity， hyperactivity,recklessness-are precisely the ones that get him the girl, win him the treasure and make him a hero.\nNothing like that is available to children who don't fit in today.Instead of striking out into the wilderness, they get sent to psychologists and prescribed medication-if they are lucky enough to have parents who can afford that sort of thing. Every effort will be made to help them pay attention, listen to the teacher,stop picking fights in the playground. Nowadays, there aren't any other options.",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "Tom Sawyer's behavior makes him in current educational terminology _",
+          "options": {
+            "A": "a boy of sympathetic disorder",
+            "B": "a boy of oppositional defiant disorder",
+            "C": "a kid of attention deficiency disorder",
+            "D": "a sufferer from concentration disorder"
+          }
+        },
+        {
+          "no": 52,
+          "stem": "From what can we conclude that Tom Sawyer is a child of conduct disorder?",
+          "options": {
+            "A": "He avoids responsibility.",
+            "B": "He skips school.",
+            "C": "He provokes his peers.",
+            "D": "He defies his teachers."
+          },
+          "answer": "B",
+          "explanation": "细节辨认题。第三段一一列举了汤姆身上让人不安的性格特点，如不为自己的决定承担责任、挑衅滋事、不服管理、不够诚实等。定位句提到,最糟的是他居然逃学，如果是在现在，他可能会被确诊为患有品行障碍。因此,答案为B ）。"
+        },
+        {
+          "no": 53,
+          "stem": "How did the author feel when she reread The Adventures of Tom Sawyer?",
+          "options": {
+            "A": "The portrait of Tom was extremely ironical.",
+            "B": "Schooling was fascinating but troublesome.",
+            "C": "She was familiar with and interested in the life of Tom's time.",
+            "D": "She took strange comfort from Twain's description."
+          },
+          "answer": "D",
+          "explanation": "细节辨认题。作者在第四段分析了自己多次雨果的小说《巴黎圣母院》中的悲情主角1999年获得这些档案。不过, 戈德主导的对巴黎圣母院的新古典而倾向于哥特风格的修复计1844年巴B就更使我重读《汤姆• 索亚历险记》的感受:莫名其妙地觉得宽慰。回到现实生活中，她发现注意缺陷障碍（A D H D ） 和对立违抗性障碍（O D D ）早就存在，因此她莫名其妙地觉得宽慰。因此,答案为D ）。"
+        },
+        {
+          "no": 54,
+          "stem": "What may happen to a kid like Tom Sawyer in contemporary society?",
+          "options": {
+            "A": "He may have many opportunities to achieve something.",
+            "B": "He may turn out quite well with no problematic behavior.",
+            "C": "He may get sent to psychologists and prescribed medication.",
+            "D": "He may change the notion of many adults about children."
+          },
+          "answer": "C",
+          "explanation": "细节辨认题。定位段指出，虽然汤姆• 索亚在书中的结局非常圆满,但现在的孩子显然不会拥有这样的待遇，他们不能出去闯荡世界，而会被父母送到心理医生那里接受诊疗并服药。因此,答案为C）。"
+        },
+        {
+          "no": 55,
+          "stem": "The passage is mainly about__",
+          "options": {
+            "A": "an introduction to The Adventures of Tom Sawyer by Mark Twain",
+            "B": "Tom Sawyer and today's children: the same behavior,different treatment",
+            "C": "some truth about ODD and ADHD—speaking from Tom Sawyer",
+            "D": "an analysis of Tom Sawyer's personalities in contemporary pedagogy"
+          },
+          "answer": "B",
+          "explanation": "主旨大意题。本文第一段以小说人物汤姆•索亚的经历引出现代孩子的行为问题。最后一段着重分析这类孩子在现代社会会有怎样不同的遭遇，因此答案为B）。(55)人们都记得《汤姆• 索亚历险记》中汤姆刷篱笆的那一情景。但有多少人记得在那之前的一段情节呢？汤姆从波莉姨妈那儿逃走之后，正练习着吹口哨时，突然瞥见村子里来了一个\"陌生人\"，这个人还带着点儿城里人的架势。他们吵了起来，还在泥地上扭打起来。汤姆赢了，但也因此回家晚了，于是就被罚去粉刷那道著名的篱笆。这次事件之后，读者都站到了汤姆这边。但想象一下，如果是在今天，人们会如何对待像汤姆• 呢？(51)据我所知，用现代的教育术语来说，打架这种行为不仅是一种\"不当行为\"，还是\"对立违抗性障碍状之一，汤姆的这一症状贯穿全书。而且，汤姆不仅仅是对立违抗性障碍现,他显然还患有注意缺陷障碍( A D H D ) 。实际上，汤姆的许多表现都令人不安。明明是自己的决定失误，汤姆却怪罪同父异母的弟弟，这说明他缺乏为自己的行为负责的能力。他挑拨生事，常在同龄人中激起众怒。他故意不遵守规则，还总表现出对成年人不屑一顾的样子。汤姆常常说谎，甚至一度还装死。(52)最恶劣的是，他还逃学- 障碍。我并非一味要说刻薄话。近几年来，我多次重读《汤姆• 现在我们却以不同的视角来看待孩子们似曾相识的淘气行为。慰：注意缺陷障碍( A D H D ) 和对立违抗性障碍( O D D ) 通常都被误认为是近年来才\"出现\"的问题，但实际上这些性格类型和特点早就存在了。有一类孩子就是对上学提不起劲。尽管小说中孩子和家长的这些行为对大家来说并不陌生，但他们周围的社会却与当今社会不尽相同。汤姆• 最后的结局很圆满。在19世纪的密苏里州，在校烦闷、坐立不安的鲁莽孩子仍然有很多机会：汤姆好奇心强、好动和大胆鲁莽的性格让他令人厌烦，但也正是这些品质为他赢得了女孩的芳心,并使他找到了宝藏，成了英雄。(54)今天不合群的孩子却享受不到这一切。他们不能去闯荡世界，反而要被送到心理医生那里接受诊疗并服药-如果他们够幸运，父母能够负担得起这笔开销的话。大人们会倾尽全力让他们集中注意力，听从老师的教诲，不在操场上打架。现在，别无选择。译十索亚这样的孩子( O D D ) \"的症( O D D )患者:根据他在学校无法集中精力的表在今天，这种行为可能会使他被确诊为患有品行索亚历险记》，恰恰是因为吐温对儿童引人入胜的描绘，而(53)作为几个男孩的妈妈，我居然莫名其妙地觉得宽索亚"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "中国将削减煤炭消费量，，以减少空气污染。关于有效利用煤炭的2015～2020年行动计划表明了中国使用绿色能源的努力和目标。减少煤炭消费量将涉及淘汰落后产能（outdated production capacity），并使用更清洁的能源，如核能、风能和太阳能。该行动计划的亮点是利用财政和金融政策;通过注入更多的资金与污染作斗争，促进煤炭消费量的削减。中国的目标是，到 2030年，非化石能源份额达到 20??"
+  }
+}

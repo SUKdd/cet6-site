@@ -1,0 +1,605 @@
+{
+  "id": "mock-04",
+  "kind": "mock",
+  "title": "新东方模拟卷04",
+  "audio": "audio/CET6_模拟卷04_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on cohesion. Your essay should include the importance of cohesion and measures to be taken to enhance cohesion. You should write at least150 words but no more than 200 words.",
+    "model": "On Cohesion\nI assume that you are all familiar with the famous Chopsticks theorem-we can easily break one chopstick, but when a bunch of chopsticks are tied together, we will find it difficult to break them off even if we exhaust our strength. Simple as the theorem is, it aims at informing us of the significance of cohesion. Common sense has told us that cohesion proves to be extremely important, which can help us solve tough problems easily and improve our work efficiency.\nTo enhance cohesion, setting a clear and attainable common goal is the first step. When a team have a common goal, all team members will strive harder to achieve it. In addition, giving the group rewards is another way to encourage team cohesion. Once rewarded for their achievement, the team members can harvest an intense sense of collective honor, which inspires them to make further contribution to the team.\nTo sum up, a team can overcome any dilemma and grow rapidly beyond expectation under the guidance of cohesion. It's high time that we enhanced the team cohesion and raised cooperative consciousness.",
+    "analysis": "①由解释著名的\"筷子定理\"开篇，引出主题。\n②揭示\"筷子定理\"的本质--告诉我们凝聚力的重要性。③阐述凝聚力的重要性--帮助我们快速而轻松地解决疑难问题，从而提高工作效率。④⑤提出提高凝聚力的第一个措施--设定清晰且可达到的目标，并解释这样做的原因。⑥⑦提出提高凝聚力的第二个措施--给予\n团队即时奖励，并解释这样做的好处。⑧总结上文，重申凝聚力的必要性，并提倡重视团队凝聚力的建设。加分亮点assume 认为theorem 定理exhaust 耗尽\nenhance 提高attainable 可达到的"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "How to act at a job interview.",
+        "B": "How to run one’s own business.",
+        "C": "How to dress during a job interview.",
+        "D": "How to communicate with your boss."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is this conversation mainly about?\n【原文定位】Section A Conversation One M: I just got a call to have a job interview the day after tomorrow. W: Oh, that's good news."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "Whether he should boast about his advantages.",
+        "B": "Whether he should dress formally for the interview.",
+        "C": "Whether he should mention his personal problems.",
+        "D": "Whether he should be honest about his bad habit."
+      },
+      "answer": "D",
+      "explanation": "【题干】What confuses the man about the interview preparation?\n【原文定位】But I'm still confused, if my interviewer asks me about my weakness, should I tell honestly about my bad habit? W: Don't ever tell about it unless you want to lose your opportunity to get a job there."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "Ask some thought-provoking questions.",
+        "B": "Offer a firm handshake when greeting the interviewer.",
+        "C": "Arrive on time at the interview.",
+        "D": "Dress gorgeous clothes."
+      },
+      "answer": "B",
+      "explanation": "【题干】According to the woman, how can the man leave a good first impression upon the interviewer?\n【原文定位】W: First of all, dress well and arrive early. When greeting your interviewer, stand, smile and make eye contact and offer a firm handshake."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "Because it is the best way to let the conversation go smoothly.",
+        "B": "Because it is the best way to leave a good first impression.",
+        "C": "Because it can show that you are an intelligent interviewee.",
+        "D": "Because it can show that you are genuinely interested in the position."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why should an interviewee ask relevant and thought-provoking questions during an interview?\n【原文定位】W:You should answer questions clearly and concisely, and ask relevant, thought-provoking questions at appropriate moments, as this can show that you're genuinely interested in the role and really listening to the interviewer. M:Thank you for the suggestion."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "He prefers voting for a qualified leader.",
+        "B": "He prefers becoming a businessman.",
+        "C": "He prefers joining a non-governmental organization.",
+        "D": "He prefers joining a political party."
+      },
+      "answer": "C",
+      "explanation": "【题干】What do we learn about the man?\n【原文定位】M: I prefer joining a non-governmental organization to joining a political party. W: Oh?"
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "From states.",
+        "B": "From their own members.",
+        "C": "From their own businesses.",
+        "D": "From donations."
+      },
+      "answer": "D",
+      "explanation": "【题干】Where do non-governmental organizations usually get their funds?\n【原文定位】M: Well, they are usually funded by donations but some avoid formal funding altogether and are run primarily by volunteers. W: It is reported that some NGOs may have charitable status, while others may by registered for tax exemption based on recognition of social purposes."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Those who can offer good concepts.",
+        "B": "Those who can offer lots of money.",
+        "C": "Those who deliver enlightening speeches.",
+        "D": "Those who are good at managing economy."
+      },
+      "answer": "A",
+      "explanation": "【题干】What kind of candidates will the man vote for?\n【原文定位】M: I myself will choose and encourage people to vote for candidates who can offer us good concepts but money. We can see during the campaign period, and see how they do the actions rather than just lip service."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Intelligent.",
+        "B": "Humorous.",
+        "C": "Confident.",
+        "D": "Brave."
+      },
+      "answer": "A",
+      "explanation": "【题干】According to the man, what quality should a good political leader possess?\n【原文定位】M: They must be wise, honest, humble and be able to address the major problems and also be able to set bureaucratic reform in motion. Free health care and education programs are supposed to be the most concerned."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "Because it is a tonal language.",
+        "B": "Because its grammar is irregular.",
+        "C": "Because its characters are difficult to remember.",
+        "D": "Because it has many dialects."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why is Chinese difficult to learn?\n【原文定位】One of the reasons why Chinese is difficult is that it is a tonal language and it's tone that decides its meaning. For instance, the word \"mai\" means both buy and sell, just changing the tone can make one a buyer or seller!"
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "To talk to as many Chinese as possible.",
+        "B": "To get a bilingual teacher who can speak Chinese and English.",
+        "C": "To watch as many Chinese movies as possible.",
+        "D": "To listen to as many Chinese recordings as possible."
+      },
+      "answer": "B",
+      "explanation": "【题干】What is the trick of learning Chinese well?\n【原文定位】The trick is to get a good teacher who excels in Chinese but also knows English fairly well so that your queries and concerns can be adequately addressed. Learn from everyone and everything."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "Find locals to talk to.",
+        "B": "Embrace it and use it everywhere.",
+        "C": "Memorize its characters.",
+        "D": "Read a lot of Chinese books."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can Chinese learners do to find the delicate differences of the language?\n【原文定位】Switch to Chinese.Instead of finding locals who speak English, however comforting it may be, embrace Chinese and use it everywhere. Soon you will know the subtle differences in the usage of the language."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Because they get more praise from their parents.",
+        "B": "Because they get more mental stimulation from their parents.",
+        "C": "Because they get more emotional support from their parents.",
+        "D": "Because they get more help from their parents with their tasks."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why do eldest siblings generally score higher in IQ tests than their younger brothers and sisters?\n【原文定位】Passage Two A recent report says eldest siblings score higher in IQ tests than younger brothers and sisters because they get more mental stimulation from parents. They may be jokingly referred to as PFBs-precious first-borns-on popular parenting websites, but a study says first-born children really do reap the benefits of being number one."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "First-born children have better business achievements.",
+        "B": "First-born children have better thinking skills.",
+        "C": "First-born children have better sense of independence.",
+        "D": "First-born children have better logical thinking."
+      },
+      "answer": "B",
+      "explanation": "【题干】What has the research by the University of Edinburgh found?\n【原文定位】Research by the University of Edinburgh has found that first-born children have superior thinking skills to their younger siblings because they get more mental stimulation from their parents. While the study has found that parents give all their children the same levels of emotional support, the first-born generally received more help with tasks that develop thinking skills."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "Writing.",
+        "B": "Reciting.",
+        "C": "Matching letters.",
+        "D": "Calculating."
+      },
+      "answer": "C",
+      "explanation": "【题干】In which of the following tests do first-born children score higher than their younger siblings?\n【原文定位】First-born children scored higher on tests including reading, matching letters, names, reading single words aloud and picture vocabulary tests. Researchers also gathered information on environmental factors such as family background and economic conditions."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "They are a reasonable explanation for the observed birth-order differences.",
+        "B": "They are incomplete in explaining the observed birth-order differences.",
+        "C": "They are doubtful in explaining the observed birth-order differences.",
+        "D": "They are an unconvincing explanation for the observed birth-order differences."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does Dr. Ana Nuevo-Chiquero say about broad shifts in parental behaviour?\n【原文定位】Dr. Ana Nuevo-Chiquero of Edinburgh University's school of economics said, \"Our results suggest that broad shifts in parental behaviour are a plausible explanation for the observed birth-order differences in education and labor market outcomes.\" Questions 12 to 15 are based on the passage you have just heard."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "Using minivans to collect data.",
+        "B": "Using drones to collect data.",
+        "C": "Releasing a new operating system.",
+        "D": "Releasing a new version of app."
+      },
+      "answer": "B",
+      "explanation": "【题干】How is Apple trying to compete effectively with Google Maps?\n【原文定位】Section C Recording One Apple is hoping drones-unmanned aerial vehicles-can help the company compete more effectively against Google Maps, according to a new report. The tech giant is building a team that will use drones to fly overhead and capture critical street information, including signs and traffic changes, Bloomberg is reporting, citing sources who claim to have knowledge of its plans."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "Because it could not navigate.",
+        "B": "Because it offered wrong information.",
+        "C": "Because it always broke down.",
+        "D": "Because its operating system was too complex."
+      },
+      "answer": "B",
+      "explanation": "【题干】Why was Apple Maps criticized in the past?\n【原文定位】Soon after its release, however, the app, which comes bundled with Apple's operating systems, was criticized for having inaccurate information and poor driving directions. Apple CEO Tim Cook ultimately apologized for Apple Maps and suggested users try out other options, like the Google Maps that had previously been bundled with Apple's mobile operating system."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "It has simplified its operating system.",
+        "B": "It has released a new version.",
+        "C": "It has improved its appearance.",
+        "D": "It has added more information."
+      },
+      "answer": "D",
+      "explanation": "【题干】What has Apple Maps done to improve itself?\n【原文定位】Since then, Apple has made strides towards improving the app's accuracy and data and has added more information, including traffic and transit data. Still, Apple Maps is generally believed to be inferior to Google Maps, which comes with accurate data and other key features, like a Street View option that lets users see images of addresses."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Useful language knowledge is laid down in the very early months of life.",
+        "B": "Language ability can be retained without further input of the language.",
+        "C": "Language knowledge cannot be retained without further input of the language.",
+        "D": "The process of acquiring language starts when the baby is 2 years old."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does Dr. Jiyoun Choi's finding indicate?\n【原文定位】This finding indicates that useful language knowledge is laid down in the very early months of life, which can be retained without further input of the language and revealed via re-learning. In the study, adults aged about 30 who had been adopted as babies by Dutch-speaking families were asked to pronounce Korean consonants after a short training course."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "It is abstract in nature.",
+        "B": "It relies on experience.",
+        "C": "It fades with time.",
+        "D": "It can be erased."
+      },
+      "answer": "A",
+      "explanation": "【题干】Which of the following statements about the language knowledge retained is TRUE?\n【原文定位】This suggests that the language knowledge retained is abstract in nature, rather than dependent on the amount of experience. Dr."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "When the child is born.",
+        "B": "When the child is still in the womb.",
+        "C": "When the child is 6 moths old.",
+        "D": "When the child is 17 months old."
+      },
+      "answer": "B",
+      "explanation": "【题干】When does the process of acquiring language start?\n【原文定位】Try to talk to your babies as much as possible because they are absorbing and digesting what you are saying.The process of acquiring language starts extremely early, even while the child is still in the womb. Babies have learned their mother's voice by the time they are born."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "It is a concrete process.",
+        "B": "It depends on training.",
+        "C": "It is an abstract process.",
+        "D": "It depends on fetal education."
+      },
+      "answer": "C",
+      "explanation": "【题干】What do we learn about the very early language acquisition?\n【原文定位】It has long been known that the foundations for speaking and listening to a native language are laid down very early in life.But it was not known until now that very early language acquisition is an abstract process. Questions 19 to 22 are based on the recording you have just heard."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Pretending to care the patients may improve your job.",
+        "B": "Professionalism does not necessarily accommodate empathy.",
+        "C": "Whether doctors should empathize with patients.",
+        "D": "What is the best for patients."
+      },
+      "answer": "A"
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "It improves the health of patients.",
+        "B": "It improves the mood of doctors.",
+        "C": "It facilitates communication.",
+        "D": "It decreases the medical risk."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does Bernard find about showing care at work?\n【原文定位】Bernard, for example, often finds that colleagues or patients mirror her emotional state,so coming across as caring-even when she doesn't feel particularly empathetic-not only makes her work interactions more pleasant, it raises the likelihood of a good medical outcome as her patients are more open to advice. \"You almost have to deliberately force yourself to cat, and when you do…you'll get better results,\" she says."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "Leaning back in the chair when listening.",
+        "B": "Seeing them eye-to-eye when listening.",
+        "C": "Repeating their statements continuously.",
+        "D": "Sitting next to them when listening."
+      },
+      "answer": "B",
+      "explanation": "【题干】How does Bernard do to create a connection with the patients?\n【原文定位】To create a connection, she uses the active listening technique-she leans in when the patient is speaking, lowers herself into a seat so she sees them eye-to-eye, and repeats their statements in her own words to ensure they know they've been heard and understood. Questions 23 to 25 are based on the recording you have just heard."
+    }
+  ],
+  "cloze": {
+    "passage": "As the recent courgette(密生西葫芦)crisis and shortages of lettuce, eggplants and broccoli(绿花椰菜)have shown, Spain's fame as the vegetable garden of Europe is well deserved. The country's huge agricultural sector-courgettes, lettuces, tomatoes and strawberries-__26__a huge demand. There has been a major__27__towards mechanization since the 1950s, but just as in the UK, many crops still need to be harvested by hand, and many farmers rely on migrant labour. Even where mechanisation can be used, picking machines tend to be too expensive and__28__for small-scale farmers. The tension between locals and migrant workers,__29__from North and Sub-Saharan Africa and eastern Europe-is not a big problem, as many of the foreign workers have proper__30__and return to the same farms year after year. They're known and that's important. Alfrut-a company in the south-western province of Huelva that exports strawberries, raspberries, and other fruits around the EU-shill harvests by hand. \"There is a machine that gathers strawberries, but you have to__31__the crop to the machine,\" says Agustin Muriel, a technical and quality control expert at Alfrut. \"If we were to use machines, we would have to__32__our entire infrastructure and it would require a lot of investment in machinery, which is designed mainly for large areas and really big companies.\" He adds that the__33__, manual approach is likely to continue for the__34__future, as fruit prices aren't high enough to allow farmers to make big__35__in machinery or spend money reconfiguring( 重新配置)their operations.",
+    "bank": {
+      "A": "adapt",
+      "I": "investments",
+      "B": "attach",
+      "J": "modify",
+      "C": "contracts",
+      "K": "predominantly",
+      "D": "feeds",
+      "L": "preference",
+      "E": "foreseeable",
+      "M": "shift",
+      "F": "heralds",
+      "N": "traditional",
+      "G": "impractical",
+      "O": "unexpectedly",
+      "H": "inaccessible"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "D",
+        "explanation": "空格位于主语agricultural sector 和宾语a huge demand 之间,且根据上下文语境，应填入动词一般现在时作谓语，且是第三人称单数。根据上文所说，西班牙素有\"欧洲的蔬菜园\"之称，可见它需要满足巨大的需求，故空格处应填入D)feeds\"供养，供给\"。"
+      },
+      {
+        "no": 27,
+        "answer": "M",
+        "explanation": "空格位于there be 句型之后，且处于be 动词之后，介词towards 之前，空格前major 是形容词，可知应填入名词。下文提到许多作物仍然需要手工收获，这与towards mechanisation 形成对比，故空格处应填入M)shift\"转变，变化\"。"
+      },
+      {
+        "no": 28,
+        "answer": "G",
+        "explanation": "空格位于系动词be 之后的并列结构expensive and_______之中，易判断该处应填入形容词原级作表语。该句意为\"即使机械化可用，那些采摘机械对小型农场的农场主而言太贵且_________\",由此推知，空格处应填入G)impractical \"不切实际的\"。"
+      },
+      {
+        "no": 29,
+        "answer": "K",
+        "explanation": "空格位于后置定语中，其后是介宾短语，用于说明之前migrant workers，故应填入副词。该句意为\"当地工人和外来工人之间的冲突问题不大，这些外来工人_______来自北非、撒哈拉以南的非洲及东欧，由此推出，空格处应填入K)predominantly \"显著地，主要地\"。"
+      },
+      {
+        "no": 30,
+        "answer": "C",
+        "explanation": "空格位于谓语动词have 和形容词proper 之后，故应填入名词作宾语。该句意为\"外来工人有正当的_____，并且这些工人每年都会回到之前工作的农场。雇主们对这些外来工人很熟悉，这才是最重要的。\"由此推出，该空应填入C)contracts\"契约，合同\"。"
+      },
+      {
+        "no": 31,
+        "answer": "A",
+        "explanation": "空格位于情态动词结构have to 之后，名词crop 之前，故应填入动词原形。该句意为\"虽然有了可以采摘草莓的机械，但是不得不让作物______机械\"，紧接着下一句提到了如何使用机械，需要修整整个农场的基础设施，可见此处是说目前还需要让作物适应机械设备，故空格处应填入A)adapt\"（使）适应\"。"
+      },
+      {
+        "no": 32,
+        "answer": "J",
+        "explanation": "空格位于情态动词结构have to 之后，名词短语our entire infrastructure 之前，故应填入动词原形。该句意为\"如果我们使用机械，我还需要_______整个农场的基础设施，这就在机械投入上增加了成本……\"，此处空格所在句的前一句提到作物与机械的适应问题，故空格处应填入J)modify\"修改，改变\"。"
+      },
+      {
+        "no": 33,
+        "answer": "N",
+        "explanation": "空格位于定冠词之后，形容词manual 和名词approach 之前，可知此处应填入形容词与manual 并列做定语。从上文可知，农作物（特别是水果）的采摘目前还主要依靠人工，可推测这是一直沿用的传统方法，故空格处应填入N)traditional\"传统的\"。"
+      },
+      {
+        "no": 34,
+        "answer": "E",
+        "explanation": "空格位于定冠词the 和名词future 之间，故应填入形容词修饰future。上文提到要想推广使用机械来采摘水果还需要进行一些修整，可知在未来的一段时间内，仍主要依赖人工进行采摘，故空格处应填入E)foreseeable\"可预知的\"。"
+      },
+      {
+        "no": 35,
+        "answer": "I",
+        "explanation": "空格位于谓语动词make 和形容词big 之后，且没有只用冠词，可知应填入名词复数形式或不可数名词。由or spend money reconfiguring（重新配置）their operations 可推出，空格所在句是指\"在机械上的大额投资\"，故此处应填入I)investments\"投资\"。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Now We're Talking: How Voice Technology Is Transforming Computing",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Like casting a magic spell, it lets people control the world through words alone. Any sufficiently advanced technology, noted Arthur C. Clarke, a British science-fiction writer, is indistinguishable from magic. The fast-emerging technology of voice computing proves his point. Using it is just like casting a spell: say a few words into the air, and a nearby device can grant your wish."
+      },
+      {
+        "label": "B",
+        "text": "The Amazon Echo, a voice-driven cylindrical(圆柱体的)computer that sits on a table top and answers to the name Alexa, can all up music tracks and radio stations, tell jokes, answer trivia questions and control smart appliances; even before Christmas it was already resident in about 4% of American households. Voice assistants are proliferating in smartphones, too: Apple's Siri handles over 2bn commands a week, and 20% of Google searches on Android-powered handsets in America are input by voice. Dictating emails and text messages now works reliably enough to be useful. Why type when you can talk?"
+      },
+      {
+        "label": "C",
+        "text": "This is a huge shift. Simple though it may seem, voice has the power to transform computing, by providing a natural means of interaction. Windows, icons and menus, and then touchscreens, were welcomed as more intuitive ways to deal with computers than entering complex keyboard commands. But being able to talk to computers abolishes the need for the abstraction of a \"user interface\" at all. Just as mobile phones were more than existing phones without wires, and cars were more than carriages without horses, so computers without screens and keyboards have the potential to be more useful, powerful and ubiquitous than people can imagine today."
+      },
+      {
+        "label": "D",
+        "text": "Voice will not wholly replace other forms of input and output. Sometimes it will remain more convenient to converse with a machine by typing rather than talking(Amazon is said to be working on an Echo device with a built-in screen). But voice is destined to account for a growing share of people's interactions with the technology around them, from washing machines that tell you how much of the cycle they have left to virtual assistants in corporate call-centers. However, to reach its full potential, the technology requires further breakthroughs-and a resolution of the tricky questions it raises around the trade-off between convenience and privacy."
+      },
+      {
+        "label": "E",
+        "text": "Alexa, what is deep learning? Computer-dictation systems have been around for years. But they were unreliable and required lengthy training to learn a specific user's voice. Computers' new ability to recognize almost anyone's speech dependably without training is the latest latest manifestation of the power of \"deep learning\", an artificial-intelligence technique in which a software system is trained using millions of examples, usually culled( 挑选)from the internet. Thanks to deep learning, machines now nearly equal humans in transcription accuracy, computerized translation systems are improving rapidly and text-to-speech systems are becoming less robotic and more natural-sounding. Computers are, in short, getting much better at handling natural language in all its forms."
+      },
+      {
+        "label": "F",
+        "text": "Although deep learning means that machines can recognize speech more reliably and talk in a less stilted(不自然的)manner, they still don't understand the meaning of language. That is the most difficult aspect of the problem and, if voice-driven computing is truly to flourish, one that must be overcome. Computers must be able to understand context in order to maintain a coherent conversation about something, rather than just responding to simple, one-off voice commands, as they mostly do today(\"Hey, Siri, set a timer for ten minutes\").Researchers in universities and at companies large and small are working on this very problem, building \"bots\" that can hold more elaborate conversations about more complex tasks, from retrieving information to advising on mortgages to making travel arrangements.(Amazon is offering a $ 1m prize for a bot that can converse \"coherently and engagingly\" for 20 minutes.)"
+      },
+      {
+        "label": "G",
+        "text": "When spells replace spelling. Consumers and regulators also have a role to play in determining how voice computing develops. Even in its current, relatively primitive form, the technology poses a dilemma: voice-driven systems are most useful when they are personalized, and are granted wide access to sources of data such as calendars, emails and other sensitive information. That raises privacy and security concerns."
+      },
+      {
+        "label": "H",
+        "text": "To further complicate matters, many voice-driven devices are always listening, waiting to be activated. Some people are already concerned about the implications of internet-connected microphones listening in every room and from every smartphone. Not all audio is sent to the cloud-devices wait for a trigger phrase(\"Alexa\", \"OK, Google\", \"Hey, Cortana\", or \"Hey, Siri\") before they start relaying the user's voice to the servers that actually handle the requests-but when it comes to storing audio, it is unclear who keeps what and when."
+      },
+      {
+        "label": "I",
+        "text": "Police investigating a murder in Arkansas, which may have been overheard by an Amazon Echo, have asked the company for access to any audio that might have been captured. Amazon has refused to co-operate, arguing(with the backing of privacy advocates)that the legal status of such requests is unclear. The situation is analogous( 相似)to Apple's refusal in 2016 to help FBI investigators unlock a terrorist's iPhone; both cases highlight the need for rules that specify when and what intrusions into personal privacy are justified in the interests of security."
+      },
+      {
+        "label": "J",
+        "text": "Consumers will adopt voice computing even if such issues remain unresolved. In many situations voice is far more convenient and natural than any other means of communication. Uniquely, it can also be used while doing something else(driving, working out or walking down the street). It can extend the power of computing to people unable, for one reason or another, to use screens and keyboards. And it could have a dramatic impact not just on computing, but on the use of language itself. Computerized simultaneous translation could render the need to speak a foreign language irrelevant for many people; and in a world where machines can talk, minor languages may be more likely to survive. The arrival of the touchscreen was the last big shift in the way humans interact with computers. The leap to speech matters more."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Despite the issue of invasion of privacy, voice-computing's irresistible convenience is already receiving wide adoption.",
+        "answer": "J",
+        "explanation": "J)段提到，尽管个人隐私和安全问题尚未解决，消费者们仍旧愿意接受余音计算。题干中的receiving wide adoption 是对原文中Consumers will adopt 的同义转述，故选J)。"
+      },
+      {
+        "no": 37,
+        "statement": "Conventional forms of input and output will not be entirely replaced by voice command.",
+        "answer": "D",
+        "explanation": "D)段提到语音技术不会完全替代其他形式的输入与输出。题干中的entirely 是对原文中wholly 的同义转述，故选D)。"
+      },
+      {
+        "no": 38,
+        "statement": "Deep learning revolutionizes speech technologies, enabling computers to process any natural language.",
+        "answer": "E",
+        "explanation": "E)段提到深度学习技术使得机器在转录准确性上已经与人类无异，电脑翻译系统正在飞速发展，文本转语音系统的机器人腔越来越少，更加接近自然人声。简言之，电脑对各种自然语言的处理能力都今非昔比了。题干是对定位句的概述，故选E)。"
+      },
+      {
+        "no": 39,
+        "statement": "Screens and keyboards of computers are not necessarily indispensable because of the invention of voice computing.",
+        "answer": "C",
+        "explanation": "C)段提到，从Windows 操作系统到图标和菜单，再到触屏技术，和电脑打交道的方式更加直观，比输入复杂的键盘指令更受欢迎。但是，一旦能够与电脑交谈，就不存在将\"用户界面\"抽象出来的必要了。由此可知，语音技术使得计算机不一定需要有屏幕和键盘。题干中的are not necessarily indispensable 是对原文中abolishes the need for the abstraction of a \"user interface\"的同义转述，故选C)。"
+      },
+      {
+        "no": 40,
+        "statement": "Deep learning has real successes, but is not enough to understand the meaning of language.",
+        "answer": "F",
+        "explanation": "F)提到，尽管深度学习意味着机器能更加准确的识别人声，发音也不再生硬，但是机器依然无法理解语言的含义。题干中的real successes 是对原文中recognize speech more reliably and talk in a less stilted(不自然的)manner 的总体概括，故选F)。"
+      },
+      {
+        "no": 41,
+        "statement": "The convenience brought by voice computing can come at a risk of privacy or security.",
+        "answer": "G",
+        "explanation": "G)段提到语音技术尚处于相对原始的发展阶段，但已然让人们陷入两难：声控系统的个性化程度越高，允许接触的私人日程、电子邮件和其他敏感信息就越丰富。这引发了人们对隐私的安全问题的担忧。题干中的come at a risk 是对原文中concerns 的同义转述，故选G)。"
+      },
+      {
+        "no": 42,
+        "statement": "Laws that apply to privacy and security issues for voice technology are needed in light of the two cases in America.",
+        "answer": "I",
+        "explanation": "I)段提到这两个案例都强调了立法的必要性，出于安全利益考虑，对个人隐私的何时及何种侵扰属于合法，应该得到明确。题干中的two cases in America 是对原文中both cases 的同义转述，故选I)。"
+      },
+      {
+        "no": 43,
+        "statement": "Despite its simple appearance, voice is capable of changing computing, by bypassing the physical realm.",
+        "answer": "C",
+        "explanation": "C)段提到，尽管语音技术看起来如此简单，但通过提供自然的交流方式，它具备着改变计算机运作方式的能力。题干中的changing 是对原文中transform 的同义转述，故选C)。"
+      },
+      {
+        "no": 44,
+        "statement": "Thanks to voice computing, several devices such as smartphones have already done some tasks by voice orders.",
+        "answer": "B",
+        "explanation": "B)段提到语音技术使得当前的应用终端已经可以通过语音命令实现其功能，即亚马逊智能音箱，智能手机行业的苹果语音助手Siri，安卓手机的谷歌搜索指令，以及电子邮件和短信的语音输入技术等已经发展得足够稳定。题干是对该段的概括，故选B)。"
+      },
+      {
+        "no": 45,
+        "statement": "To fully explore the potential of voice technology, more things need to be done to tackle the gaps between convenience and privacy.",
+        "answer": "D",
+        "explanation": "D)段提到，要充分发挥其潜力，语音技术还需要进一步突破，解决好由此产生的微妙问题，把控好便利性与隐私权之间的平衡。题干中的To fully explore the potential 是对原文中to reach its full potential 的同义转述，故选D)。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Police officers may hope that their presence in schools will help them build strong relationships with students, improving police-community relations over the long term. But achieving that goal may require rethinking law enforcement's role in education, a new report suggests.\nLooking at federal data from the 2012-2014 school year, researchers at Education Week found that students in schools with at least one school resource officer(STO)were1.5 times likely to be arrested than their peers in schools that did not have a police presence. The disparity is particularly stark for black students, possibly because police presence is concentrated in districts with a higher proportion of minority students. Black buys were three times more likely to be arrested at school than white boys, the report found.\nRather than building relationships and improving outcomes, students who are arrested or referred to law enforcement can see a drop in school performance and are disproportionately more likely to get involved with the law again as adults, researchers say. Racial bias means that outcomes are particularly poor in communities of color.\nSpurred by rising fears of violent crime during the 1980s and 1990s, some schools began turning to police to increase safety on campus. With federal funding, their presence only grew. Following tragedies like the school shooting at Columbine High School in Colorado, an increasing number of parents called for security measures like metal detectors and armed officers. By 2013-2014, 44,000 \"school resource officers\" worked in schools on a full-or part-time basis.\nIn some cases, hiring these officers has resulted in an impressive drop in incidents. But the national picture is less positive. Particularly in schools with a high proportion of minorities, the SROs are overused, taking on disciplinary functions that classroom teachers have traditionally performed, experts say.\nArresting students, rather than having a classroom teacher discipline them, brings financial and emotional costs. An American Civil Liberties Union report found that arrested students were twice as likely to drop out of high school-and for those who appeared in court, that figure doubled.\nCompounding the problem, the cost of employing school resource officers means many schools with a police presence are less likely to have school counselors who can keep an eye on the psychological and developmental effects of arrests on children, Education Week reported. Detaining students also drains the budget of money that could be used to educate them.\nSo how can police officers help ensure safety without becoming disciplinarians(纪律严明者)who grease the school-to-prison pipeline? Training is key, National Association of School Resource Officers executive director Mo Canady told Education Week. SROs should see themselves not only as members of law enforcement, but also embrace their role as educators on issues like drug prevention and as informal counselors for students, Mr. Canady said.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "The federal data quoted in Paragraph Two indicate that_____.",
+          "options": {
+            "A": "schools in minority district are in need of SROs",
+            "B": "police officers tend to arrest minority students",
+            "C": "the existence of SROs intensified campus violence",
+            "D": "the SROs may have failed to function as expected"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的federal data 和Paragraph Two 定位到原文第二段第一句。详解：推理判断题。本题考查对第二段中引用数据的理解。由定位句可知，在至少有一名校园辅警的学校中，该校学生被逮捕的几率是其他没有辅警学校学生的1.5 倍。引用这些数据的意图也可以回溯到上一段，作者提到了安排校园辅警的积极意图，但也在随后一句中提到这个目的并没有达到成效，可见引用这些数据是为了说明安排驻校警官并没达到预期的效果，故答案为D)。A)\"少数民族地区的学校配需要配置校园辅警\"是对原文第二段最后两句的曲解，原文提到少数民族地区有校园辅警的学校学生被逮捕的反而更多，故排除；B)\"警官们通常逮捕少数民族学生\"在文中没有提及，故排除；C)\"校园辅警的存在加剧了校园暴力\"，逮捕学生的人数增加不能说明校园暴力情况恶化，故排除。"
+        },
+        {
+          "no": 47,
+          "stem": "What may be the negative effect of deploying SROs?",
+          "options": {
+            "A": "It exerted more law enforcement than necessary.",
+            "B": "It disturbed the normal teaching practices.",
+            "C": "It posed risks to students’ psychological health.",
+            "D": "It frustrated the enthusiasm of faculty members."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的negative effect 和各选项定位到原文第三段第一句和第五段第二句。详解：推理判断题。本题考查对安排校园辅警负面效应的理解。第三段第一句提到，被逮捕或被交给法院处理的学生在今后学校生活中表现更差，而这种不良的影响在其成年以后依然存在，而且第五段第二句也提到校园辅警有时替代了本应由任课教师承担的教育责任，可见校园辅警过度使用了法律强制力，故答案为A)。B)\"打扰了正常的教学活动\"和D)\"伤害了教职员工的积极性\"在原文中均没有明确提及，故排除；C)\"对学生的心理健康产生威胁\"是对第七段第一句的曲解，原文是说遭受逮捕会给学生带来心理方面的影响，故排除。"
+        },
+        {
+          "no": 48,
+          "stem": "What does the author think of the measure of employing SRO?",
+          "options": {
+            "A": "Its real effect remains to be seen.",
+            "B": "It should be vigorously promoted.",
+            "C": "There’s still room for improvement.",
+            "D": "It causes more harm than good."
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的employing SRO 和各选项定位到原文第七段第一句和第八段第二句。详解：观点态度题。本题考查作者对雇用校园辅警的看法。其中第七段提到雇用校园辅警所耗费的成本让学校不能再雇用校园顾问来解决孩子的心理问题，而最后一段中则说到校园辅警需要接受培训才能取得满意的效果，可见作者认为雇用校园辅警的效果还有改进的空间，故C)为答案。A)\"它的实际效果还有待观察'，作者在文章开篇就已经提到目前的效果并没有达到预期,故排除;B)\"这个举措应该大力推广\"，既然目前的效果差强人意，校园辅警还有待培训，可见作者不可能提议大力推广这个做法，故排除；D)\"它带来的损害比益处多\"，文章虽然提到了这个举措的种种问题和不足，但没有评估和比较正负两方面的影响哪一面更多，故排除。"
+        },
+        {
+          "no": 49,
+          "stem": "What does “grease the school-to-prison pipeline”(Line2, Para.8)most probably mean?",
+          "options": {
+            "A": "To effectively prevent juvenile crime.",
+            "B": "To lead more students to be arrested.",
+            "C": "To help ensure the safety on campus.",
+            "D": "To tighten the school-to-prison link."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的Line2, Para.8 定位到原文最后一段第一句。详解：语义理解题。本题考查对文中特定词句的理解。定位句提出要确保校园辅警有助于维护校园安全，并防止他们grease the school-to-prison pipeline，从字面上看grease 是\"上润滑油\"的意思，再联系上文可知，部署校园警官的学校似乎会有更多的学生被逮捕，可见此处的意思就是导致更多学生遭到逮捕，故答案为B)。A)\"有效防止青少年犯罪\"和C)\"有助于确保校园安全\"，由上下文可知，定位句所提到的内容只是作者希望的情况，故排除；D)\"加强学校和监狱之间的联系\"与本文的主题没有关联，故排除。"
+        },
+        {
+          "no": 50,
+          "stem": "In the last paragraph, the author advises the SROs to______.",
+          "options": {
+            "A": "work harder to ensure school safety",
+            "B": "reinforce their roles as disciplinarians",
+            "C": "adjust their function in education",
+            "D": "care more about students’ mental health"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的In the last paragraph 和advises 定位到原文末段最后一句。详解：事实细节题。本题考查作者对校园辅警如何正确履行职责的建议。定位段最后一句提出，校园辅警不仅应该将自己视为执法者，还应该强化自己在毒品预防等问题上教育者的责任或是作为学生朋友的顾问身份，可见作者认为他们目前对自己的职责定位还不足，应该注意转变角色，故答案为C)。A)\"更努力的工作以保证校园安全\"，作者在文中并没有提到这些警官不勤奋工作，故排除；B）\"强化他们作为执法者的角色\"，作者在文中提到法律强制力可能被滥用了，可见不会建议继续强化这一职责，故排除；D)\"更多地关注学生的心理健康\"，作者只是强调要强化教育者和朋友般的顾问身份，并没有直接提及心理健康问题，故排除。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "Clear Macro CEO Mike Simcock, who has 25 years of professional asset management experience, says he started the company to help investment managers that were drowning in a deluge of data.\nThere has been a massive explosion in data sources, many offering the prospect of more timely information and more impactful signals. But the big data revolution is actually compounding a problem that was already there, says Simcock. Advancements in technology are making analytical processes accessible beyond the world of hedge funds（对冲基金）and CTAs(交易顾问)；things like back testing tools and ways of aggregating information and visualizing information in a really efficient way.\nClear Macro is building a \"Wikipedia of investment strategies\". It applies strategic, tactical and systematic asset allocation strategies, alongside a combination of select data sets providing real time macro insights, from text media and now-casting to cross border central bank liquidity statistics.\nSimcock suggests a less is more approach to data. \"We are not scraping the internet for data. We are doing aggregation in the sense that we are sourcing what we call best quality data sets for the categories of information that we think decision makers care about holistically, as well as tools to back test and gain conviction over what works and what doesn't. \"He said big data sets within the hedge fund space tend to be really focused on tactical, higher frequency, shorter term decision making, such as trying to gain an edge on payrolls or the next move in inflation, or company results.\nThe industry is very quickly going to move much further toward data driven automated research and investible strategies. \"Funds or products that are essentially driven more and more by rules, and can be delivered in different ways, whether it's an ETF structure or simply connecting to interactive brokers.\"\nSuddenly all sorts of owners of data are realizing the power of their data sets. \"We are completely unaware of whether we use traditional data or new data. If we can demonstrate it adds some value then that can justify paying for it.\"\nData does not come cheap: all sorts of entities are offering to sell their data, from anywhere between￡25K and￡250K, and upward. \"The value of data is in the eyes of the beholder,\" said Simcock. \"Typically I think the way that data sales work is that everything is up for negotiation,\" he said. \"Some of the things we are finding is a lot of the classic data sets are delivering better performance when you build them into strategies. The message I would give to someone asking how should I deal with this landscape-embrace technologies that can make your job easier and take your time.\"",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "It is indicated in the first two paragraphs that_____.",
+          "options": {
+            "A": "Simcock himself is an investment consultant",
+            "B": "Simcock’s company offers timely message",
+            "C": "it’s hard to make a selection in data explosion",
+            "D": "high-tech provides ne analytic tools for CTAs"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的in the first two paragraphs 定位到原文第一段和第二段前两句。详解：事实细节题。本题考查对于文章前两段相关细节的理解。第一段第一句提到西姆柯克创建的这家公司是为了帮助迷失于数据洪流中的投资管理人，第二段提到数据大爆炸加剧了本已存在的问题。联系两处可以推知，在数据大爆炸中做数据选择比较困难，故答案为C)。文中虽然提到西姆柯克有25 年的资产管理经验，但并没有涉及他现在是否还在做投资顾问，故排除A)\"西姆柯克是一名投资顾问\"；B)\"西姆柯克的公司提供实时信息\"在前两段也未提及，故排除；D)\"高科技为投资顾问提供了新的分析工具\"，文章第二段指出新技术让分析超出了交易顾问的限制，而不是强调给他们提供了新工具，故排除。"
+        },
+        {
+          "no": 52,
+          "stem": "What can we learn about the “Wikipedia of investment strategies”?",
+          "options": {
+            "A": "It makes investment suggestions.",
+            "B": "It sorts and analyzes timely data.",
+            "C": "It provides macro data reports.",
+            "D": "It predicts the statistics of banks."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的in the first two paragraphs 定位到原文第三段第二句。详解：推理判断题。本题考查对\"投资策略的维基百科\"特点的理解。定位句提到，\"投资策略的维基百科\" 采用有策略的、战术化的和系统的资产分配策略，以及一套精选数据组合，提供实施宏观分析，可见它对即时信息进行分类和分析，故答案为B)。A)\"它给出投资建议\"，原文虽然提到了会进行分析，但是并没有说出给出投资建议，故排除；C)\"它提供大数据报告\"是对第二句中providing real time macro insights 的曲解，原文只说提供宏观分析，并没有说有大数据报告，故排除；定位句提到会提供央行跨行流水统计数据，并不是对统计数据进行预测，故排除D)\"它预测银行的统计数据\"。"
+        },
+        {
+          "no": 53,
+          "stem": "According to Simcock, the key to an efficient process with the data is_____.",
+          "options": {
+            "A": "aggregation",
+            "B": "allocation",
+            "C": "combination",
+            "D": "simplification"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的Simcock 和an efficient process 定位到原文第四段第一句。详解：事实细节题。本题考查西姆柯克对数据处理的看法和建议。定位句指出，他建议要在数据处理过程中采取简而精的方式，加之定位断之前也提到目前由于数据大爆炸，投资者们面临被淹没于数据洪流的危险。可见在西姆柯克看来，处理数据的有效过程是进而进行精简，故D)为答案。第二段最后一句虽然提到要升级数据，但这不是西姆柯克的建议，故排除A)；从原文第三段和第四段中可以看出，B)\"分配\"和C)\"整合\"只是数据处理的具体方法，故均排除。"
+        },
+        {
+          "no": 54,
+          "stem": "What opinion does Simcock express in the last paragraph?",
+          "options": {
+            "A": "The price of data may soar up in the future.",
+            "B": "Any kind of data can be sold out nowadays.",
+            "C": "Classic data can provide better information.",
+            "D": "It’s worth time to get adapted to new tech."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的Simcock 和in the last paragraph 定位到原文末段最后一句。详解：观点态度题。本题考查西姆柯克最后一段中表达的观点。定位段最后一句说，西姆柯克建议那些想知道如何应对数据分析发展趋势的人，要欣然接纳那些能让自己的工作更轻松但会占用一点时间去适应的技术，可见他认为花一点时间来适应新技术是值得的，故答案为D)。A)\"未来数据的价格将会飞涨\"是对最后一段前两句的曲解，原文的意思是：由于目前大家都意识到数据的价值，其价格不菲，而数据到底是否有价值，要以其有用性来定，并没有对未来价格的走势作出预测，故排除；B)\"现在什么样的数据能够出售\"，原文只提到各类实体都在出售自己的数据，但并未说是否都能售出，故排除；C)\"传统数据能提供更好的信息\"是对定位段第四句的曲解，原文的意思是传统数据通过策略加以处理后会十分有用，并没有将其与新数据进行比较，故排除。"
+        },
+        {
+          "no": 55,
+          "stem": "What can be the best title of this passage?",
+          "options": {
+            "A": "How to Avoid Drowning in Data",
+            "B": "How to Respond to Data Explosion",
+            "C": "How to Apply Investment Strategies",
+            "D": "How to a Systematic Data Set"
+          },
+          "answer": "A",
+          "explanation": "定位：本题的解答需综合文章各段的主要内容。详解：主旨大意题。本题考查对全文重要观点的把握和理解。文章开篇就提到西姆柯克建立这家公司是为了防止投资管理人淹没于数据洪流；第二段解释了他如此做的原因--由于数据的急剧增多，导致数据甄选成了一个大问题，第三、四段介绍了西姆柯克在数据处理方面进行了实践及其观点；最后三段介绍了这个行业目前的状况以及面对着各种数据的交易时人们应该如何应对，作者建议投资人要适应新技术，也回应了篇首提出的问题：如何避免淹没于洪数据洪流，因此答案为A)。作者只是从数据使用的角度来说明在数据大增长时代人们应该如何处理和应用数据，而B)\"如何应对数据爆炸\"过于宽泛，故排除；C)\"如何运用投资策略\"，文章虽然在介绍数据处理时提到它们会对投资策略有参考价值，但是使用投资策略并不是文章论述的重点，故排除；作者只是在介绍数据处理时提到要建立系统的数据组，但并没有对创立方法进行具体介绍，可见D)\"如何创立一个系统化的数据组合\"与文意不符，故排除。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "春联（Spring Festival couplets）是中国独特文化的一部分，有着悠久的历史。贴春联是中国民间庆祝春节的第一件事情。每当春节将近的时候，无论城市还是农村，家家户户都要精心挑选一副红春联贴于门上，辞旧迎新，增加喜庆的节日气氛。对联由富有诗意而又押韵的两句话组成。上联（the first line of a couplet）贴在前门的右侧，下联贴在前门的左侧，横批（the horizontal scroll）横着贴在门框上。人们常用春联来描述美好形象，抒发美好愿望。传统春联是用毛笔书写，但现在通常是用机器制作。",
+    "reference": "Spring Festival couplets are part of Chinese unique culture with a long history. To stick couplets is the first thing for Chinese people to celebrate the Spring Festival. When the Spring Festival is approaching, every household in both urban and rural areas will carefully select a pair of red couplets and paste them on the door to ring out the old year and ring in the new as well as to enhance the festive holiday atmosphere. Couplets are composed of a pair of poetic and rhyming lines. The first line of a couplet is posted on the right side of the front door, while the second line on the left side, with the horizontal scroll being posted on top of the doorframe. People often use Spring Festival couplets to portray the beautiful images and deliver good wishes. The traditional Spring Festival couplets are written with a brush, but they are usually made by machines nowadays.",
+    "analysis": "1.第一句中有两个谓语动词，即\"是\"和\"有着\"，可将其中的\"有着\"译为with 短语，即with a long history。2.第二句中的主语是\"贴春联\"，即可以用不定式作主语，还可用动名词短语作主语。3.第三句中，\"当……将近的时候\"，除了译为approach，还可译为be near 和be around the corner。4.\"辞旧迎新\"的翻译是关键点，较为常见的译法是ring out the old year and ring in the new，此外还可译为farewell to the old and usher in the new。5.第五句较长，由于前面两个分句结构相同，因此可用省略结构；第三个分句除了可与前两个句子译为并列结构以外，还可译为with 独立主格结构。"
+  }
+}

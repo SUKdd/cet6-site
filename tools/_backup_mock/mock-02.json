@@ -1,0 +1,622 @@
+{
+  "id": "mock-02",
+  "kind": "mock",
+  "title": "新东方模拟卷02",
+  "audio": "audio/CET6_模拟卷02_听力.mp3",
+  "writing": {
+    "prompt": "Directions: Suppose you are asked to give advice on whether students should take a year off before entering college or go directly into college. Write an essay to state your opinion. You should write at least150 words but no more than 200 words.",
+    "model": "On a Gap Year of High School Graduates\nRecently, interest in the gap year, a year off before entering college, has grown rapidly. In my viewpoint, this gap year can help students better understand the world and themselves before entering the college.\nFirstly, having fully immersed themselves in the ocean of knowledge, students need to take a break to dig into the world. They can do something that they are interested in, like volunteers in the non-profit organizations. The experiences, in turn, will not only help them grasp some basic skills but also widen their horizons. Furthermore, a gap year helps one to have a clearer knowledge of his academic major and define his future direction in life. After a year of real contact with the society, one can easily find his inner interest and potential, which will guide him to choose the right way of life.\nTo summarize, a gap year, if managed properly, would prove to be a brilliant and fruitful period for students because they will strive hard for their ambitions as they continue college education.",
+    "analysis": "①开门见山，直入主题，即gap year 空挡年。\n②直接表明自己的观点：空挡年有利于学生更好地了解世界和自我。③④论证为什么要了解世界及如何去了解世界。\n⑤用not only…but also…句式表明了解世界的益处。⑥用Furthermore 进一步论证空挡年的重要性，即更好地了解自己的兴趣，并规划未来。⑦总结全文，对未来提出呼吁和畅想。加分亮点immersed themselves in 沉浸于，专注于dig into…对……进行挖掘，对……深入研究widen their horizons 扩大……视野\ndefine his future direction 确定某人的未来方向"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "The woman is a professor.",
+        "B": "The woman is the Dean’s assistant.",
+        "C": "The man is a senior student.",
+        "D": "The man is in big trouble."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn from the conversation?\n【原文定位】M: I'm just filling out this approval for graduation form for the Dean's office and I hope I will be able to graduate next semester. W:Well, as long as you've met the departmental requirements and you submit form on time, you shouldn't have any problem."
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "His qualification for graduation.",
+        "B": "The old curriculum requirements.",
+        "C": "His credits of optional courses.",
+        "D": "The reason for changing the curriculum."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is the man confused about?\n【原文定位】M: Yeah, but as I kook over the form, I get confused because they've changed the requirements, so mow I'm not sure if I'll qualify to graduate next semester. I know I would've before, under the old requirements."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "It has nothing to do with the man’s major.",
+        "B": "It is worthwhile to take the course.",
+        "C": "It is too difficult for the man to pass.",
+        "D": "It is a new course added to the curriculum."
+      },
+      "answer": "B",
+      "explanation": "【题干】How does the woman comment on the course in organizational behaviour?\n【原文定位】W: Yes, that'll count toward your major. That's a difficult class, you know, but well worth it."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "Ask for professional advice from his seminar.",
+        "B": "Take one or two seminars before graduation.",
+        "C": "Turn to his teacher for filling instruction.",
+        "D": "Talk to someone from the Dean’s office."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the woman suggest the man do?\n【原文定位】Just to be on the safe side, why don't you talk to someone in the Dean's office before you give them the form? M: OK."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "The weather condition of an airport.",
+        "B": "The flow control of an airport.",
+        "C": "The efficiency of an airport tower.",
+        "D": "The number of planes at an airport."
+      },
+      "answer": "B",
+      "explanation": "【题干】What is the main cause of the problems airline passengers face?\n【原文定位】M: Well, most of the problems are caused by the heavy volume of traffic. All airports have a limit to the number of take-offs and landings they can handle."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "He might not use the free-trip voucher during the next flight.",
+        "B": "He might not get the cash the airline promised to pay.",
+        "C": "He might not get on board even with confirmed reservation.",
+        "D": "He might not be guaranteed a seat on the next flight in advance."
+      },
+      "answer": "C",
+      "explanation": "【题干】What might a volunteer face when deciding to take the next flight due to over-booking?\n【原文定位】If you decide to volunteer to go on the next flight out, you may get a cash bribe or free-trip voucher, but make sure you get a guaranteed seat on the next flight.And worse still, you arrive with confirmed reservation and you discover you've been bumped off the flight. W: Presumably, if you choose to travel at off-peak times, there are few problems."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Because airline’s computer systems sell tickets randomly.",
+        "B": "Because airline clerks promote less popular flights.",
+        "C": "Because people are encouraged by their fellows.",
+        "D": "Because people are attracted by the lower price."
+      },
+      "answer": "D",
+      "explanation": "【题干】Why are less popular flights equally full?\n【原文定位】If there is a public holiday, things are likely to be especially busy.The special fare systems on the airline's computers encourage more people to fly on less popular flights and this means that as a result all flights are equally full. W:So what advice would you give to business travelers?"
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "Choose big airports.",
+        "B": "Do not take luggage.",
+        "C": "Carry no more than two bags.",
+        "D": "Take only carry-on luggage."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the man advise business travellers do?\n【原文定位】M: One mistake business travelers make is to take far too much luggage. Take only carry-on luggage, because at most airports, you can get away with two small bags."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "It advocates tilling the fields before planting.",
+        "B": "It is a long-held farming practice.",
+        "C": "It is economical.",
+        "D": "It requires less manpower."
+      },
+      "answer": "C",
+      "explanation": "【题干】What do agriculture experts say about conservation agriculture?\n【原文定位】By using the techniques of \"conservation agriculture,\" they say farmers can save their land and save money at the same time. This is becoming more important as the world's population grows."
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "They perfectly go with the law of nature.",
+        "B": "They promote planting the same crop every year.",
+        "C": "They can make the soil become damaged.",
+        "D": "They can keep the soil full of nutrition."
+      },
+      "answer": "C",
+      "explanation": "【题干】What can we learn about traditional farming practices?\n【原文定位】Farmer Hill is going against farming practices that are thousands of years old-till the fields before planting and leave the soil bare in the off-season. And many farmers plant the same crop year after year."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "It is not meant to be harvested.",
+        "B": "It needs little fertilizer.",
+        "C": "It can keep the main crop warm.",
+        "D": "It can be harvested in off-season."
+      },
+      "answer": "A",
+      "explanation": "【题干】What can we learn about the cover crop?\n【原文定位】They hold onto the soil, and help prevent erosion, when water and wind remove soil.The cover crop is not meant to be harvested. Instead it feeds the soil."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "A second or two at most.",
+        "B": "Two seconds or three at most.",
+        "C": "Four seconds at most.",
+        "D": "Eight seconds at most."
+      },
+      "answer": "A",
+      "explanation": "【题干】How long can English speakers wait for a pause in conversation at a meeting?\n【原文定位】Chances are-especially among English speakers-it will be a second or two at most. Even among sign language speakers, studies show that typically we leave just a fraction of a second between taking turns to talk."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "Englishmen began to feel unsettled when a silence in talk stretched to 8.2 seconds.",
+        "B": "Englishmen began to feel unsettled when a silence in talk stretched to 4 seconds.",
+        "C": "Japanese people can bear the longest silence in talk in the world.",
+        "D": "Japanese people cannot bear long silences in business conferences."
+      },
+      "answer": "B",
+      "explanation": "【题干】What did the research conducted at the University of Groningen find?\n【原文定位】Research conducted at the University of Groningen in the Netherlands in Dutch and also in English found that when a silence in conversation stretched to four seconds, people started to feel unsettled. In contrast, a separate study of business meetings found that Japanese people were happy with silences of 8.2 seconds-nearly twice as long as in Americans' meetings."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "Colonial Americans was a place of different peoples in history.",
+        "B": "Americans are eager to build mutual understanding quickly.",
+        "C": "Colonial Americans needed to clear the differences among them.",
+        "D": "Americans lack the patience to wait for others to ponder."
+      },
+      "answer": "A",
+      "explanation": "【题干】Why do Americans find long silences hard to handle according to Carbaugh?\n【原文定位】In the US, it may stem from the history of colonial America as a crossroads of many different peoples, says Carbaugh. \"When you have a heterogeneous complex of difference, it's hard to establish common understanding unless you talk and there's understandably a kind of anxiety unless people are verbally engaged to establish a common life.\" Je says."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "With people you have not met before.",
+        "B": "With people having the same culture background.",
+        "C": "With people having the same interest.",
+        "D": "With people you are familiar with."
+      },
+      "answer": "D",
+      "explanation": "【题干】When will people feel free to sit in silence?\n【原文定位】In contrast, he says, \"When there's more identity perhaps it's easier for some kinds of silence to appear. For example, among your closest friends and family it's easier to sit in silence than with people you're less well acquainted with.\" Questions 12 to 15 are based on the passage you have just heard."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "They are the smallest satellites.",
+        "B": "They are made by college students.",
+        "C": "They are powered by water.",
+        "D": "They are backed by NASA."
+      },
+      "answer": "C",
+      "explanation": "【题干】What makes the CisLunar Explorer satellites different?\n【原文定位】But the CisLunar Explorer satellites are different. They are the only ones using water to power their spacecraft.The idea for a water-powered vehicle came from Mason Peck, who works at Cornell University."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "From a former Cornell University professor.",
+        "B": "From a science program on television.",
+        "C": "From a competition held by Cornell University.",
+        "D": "From a former NASA’s chief technologist."
+      },
+      "answer": "D",
+      "explanation": "【题干】Where did the CisLunar Explorer team get the idea?\n【原文定位】They are the only ones using water to power their spacecraft.The idea for a water-powered vehicle came from Mason Peck, who works at Cornell University. He once worked as NASA's chief technologist."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "Using pictures of the sun, Earth and the moon to compare their positions and size.",
+        "B": "Using a special GPS system to fix the spacecraft’s position in the space.",
+        "C": "Using the moon, sun and stars to fix the spacecraft’s position in the space.",
+        "D": "Using remote operation system to direct the spacecraft to move in the right direction."
+      },
+      "answer": "A",
+      "explanation": "【题干】How does the CisLunar Explorer team guide its spacecraft?\n【原文定位】The CisLunar Explorer team has an unusual way to guide its spacecraft.The idea is to copy how old-time sailors used the moon, sun and stars to fix their position on the oceans. The satellite is equipped with cameras."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Healthy eating.",
+        "B": "Diet-related diseases.",
+        "C": "Eating disorders.",
+        "D": "Food-heath relationship."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the speaker mainly talk about?\n【原文定位】Recording Two Is food medicine? The question has never been so current."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "It is causing more deaths around the world than tobacco.",
+        "B": "It is more prominent in developing countries.",
+        "C": "It includes two kinds of disease: heart disease and type 1 diabetes.",
+        "D": "It can be cured now by some specific medicine."
+      },
+      "answer": "A",
+      "explanation": "【题干】What does the speaker say about diet-related ill health?\n【原文定位】Diet-related ill health, including heart disease and type 2 diabetes, now causes more deaths worldwide than tobacco. Some, therefore, conclude that there must be some specific and magical foods that might offer an outright antidote to whatever it is that ails us."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "They are targeting at young people.",
+        "B": "They can lead to eating disorders.",
+        "C": "They can cure some skin problems.",
+        "D": "They are persuasive to older people."
+      },
+      "answer": "B",
+      "explanation": "【题干】What does The Angry Chef say about some Internet promising \"health-giving\" diets?\n【原文定位】The Angry Chef points out that many \"health-giving\" diets are anything but leading to dangerously restrictive regimes that can easily tip over into eating disorders, especially for vulnerable young people. But it would be wrong to dismiss the idea that food and health are connected, just because of a few-OK, a lot-of the claims are not true."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "Patients should not abandon using drugs.",
+        "B": "Patients should eat light food.",
+        "C": "Morale and heath are connected.",
+        "D": "Food and health are connected."
+      },
+      "answer": "D",
+      "explanation": "【题干】What does the example of Maharaj's new menus for patients suggest?\n【原文定位】But it would be wrong to dismiss the idea that food and health are connected, just because of a few-OK, a lot-of the claims are not true. At this year's Oxford Food Symposium, Canadian hospital chef Joshna Maharaj talked about the craziness of hospitals acting as if there is no connection between a patient's health and what he or she eats."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Some of them are living in the wild in Hawaii.",
+        "B": "None of them live in the wild.",
+        "C": "They are the most valuable species of crows.",
+        "D": "They live in deep holes on the rock."
+      },
+      "answer": "B",
+      "explanation": "【题干】What dies the speaker say about Alala crows?\n【原文定位】There are no more Alala crows living in the wild. But there are some of the birds still living in a protected area in Hawaii."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "They use their nails as tools.",
+        "B": "They use their tongues as tools.",
+        "C": "They are born to use tools.",
+        "D": "They are trained to use tools."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does Rutz say about the tool use of Alala crows?\n【原文定位】They also made tools from plant material.\"Current evidence strongly suggests that tool use is part of the species' natural behavioural pattern\", Rutz said. Alalas are not the only intelligent crows to use tools."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "They can use their claws as tools.",
+        "B": "They have straight beaks.",
+        "C": "Their claws are like human thumbs.",
+        "D": "Their beaks are short but hard."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about the two species of crows?\n【原文定位】Scientists think their tool-using skills may have resulted, in part, from conditions in their Pacific island habitat.The two species have one more thing in common: unusually straight beaks. The birds use their beaks like the way people use thumbs on their hands."
+    }
+  ],
+  "cloze": {
+    "passage": "A new study from researchers in Europe claims that the average IQ in Western nations dropped by a staggering 14.1 points over the past century. \"We tested the__26__that the Victorians were cleverer than modern populations using high-quality instruments, namely measures of simple visual reaction time in a meta-analytic study,\" the researchers wrote in the study, which was published online in the journal Intelligence on Thursday. \"Simple reaction time measures corredlate__27__with measures of general intelligence and are considered elementary measures of __28__.\" The results might surprise some. Especially if the researchers were simply measuring visual response times. After all, in a digital world constantly__29__for our attention, it would seem people generally respond more quickly to visual stimuli. However, the results appear to indicate something different. The Victorian era ran roughly from 1837 to 1901, __30__with the reign of England's Queen Victoria. Some have credited the Reform Act of 1832 with sparking an era of previously__31__peace and prosperity in the U.K. The results were measured using data from 1889 to 2004 and were analyzed by Michael A. Woodley in Brussels. So why has there been such a__32__drop? As UPI notes, previous research studies have found that women of higher intelligence tend to have fewer children on average, meaning that population growth may be driven by those with a lower IQ. And over time, the abundance of less intelligent__33__would affect the overall IQ average. On average, the general intelligence of those populations measured__34__by 1.23 points per decade. \"These findings strongly indicate that with__35__to general intelligence the Victorians were substantially cleverer than modern Western populations,\" the study says.",
+    "bank": {
+      "A": "aspect",
+      "I": "insignificantly",
+      "B": "climbed",
+      "J": "offspring",
+      "C": "cognition",
+      "K": "respect",
+      "D": "coinciding",
+      "L": "sharp",
+      "E": "competing",
+      "M": "steady",
+      "F": "completing",
+      "N": "substantially",
+      "G": "dropped",
+      "O": "unprecedented",
+      "H": "hypothesis"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "H",
+        "explanation": "空格前是the，之后是that 引导的同位语从句，因此此处应填入名词，作同位语从句的先行词。此处the 说明该内容为特指，在上文已出现过。首段中，研究者提出的观点（在过去的一个多世纪以来，在西方国家人们的平均智力下降了14.1 分），这一观点就是空格处特指的内容，由此推出，该处是指验证这种假说、假设，故答案为H)hypothesis。"
+      },
+      {
+        "no": 27,
+        "answer": "N",
+        "explanation": "空格前后为动词词组correlate…with…,意为\"与……一致\"，且空格所在句主要语法成分齐全，故此处应填入副词。该处意为\"简单视觉反应时间的方法与测试智商的方法________一致\"，由副词备选项可知，substantially 意为\"基本上，大体上\"，符合上下语义要求，故N）为答案。"
+      },
+      {
+        "no": 28,
+        "answer": "C",
+        "explanation": "空格前是介词of，因此需要填入名词或动名词。该句提到通过简单反应测试可以测出智商，而简单反应被认为是测试______的基本方法。文中的intelligence 暗示此处应填入C）cognition\"认知，认识\"。"
+      },
+      {
+        "no": 29,
+        "answer": "E",
+        "explanation": "空格前是副词constantly，之后是for our attention，故推测此处应填入动词。空格所在处修饰前面的digital world，需要填入动词的分词形式，且该动词可与for 搭配，备选项中只有competing 符合要求，compete for 为固定搭配，意为\"争夺……\"，故E）为答案。"
+      },
+      {
+        "no": 30,
+        "answer": "D",
+        "explanation": "空格前是一个完整的句子，根据语法判断，此处应填入动词现在分词形式做伴随状语，补充说明前面的句子，且填入的动词应与空格后的with 搭配。备选项中只有D）coinciding 符合要求，coincide with 为固定搭配，意为\"同时发生，碰巧在同一时间\"。"
+      },
+      {
+        "no": 31,
+        "answer": "O",
+        "explanation": "空格前为副词previously，其后为名词词组peace and prosperity,故此处需填入形容词。根据英国历史常识和空格后peace and prosperity（和平与繁荣）可知，此处应填入O）unprecedented\"前所未有的，史无前例的\"。"
+      },
+      {
+        "no": 32,
+        "answer": "M",
+        "explanation": "空格前是不定冠词a，其后是名词drop，故此处应填入形容词。此处指智商下降的程度，手段提到14.1 points over the past century；下文34 题提到1.23points per decade，再结合全文主旨，智商下降的趋势不是sharp\"急剧的，猛烈的\"，只剩下steady\"持续的，逐渐的\"，故M）为答案。"
+      },
+      {
+        "no": 33,
+        "answer": "J",
+        "explanation": "空格前是形容词intelligent，后面是动词would affect，故此处需要填入名词。上文提到，之前的研究发现智商更高的女性往往生的孩子少，这就意味着人口增长可能是由智商较低的女性生的孩子多导致的。长久以来，低智商的人更多了，就影响了总体平均智商，故该处应填入J）offspring\"后代，子孙\"。"
+      },
+      {
+        "no": 34,
+        "answer": "G",
+        "explanation": "分析句子成分可知，空格处需要填入动词作谓词，而此句是对过去事实的描述，因此需要填入动词的过去时。通过上下文可知，测试人群的智商是与日俱减的，因此G）dropped\"下降，跌落\"符合语义。"
+      },
+      {
+        "no": 35,
+        "answer": "K",
+        "explanation": "空格前是介词with，之后是to，故此处应填入名词。该处意为\"______智商，维多利亚时代的人比现代西方人聪明得多\",with respect to 为国定搭配，意为\"关于，谈到\"，故答案为K）respect。"
+      }
+    ]
+  },
+  "matching": {
+    "title": "Atomic Powers Stations out at Sea May Be Better than Inland Ones",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "After the events of March 11th 2011, when an earthquake and tsunami led to a meltdown of three nuclear reactors at the Fukushima Dai-ichi power plant in Japan, you might be forgiven for concluding that atomic power and seawater don't mix. Many engineers, though, do not agree. They would like to see more seawater involved, not less. In fact, they have plans to site nuclear power plants in the ocean rather floating on the surface or moored beneath it."
+      },
+      {
+        "label": "B",
+        "text": "At first, this sounds a mad idea. It is not. Land-based power stations are bespoke(定制的)structures, built by the techniques of civil engineering, in which each is slightly different and teams of specialists come and go according to the phase of the project. Marine stations, by contrast, could be mass-produced in factories using, if not the techniques of the assembly line, then at least those of the shipyard, with crews constantly employed."
+      },
+      {
+        "label": "C",
+        "text": "That would make power stations at sea cheaper than those on land Jacopo Buongiorno, a nuclear engineer at the Massachusetts Institute of Technology, reckons that, when all is done and dusted, electricity from a marine station would cost at least a third less than that from a terrestrial equivalent. It would also make them safer. A reactor anchored on the seabed would never lack emergency cooling, the problem that caused the Fukushima meltdown. Nor would to be protected against the risk of terrorists flying an aircraft into it. It would be tsunami-proof, too. Though tsunamis become great and destructive waves when they arrive in shallow be tsunami-proof, too. Though tsunamis become great and destructive waves when they arrive in shallow water, in the open ocean they are mere ripples. Indeed, were it deep enough(100 metres or so), such a submarine reactor would not even be affected by passing storms."
+      },
+      {
+        "label": "D",
+        "text": "All these reasons, observes Jacques Chenais, an engineer at France's Atomic-Energy commission, CEA, make underwater nuclear power stations an idea worth investigating. Dr. Chenais is head of small reactors at CEA, and has had experience with one well-established type of underwater reactor-that powers submarines. He and his team are now assisting Naval Group, a French military contractor, to design reactors that will stay put instead of moving around on a boat. The plan is to encase(把……围住)a reactor and an electricity-generating steam turbine in a steel cylinder the length of a football pitch and with a weight of around 12,000 tonnes."
+      },
+      {
+        "label": "E",
+        "text": "The whole system, dubbed Flexblue, would be anchored to the seabed between five and 15km from the coast-far enough for safety in case of an emergency, but near enough to be serviced easily. The electricity generated(up to 250 megawatts, enough for 1m people)would be transmitted ashore by an undersea cable. For refueling and maintenance unmanageable from a submarine, the cylinder would be floated to the surface with air injected into its ballast tanks. And, when a station came to the end of its useful life, it could be towed to a specialist facility to be dismantled safely, rather than requiring yet another lot of civil engineers to demolish it."
+      },
+      {
+        "label": "F",
+        "text": "Naval Group has not, as yet, attracted any customers for its designs. But a slightly less ambitious approach to marine reactors-anchoring them on the surface rather than below it-is about to come to fruition(实现)in Russia. The first such, Akademik Lomonosov, is under construction at the Baltic Shipyard, in St. Petersburg. According to Andrey Bukhovtsev of Rosatom, the agency that runs Russia's civil nuclear program, it is 96% complete. It will be launched later this year, towed to Murmansk, and thence transported to Pevek, a port in Russia's Far East, where it will begin generating power in 2019."
+      },
+      {
+        "label": "G",
+        "text": "Akademik Lomonosov consists of two 35MW reactors mounted on a barge. The reactors are modified versions of those used to power Taymyr-class icebreakers. As such, they are designed to be able to take quite a battering, so the storms of the Arctic Ocean should not trouble them. To add to their safety, the barge bearing them will be moored, about 200 metrs from shore, behind a storm-and-tsunami-resistant breakwater."
+      },
+      {
+        "label": "H",
+        "text": "Altogether, Akademik Lomonosov will cost $ 480m to build and install-far less than would have to be spent constructing an equivalent power station on land in such a remote and hostile environment. And, on the presumption that the whole thing will work, plans for a second, similar plant are being laid."
+      },
+      {
+        "label": "I",
+        "text": "Nor is Russia alone in planning floating reactors. China has similar ambitions. Specifically, the Chinese government intends, during the 2020s, to build up to 20 floating nuclear plants, with reactors as powerful as 200MW, to supply artificial islands it is building as part of its plan to enforce the country's claim to much of the South China Sea."
+      },
+      {
+        "label": "J",
+        "text": "The firms involved in this project intend to tsunami-proof some of their reactors in the same way as the French, by stationing them in water too deep for massive tsunami waves to form. Because they are at the surface, though, that will not save them from storms-and locating them far from shore means the Russian approach of building sheltering breakwaters will not work either. That matters. Typhoons in the South China Sea can whip up waves with an amplitude enceeding 20 metres."
+      },
+      {
+        "label": "K",
+        "text": "To withstand such storms, the barges will have anchors that are attached to swiveling \"mooring turrets\" under their bows. These will cause a barge to behave like a weather vane, always pointing into the wind. Since that is the direction waves come from, it will remain bow-on to those waves, giving it the best chance of riding out any storm that nature cares to throw at it. The barges' bows will also be built high, in order to cut through waves. This way, claims Mark Tipping of Lloyd's Register, a British firm that is advising on the plants' design, they will be able to survive a \"10,000-year storm.\""
+      },
+      {
+        "label": "L",
+        "text": "The South China Sea is also a busy area for shipping, so any floating power stations there will need to be able to withstand a direct hit by a heavy-laden cargo vessel travelling at a speed of, say, 20knots-whether that collision be accidental or the result of hostile action. One way to do this, says Chen Haibo, a naval architect working on the problem at Lloyd's Register's Beijing office, is to fit the barges with crumple zones packed with materials such as corrugated steel and wood."
+      },
+      {
+        "label": "M",
+        "text": "Not everyone is delighted with the idea of marine nuclear power. Rashid Alimov, head of energy projects at Greenpeace Russia, an environmental charity, argues that offshore plants could be boarded by pirates or terrorists, be struck by an iceberg or might evade safety rules that are hard to enforce at sea. On July 21st Greenpeace scored a victory when Rosatom said that Akademik Lomonosov's nuclear fuel would be loaded in an unpopulated area away from St. Petersburg."
+      },
+      {
+        "label": "N",
+        "text": "That, though, is a pinprick(小范围). The future of marine nuclear power stations is more likely to depend on the future of nuclear power itself than on the actions of pressure groups such as Greenpeace. If, as many who worry about the climate-changing potential of fossil-fuel power stations think, uranium has an important part to play in generating electricity over coming decades, then many new nuclear plants will be needed. And if that does turn out to be the case, siting such plants out at sea may well prove a good idea."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "Compared with the atomic power stations at sea, inland ones cost much more.",
+        "answer": "C",
+        "explanation": "定位句指出，海上建造核电站要比陆地上建站更便宜。随后麻省理工大学的研究人员指出，海上发电站提供的电力价格将比陆地发电站便宜至少三分之一。题干是对定位句的同义转述，故选C)。"
+      },
+      {
+        "no": 37,
+        "statement": "Building floating power stations in the South China Sea must take into consideration the busy shipping there.",
+        "answer": "L",
+        "explanation": "定位句指出，南海是繁忙的航运海域，因此该区域任何浮动发电站都需要能承受高负载货船（比如以20 节的速度行驶）的直接撞击。题干中的the busy shipping 对应原文中的a busy area for shipping，故选L)。"
+      },
+      {
+        "no": 38,
+        "statement": "The demolition of an exhausted inland station still needs numbers of experts.",
+        "answer": "E",
+        "explanation": "定位句指出，当一座海上发电站寿终正寝时，可将其拖至专门的设施里安全拆解，而不需要再找一批工程师来拆除它。换言之，也就是内陆发电站需要专业人员进行拆毁，题干中的exhausted 对应原文中的came to the end of its useful life；numbers of experts 对应原文中的another lot of civil engineers，故选E)。"
+      },
+      {
+        "no": 39,
+        "statement": "One of the discrepancies between marine power stations and land-based power stations is that the former could be mass-produced.",
+        "answer": "B",
+        "explanation": "B)段指出，陆上发电站依赖土木工程技术建造的定制结构，每座都略有不同，在工程的不同阶段会有各种专家团队来来往往。海上发电站则可以在工厂批量建造，使用的即便不是流水线作业技术，也至少是造船厂的那类技术。题干是对定位句的概括总结，故选B)。"
+      },
+      {
+        "no": 40,
+        "statement": "Constructing marine reactors on the surface of the water in Russia is to be complete later this year.",
+        "answer": "F",
+        "explanation": "F)段指出，虽然海军集团的涉及目前尚未吸引客户，但是一个略微保守的海上反应堆设计方案--将它们固定在水面之上而非之下--即将在俄罗斯见到成效。首个此类反应堆\"罗蒙诺索夫院士\"号正在圣彼得堡的波罗的海造船厂内建造。据称，该反应堆已完成96%，将在今年稍晚些时候下水，并将于2019 年起开始发电。题干中的is to be complete…对应原文中的will be launched…，故选F)。"
+      },
+      {
+        "no": 41,
+        "statement": "Marine reactors at the surface cannot keep them from the storm like typhoons.",
+        "answer": "J",
+        "explanation": "J)段指出，公司试图把反应堆固定在海水中深到无法形成巨大海啸波的地方。因为如果漂浮在水面上，就不能帮助它们防范风暴。而南海的台风掀起的海浪可超过20 米。题干中的keep them from…对应原文中的save them from…，故选J)。"
+      },
+      {
+        "no": 42,
+        "statement": "Some Greenpeace organizations are against the construction of marine nuclear power stations and won success to some degree.",
+        "answer": "M",
+        "explanation": "定位段指出，不是所有人都赞同在海上建造核电站。有环保组织表示，海上核电站可能会遭遇海盗或恐怖分子的袭击，也可能遭遇冰山撞击，甚至会违反安全条例。而且在7 月21 日，环保组织还取得了一次胜利。题干中的won success 对应原文中的scored a victory，故选M)。"
+      },
+      {
+        "no": 43,
+        "statement": "Akademik Lomonosov will cost, in total, a lot less than similar power stations on land.",
+        "answer": "H",
+        "explanation": "H)段指出，建造并安装\"罗蒙诺索夫院士\"号总共花费4.8 亿美元，远少于在偏远陆地上建造一座能抵抗同等恶劣环境、规模相当的核电站的费用。题干中的cost…a lot less than 对应原文中的cost…far less than，故选H)。"
+      },
+      {
+        "no": 44,
+        "statement": "Dr. Chenais has participated in the construction of underwater reactor that provides energy for submarines.",
+        "answer": "D",
+        "explanation": "D)段指出，舍奈博士在该委员会主管小型核反应堆，在水下反应堆为潜水艇供电这类技术方面颇有经验。题干中的provides energy for submarines.对应原文中的powers submarines，故选D)。"
+      },
+      {
+        "no": 45,
+        "statement": "China is planning to construct twenty floating nuclear plants in the South China Sea.",
+        "answer": "I",
+        "explanation": "I 段指出，中国政府计划在本世纪二十年代建造20 座浮动核电站，其反应堆功率可达200 兆瓦。题干中的is planning to 对应原文中的intends…to，故选I)。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Amazon said it will cut prices on a range of popular goods as it completes its acquisition of Whole Foods, sending shares of rival grocers tumbling(跌倒，暴跌)on fears that brutal market share battles will intensify.\nAmazon's $ 13.7 billion purchase of Whole Foods, which will be completed on Monday, has been hanging over a brick-and-mortar(有实体的)retail sector unsure of how to respond to the world's biggest online retailer. Shares of Kroger, the biggest United States supermarket operator, closed down 8 percent, while Wal-Mart, the biggest US food seller, closed down 2 percent.\nAmazon said it will start selling Whole Foods brand products on its website, a move that sent down shares of packaged food sellers, including Kellogg. Amazon also said members of its $99-per-year Prime shopping club would eventually be rolled into Whole Foods' customer rewards program and be eligible for special offers and discounts. \"There was never any doubt that Amazon would lower prices, and even offer further discounts in-store to Prime members,\" said Baird Equity Research analyst Colin Sebastian.\nStarting on Monday, Amazon will cut prices on organic grocery staples such as bananas, avocados, brown eggs farmed salmon and tilapia, baby kale and lettuce, some apples, butter, and other products. Lowering prices could stem defections by price-sensitive Whole Foods shoppers and help the grocer shed its \"Whole Paycheck\" reputation for high prices that are generally 15 to 25 percent above rivals. It could also bring in new consumers who can then be urged to shop for food and other products online.\nThe planned price cuts would have been a tough sell to Whole Foods' investors, who had grown used to fat profits from the upscale chain, but are more in line with Amazon's broader strategy of sacrificing short-term profit for long-term market dominance. Amazon's willingness to take lower profit margins ups the ante(赌注)in the increasingly costly grocery price war.\nAdding Whole Foods benefits should help Amazon attract more shoppers to its successful Prime shceme, which features two-day shipping for eligible purchases and unlimited streaming of movies and TV shows. Amazon has more than 60 million Prime members, according to analyst estimates. Whole Foods has rolled out a loyalty program at its smaller, lower-priced 365 by Whole Foods chain, which offers members 10 oercent off more than 100 items in the stores. The program is still being tested in the main Whole Foods chain.\nBeyond that, some Whole Foods stores will get Amazon Lockers, where customers can receive online orders and make returns. John Mackey will remain chief executive of Whole Foods and the company will operate as a sucsidiary and continue to be headquartered in Austin, Texas, the companies said on Thursday.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "What can we learn about “Whole Foods”?",
+          "options": {
+            "A": "It is purchased by Amazon at a high price.",
+            "B": "It threatens the profits of the physical stores.",
+            "C": "It mainly sells high-quality products online.",
+            "D": "It is one of the biggest packaged food sellers."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的\"Whole Foods\"定位到原文各个相关段落。详解：事实细节题。本题考查与全食超市相关的信息。由第二段第一句可知，亚马逊将于周一完成对全食超市的收购，斥资高达137 亿美元，可见这次的收购金额巨大，故A)为答案。B)\"它威胁到实体商店的利润\"是对原文第二段第一句后半部分的曲解，原文提到亚马逊的收购举措令传统实体店感到不安，而不是说全食超市，故排除；C)\"它主要在线销售高品质产品\"，原文第三段首句提到亚马逊将在线销售全食超市的品牌产品，至于全食超市自己的销售渠道和主要产品，原文并未明示，故排除；D)\"它是最大的包装食品销售商之一\"，原文第三段第一句提到亚马逊在线销售全食超市的品牌商品将影响大的包装食品销售商，而并非说全食超市是包装食品销售商，故排除。"
+        },
+        {
+          "no": 47,
+          "stem": "What may be the impact of the price cutting policy of Amazon?",
+          "options": {
+            "A": "Causing defections of shoppers.",
+            "B": "Starting a new round of price wars.",
+            "C": "Increasing Amazon’s annual sales.",
+            "D": "Attracting more target customers."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的price cutting policy 定位到原文第四段最后两句。详解：推理判断题。本题考查亚马逊降价政策的影响。定位段最后两句指出，亚马逊的降价政策可以帮助其摆脱原先高价位的名声，这样还可能会吸引一些之后在线采购食品和其他产品的新客户，可见降价举措的影响之一是吸引更多的目标客户，故答案为D)。A)\"导致买家叛离\"与原文定位段第二句的意思相反，原文的意思是降价可以防止买家叛离，故排除；B)\"引发新一轮的价格战\"在原文中没有依据，故排除；C)\"增加亚马逊的年度销售额\"，第五段明确指出降价虽然可能对长期市场主动权有利，但是会影响短期内的利润空间，可见此举并不一定会增加亚马逊的年度销售额，故排除。"
+        },
+        {
+          "no": 48,
+          "stem": "In the passage, “a tough sell”(Line 1, Para.5)is closest in meaning to________.",
+          "options": {
+            "A": "impossible to profit",
+            "B": "eager to sell out",
+            "C": "reluctant to invest",
+            "D": "hard to accept"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的\" a tough sell\" 和Line 1、Para .5 定位到原文第五段第一句。详解：语义理解题。本题考查熟词在特定语境中的意思。定位句提到，计划降价政策对于全食超市的投资者们而言可能是\" a tough sell\"，并在后半句中解释他们已经习惯了高端连锁的丰厚利润了，因此推知，降价所导致的利润缩减对于他们而言可能是难以接受，故答案为D)。A)\"不可能盈利\"，根据定位段中最后一句可知，虽然利润空间减少，但是并非不能盈利，该项与原文不符，故排除；B)\"急于售出\"在原文中并未提及，故排除；C)\"不愿意投资\"有关投资的问题在定位段中没有提及，故排除。"
+        },
+        {
+          "no": 49,
+          "stem": "Except for cutting prices, what else marketing program will Amazon introduce?",
+          "options": {
+            "A": "Seasonal discounts.",
+            "B": "Well-rounded member benefits.",
+            "C": "Improved customer services.",
+            "D": "Shorter period of shipping."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的cutting prices 和marketing program 定位到原文第三段最后两句和第六段第一句。详解：事实细节题。本题考查亚马逊对全食超市收购后销售策略调整的相关信息。文章从第三段开始直至文末都在介绍亚马逊收购全食超市后进行的策略调整。其中包括降价政策，除此之外，第三段第二句提到，亚马逊的每年99 美元尊享购物俱乐部会员将会被纳入全食超市的顾客回馈体系，可以享受到特殊货品和折扣；第六段第一句也指出，尊享会员可以享有购物两天发货以及观赏媒体节目等福利。可见，除了降价以外，亚马逊的销售策略是以提供会员福利为主的，故答案为B)。A)\"季节性打折\"，虽然原文第三段提到了打折，但这主要是针对会员的，并非季节性打折，故排除；C)\"改善的顾客服务\"是对定位的曲解，这些服务和优惠都是针对会员的，并非一般客户，故排除；D)\"更短的送货期\"，原文第六段第一句虽然提到了会员有两日内发货的特权，但是并没有从整体上说送货期是否会缩短，故排除。"
+        },
+        {
+          "no": 50,
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "The fierce market battles in food sales industry.",
+            "B": "Market reaction to the merge of online sellers.",
+            "C": "The acquisition and reform of Whole Foods.",
+            "D": "Market prospect after Amazon’s acquisition."
+          },
+          "answer": "C",
+          "explanation": "定位：本题的解答需综合全文信息。详解：主旨大意题。本题考查对文章主旨的把握。文章前两段陈述了主要事件，即亚马逊斥巨资收购全食超市，并介绍了此举在同行中的影响。随后，从第三段开始，作者介绍了亚马逊在收购完成后，对全食超市的销售策略进行调整的一些计划，包括降价和提升会员服务等。综合全文，主要讲述的是亚马逊对全食超市的收购及其对该公司的改革，故答案为C)。A)\"食品销售行业激烈的市场大战\"说法过于笼统，且文章对市场竞争的陈述并不占主要篇幅，故排除；B)\"市场对合并在线销售商的反应\"只涉及文章的前两段，且将亚马逊对全食超市的收购说成是合并在线销售商也不确切，故排除；D)\"亚马逊收购后的市场前景\"在文中并没有进行明确的陈述，故排除。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "The 17 trillion US gallons of rain, roughly 26m Olympic swimming pools, dumped on Texas by Hurricane Harvey has set a new high for a tropical system in the US, but it is unlikely to last long as rising man-made emissions push global climate deeper into uncharted territory.\nImages of flooded streets in Texas are mirrored by scenes of inundated(洪泛的)communities in India and Bangladesh, the recent mudslides in Sierra Leone and last month's deadly overflow of a Yangtze tributary(支流)in China. In part, these calamities are seasonal. In part, the impact depends on local factors. But scientists tell us such extremes are likely to become more common and more devastating as a result of rising global temperatures and increasingly intense rainfall.\nOur planet is in an era of unwelcome records. For each of the past three years, temperatures have hit peaks not seen since the birth of meteorology(气象学),and probably not for more than 110,000 years. The amount of carbon dioxide in the air is at its highest level in 4m years. This does not cause storms like Harvey-there have always been storms and hurricanes at this time of year along the Gulf of Mexico-but it makes them wetter and more powerful.\n\"For large countries like the United States, we can expect further rainfall records-and not just for hurricanes,\" said Friederike Otto, deputy director of the Environmental Change Institute at the University of Oxford. This is part of a wider trend. \"For the globe, we'll see heat and extreme rainfall records fall for the foreseeable future,\" she predicted. She cautioned that the situation is likely to be different from country to country. Many factors are involved, but human impact on the climate has added to the tendency for more severe droughts and fiercer storms.\nA key focus now is whether climate change is connected to the \"stalling\" of storms. In the US, hurricanes usually move inland and diminish in power as they get further from the sea. Harvey, however, was stationary for several days-which is the main factor in its rainfall record.\nScientists have said this may be the single biggest question posed by Harvey. Researchers have recently identified a slowdown of atmospheric summer circulation in the mid-latitudes as a result of strong warming in the Arctic. But such studies of pressure patterns need more powerful analytical tools, including supercomputers.\nIn the US, however, such research has become highly politicized. President Donald Trump has announced that the US will pull out of the Paris climate treaty and cut funding for related research. \"It shouldn't be a political matter to try to understand how much more frequent events like Harvey will become in the future,\" said Tim Palmer, a professor at the University of Oxford. \"It appalls me how basic science has become involved in politics like this.'",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "What can we learn about Hurricane Harvey?",
+          "options": {
+            "A": "It destroyed about 26m Olympic swimming pools.",
+            "B": "It brought a record-breaking amount of rainfall.",
+            "C": "It was soon put to an end by climate change.",
+            "D": "It also brought unprecedented disasters to Asia."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的Hurricane Harvey 定位到原文第一段。详解：事实细节题。本题考查关于飓风哈维的信息。由定位段可知，飓风哈维给德克萨斯州带来了大量的降水，创下了美国热带天气的新高，可见其降水量是破纪录的，故答案为B)。A)\"大约破坏了2,600 万个游泳池\"是对定位段的曲解，原文是说带来的降水相当于2,600 万个奥运会游泳池的水量，故排除；C)\"气候变化很快令期结束\" 与原文内容相反，故排除；D)\"它给亚洲带来了前所未有的灾害\"是对第二段第一句的曲解，该句提到的在印度、 孟加拉和中国等亚洲国家发生的水灾只是在破坏性上与哈维相似，并非是哈维带来的，故排除。"
+        },
+        {
+          "no": 52,
+          "stem": "The disasters mentioned in Para. serve as examples to show that______.",
+          "options": {
+            "A": "disasters in different areas share high similarity",
+            "B": "most of the worldwide calamities are seasonal",
+            "C": "extreme weathers are becoming more common",
+            "D": "rising temperatures cause more intense rainfall"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的Para.2 定位到原文第二段。详解：推理判断题。本题考查作者列举近期一些重大灾害的目的。作者在第一段中着重介绍了哈维的强度和破纪录的雨量，而定位段中转而介绍了近期其他地区的同类灾害，并在定位段末句中指出，科学家警告人们这样的极端天气可能会变得更加普遍且破坏性更强，可推知作者列举之前的例子就是为了给这个论断提供佐证，故答案为C)。A)\"不同地区的灾害具有高度的相似性\"，作者在文中并没有进行比较，也没有说明这些灾害之间相似性是否很高，故排除；B)\"世界范围内的大多数灾害都是季节性的\"，作者在列举这些灾害后指出，这些灾害是季节性的，其影响取决于当地因素，但在这两句话之前都加上了\"某种程度上讲\"，说明作者要陈述的观点并不在此，故排除；D)\"温度升高引起降水增强\"是对定位段末句的曲解，原文是指气温升高和降雨量不断增大是极端天气增多的原因，并没有说这两者之间是否存在因果关系，故排除。"
+        },
+        {
+          "no": 53,
+          "stem": "Which of the following statements may Otto agree with?",
+          "options": {
+            "A": "Storms and hurricanes have been getting stronger and wetter.",
+            "B": "More extreme temperatures and rainfall may come in future.",
+            "C": "It is not clear what factors may be involved in climate change.",
+            "D": "Hurricanes in the US tend to come into being in inland areas."
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的人名关键词Otto 定位到原文第四段前三句。详解：推理判断题。本题考查对奥托的观点的理解。定位段第一句提到，奥托认为在美国这样的大国，还会出现更高的降雨记录，而随后一句中继续论述称，在可预知的未来，全球范围内酷暑和极端降雨记录还会刷新，可见她认为从现在开始，可能会出现更多的极端气温与降水，故答案为B)。A)\"风暴和飓风将会变得更加剧烈和湿润\" 是作者在第三段的论述，但文章并没有依据能说明奥托是否赞同这个看法，故排除；C)\"目前尚不清楚气候变化与哪些因素有关\"，定位段末句说到极端天气与众多因素有关，但并没有说人类对这些因素不了解，故排除；D)\"美国的飓风往往在内陆地区生成\"是对第五段第二句的曲解，原文是说美国飓风会转移至内陆，而不是在内陆生成，故排除。"
+        },
+        {
+          "no": 54,
+          "stem": "It is suggested that the root cause of the “stalling” of storms might be______.",
+          "options": {
+            "A": "varied pressure patterns",
+            "B": "warmer ocean currents",
+            "C": "improper human activities",
+            "D": "slower atmospheric circulation"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的\"stalling\"of storms 定位到原文第五段第一句。详解：推理判断题。本题考查对异常天气产生原因的分析。定位句提体到，气候变化可能与风暴的\"驻留\"有关，第六站第二句说明，中纬度地区夏季气流环境的原因就是北冰洋的升温，而第四段末句指出，尽管极端天气可能与诸多因素有关，但是人类活动对气候的影响加重了灾害。由此可推知，风暴\"驻留\"造成极端天气的现象，其根本原因有可能就是不恰当的人类活动，故答案为C)。A)\"改变的气压结构\"，根据第六段可知，风暴驻留就是一种大气压结构的变化，不是其根本原因，故排除；B)\"更加温暖的洋流\"是其直接原因，并非根本原因，故排除；D)\"更迟缓的大气循环\"也就是作者所说的夏季气流缓滞或者是风暴的\"驻留\"，并非其成因，故排除。"
+        },
+        {
+          "no": 55,
+          "stem": "What is the scientific community’s response to President Trump’s announcement?",
+          "options": {
+            "A": "Quite critical.",
+            "B": "Pretty favorable.",
+            "C": "Rather indifferent.",
+            "D": "Slightly Skeptical."
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的President Trump 定位到原文最后一段第二句。详解：观点态度题。本题考查科学界对特朗普总统有关退出巴黎气候协定并减少研究经费的反应。定位句提到，特朗普总统已经宣布美国将退出巴黎协定，并且减少相关研究的基金，而学术界对此的看法主要从作者在最后一段引用的学者帕尔默的话中可以推知，帕尔默说研究天气变化不应该是一个政治事件，并认为基础科学卷入政治之中令人寒心。可见，学术界对特朗普总统的决定持批评态度，故答案为A)。同时排除B)\"十分赞同\"、C)\"相当冷漠\"和D)\"有些怀疑\"。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "中国数千年的传统文化对于当代的年轻人来说是一笔宝贵的财富。它既体现在百花齐放的政治学和哲学之中，也融入在精美绝伦的手工制品之内。当代中国正以一种史无前例的速度急速发展，它急需寻找其独特的文化根基，同时它又需要中国人对自己的传统文化建立起信心和自豪感。此外，传统文化中蕴含的先贤之道可以帮助我们解决旷日持久的棘手问题。儒家（Confucius）的伦理学教会我们三省吾身的同时又要尊敬别人，而墨家（Mencius）的兼爱理论可以用来打破今日国际上的战争僵局。",
+    "reference": "The millennia traditional Chinese culture is a precious asset to today's young generation. It is not only embodied in the flowering politics and philosophies but also in the exquisite handicrafts. As nowadays China develops at an unprecedented rate, it desperately calls for its citizens to seek its unique cultural roots as well as profound pride and confidence in its own traditional culture. Besides, the wisdom of ancestors in our traditional culture can definitely solve the thorny problems which exist for a long time. The ethics of Confucius teach us to introspect ourselves three times per day while holding respect for others; the benevolence of Mencius can be used to break the ice of today's warring deadlock.",
+    "analysis": "1.第二句中的\"百花齐放\"可以译为flowering；\"精美绝伦\"可以译为exquisite 或者delicate。2.第三句中，\"以……速度\"可译为at the rate/speed of …或at a(n)…rate/speed。同时，此句中汉语的并列句在英语中通常用as well as 来表述。3.第四句中，\"先贤之道\"可以译为the wisdom of ancestors;\"棘手问题\"可译为thorny problems；\"旷日持久\"可以用定语从句来翻译。4.第五句中，\"打破僵局\"可以译为break the ice。"
+  }
+}

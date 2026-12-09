@@ -1,0 +1,618 @@
+{
+  "id": "mock-05",
+  "kind": "mock",
+  "title": "新东方模拟卷05",
+  "audio": "audio/CET6_模拟卷05_听力.mp3",
+  "writing": {
+    "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on social skills. Your essay should include the importance of social skills and measures to be taken to cultivate social skills. You are required to write at least150 words but no more than 200 words.",
+    "model": "My View on Social Skills\nAs the saying goes, \"The pleasure of association is the base of life.\" The simple quotation from one of the greatest French scientists, Andre Maurois, teaches us the importance of social skills, which are regarded as the most vital among all the important skills of human beings, especially in the workplace. Statistics show that one's career success depends heavily on his or her social skills. Those who possess excellent social skills are more likely to promote an easy-going relation with their partners, which naturally result in a successful career.\nGiven that social skills play such an essential role in our work, what should we do to cultivate this spirit? On the one hand, the key to good social skills is definitely the ability to listen to our interlocutor, which lays the foundation of cooperation with others. On the other hand, to reach a high level of interpersonal relationship, it is advisable for us to put ourselves in others' shoes andunderstandthem,whichcanhelpusclearupthe misapprehensions that hinder our work.\nAll in all, one's performance at the workplace is closely related to efficient social skills. If we are to succeed in career, we must improve our social skills.",
+    "analysis": "①②由名言警句开篇，并解释其含义，从而提出\n本文的写作主题--社交能力的重要性。③④阐述社交能力对一个人工作的重要性-- 和谐的人际关系有助于事业的成功。⑤由问句引出下文讨论的主要内容--提高社交能力的方法。⑥⑦从两个方面阐释提高社交能力的方法-- 做一个倾听者和站在他人的角度思考问题。⑧⑨再次强调社交能力的重要性，并要求我们提高自己的社交能力。\n加分亮点quotation 引言statistics 数据promote 促进essential 关键的cultivate 培养interlocutor 对话者lays the foundation of 为……奠定基础\nput ourselves in others' shoes 设身处地，将心比心clear up 清除misapprehensions 误会"
+  },
+  "listening": [
+    {
+      "no": 1,
+      "options": {
+        "A": "A car accident.",
+        "B": "An earthquake.",
+        "C": "A train accident.",
+        "D": "A plane accident."
+      },
+      "answer": "A",
+      "explanation": "【题干】What was the accident?\n【原文定位】It was a nose-to-tail car accident, and it was really terrible. W: Oh, my gosh!"
+    },
+    {
+      "no": 2,
+      "options": {
+        "A": "He gave the man some water to drink.",
+        "B": "He called the ambulance immediately.",
+        "C": "He called the police first.",
+        "D": "He gave the man first aid."
+      },
+      "answer": "D",
+      "explanation": "【题干】What did Mike do to help the injured man?\n【原文定位】M: I put his head on the higher position to stop bleeding from his nose, and then I asked others to give those shocked passengers some drinks to ease their minds. W: You were like the savior to them."
+    },
+    {
+      "no": 3,
+      "options": {
+        "A": "Those who are suffering from choking.",
+        "B": "Those who are suffering from minor scratches.",
+        "C": "Those who are suffering from cancer.",
+        "D": "Those who are suffering from diabetes."
+      },
+      "answer": "A",
+      "explanation": "【题干】In an accident, who should be given first aid?\n【原文定位】M: Some people who have been injured or are in physiological distress due to choking, a heart attack, allergic reactions, drugs or other medical emergencies. W:Oh, I see."
+    },
+    {
+      "no": 4,
+      "options": {
+        "A": "It may cure the disease.",
+        "B": "It may one from punishment.",
+        "C": "It may save one’s life.",
+        "D": "It may help one escape unhurt."
+      },
+      "answer": "C",
+      "explanation": "【题干】What is the importance of first aid?\n【原文定位】M: Yes, following correct first aid procedures can be the difference between life and death. Questions 1 to 4 are based on the conversation you have just heard."
+    },
+    {
+      "no": 5,
+      "options": {
+        "A": "It has got its name from a style of architecture.",
+        "B": "It has got its name from a kind of music.",
+        "C": "It has got its name from a tribe named Goths.",
+        "D": "It has got its name from a special art."
+      },
+      "answer": "C",
+      "explanation": "【题干】What do we learn about the origin of Gothic literature?\n【原文定位】M: You are partially right.The word \"Gothic\" means quite a number of things by this day. It could mean a particular style of art, be it in the form of novels, paintings, or architecture."
+    },
+    {
+      "no": 6,
+      "options": {
+        "A": "Priests and worshipers.",
+        "B": "Some non-human entities.",
+        "C": "Kings and knights.",
+        "D": "Successful businessmen."
+      },
+      "answer": "B",
+      "explanation": "【题干】Which theme will appear in Gothic literature?\n【原文定位】For example, demons, devils, witches and angels often appear in Gothic stories. Moreover, the Faust subject is another popular theme."
+    },
+    {
+      "no": 7,
+      "options": {
+        "A": "Because mankind is always in search of fame.",
+        "B": "Because mankind is greedy for gold and youth.",
+        "C": "Because mankind is after forbidden knowledge.",
+        "D": "Because mankind believes that they can achieve everything."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why is Faust subject a popular theme in Gothic literature?\n【原文定位】M: It means sine men are forever in pursuit of forbidden knowledge or power, they are doomed to fail in the end. W: I see."
+    },
+    {
+      "no": 8,
+      "options": {
+        "A": "The narrative spirals towards the hidden truth.",
+        "B": "The narrative directly reveals the truth.",
+        "C": "The narrative is often a third-person narrator.",
+        "D": "The narrative often hides his own secrets."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is special about the narrative technique of Gothic literature?\n【原文定位】The story is frequently told through a series of secret manuscripts or multiple tales, each revealing a deeper secret, so the narrative gradually spirals inward towards the hidden truth. The narrator is often a first-person narrator forced to tell the story to a fascinated listener."
+    },
+    {
+      "no": 9,
+      "options": {
+        "A": "An 81-year-old Japanese woman’s technical life.",
+        "B": "An introduction to a traditional art in Japan.",
+        "C": "How exercise is linked to health.",
+        "D": "How to delay aging process."
+      },
+      "answer": "A",
+      "explanation": "【题干】What is this passage mainly about?\n【原文定位】Section B Passage One One Japanese woman has proved that age really is just a number. Masako Wakamiya learned how to use a computer at the age of 60 and now, at 81-year-old, she has released an app that shows people how to properly display traditional dolls for Hinamatsuri."
+    },
+    {
+      "no": 10,
+      "options": {
+        "A": "Because she is fond of new inventions.",
+        "B": "Because she is interested in preserving Japanese traditions.",
+        "C": "Because she is keen on technology and communication.",
+        "D": "Because she is good at keeping healthy."
+      },
+      "answer": "C",
+      "explanation": "【题干】Why does Wakamiya call herself ICT missionary?\n【原文定位】However, she is showing others that not all elderly individuals are afraid of technology and refers to herself as an ICT missionary, which stands for \"information\" \"communication\" and \"technology.\" Wakamiya bought her first computer at the age of 60 and joined an online computer club to become more familiar with the technology-but this was after she set up and connected the computer to the Web on her own. After learning more about computers, Wakamiya came up with an Excel art that fills the cells with different functions that create patterns that produce colorful works of art-and now she is designing her own apps."
+    },
+    {
+      "no": 11,
+      "options": {
+        "A": "Keeping doing exercise.",
+        "B": "Playing computer games.",
+        "C": "Surfing the Internet.",
+        "D": "Having regular physical examination."
+      },
+      "answer": "C",
+      "explanation": "【题干】What seems to be quite effective in keeping brain power in the elderly?\n【原文定位】A team at the Mayo Clinic in Arizona linked numerous activities with preserving brain power in the elderly-but logging on seems particularly effective. Questions 9 to 11 are based on the passage you have just heard."
+    },
+    {
+      "no": 12,
+      "options": {
+        "A": "Teaching non-native English learners.",
+        "B": "Providing various teaching methods to English teachers.",
+        "C": "Accepting more non-native English speaking students into kindergarten.",
+        "D": "Encouraging young students to spend more time learning English."
+      },
+      "answer": "A",
+      "explanation": "【题干】What did US Education Secretary consider as an important issue?\n【原文定位】Passage Two The US government's top education official wants schools to do a better job teaching students whose first language is not English. US Education Secretary John King said the issue is important."
+    },
+    {
+      "no": 13,
+      "options": {
+        "A": "There are more schools for Spanish-speaking students.",
+        "B": "More Spanish-speaking students think about going to college.",
+        "C": "The number of Spanish-speaking high school graduates has increased.",
+        "D": "More Spanish-speaking students can graduate from college."
+      },
+      "answer": "C",
+      "explanation": "【题干】What proves the recent progress mentioned by the US Education Secretary?\n【原文定位】MostEnglishlearnersarrivefromacountrythatspeaksanotherlanguage,orhaveparentsfroma non-English-speaking country: There has been progress in recent years, King said. He noted Spanish-speaking students are graduating from high school and attending college at higher rates than ever before."
+    },
+    {
+      "no": 14,
+      "options": {
+        "A": "It attracts the federal’s attention to the issue.",
+        "B": "It makes federal money more accessible.",
+        "C": "It leads to better working conditions of teachers.",
+        "D": "It raises the number limit of new programs."
+      },
+      "answer": "B",
+      "explanation": "【题干】How can the Every Student Succeeds Act help?\n【原文定位】\"But in too many places across the country, English learners get less access to quality teachers, less access to advanced coursework, less access to the resources they need to succeed,\" King said.King said a new federal law called the Every Student Succeeds Act can help. It allows school districts more ways to use federal money to improve programs for English learners."
+    },
+    {
+      "no": 15,
+      "options": {
+        "A": "Allowing them longer time to master the language.",
+        "B": "Teaching them reading and math in their native language.",
+        "C": "Using both English and their native language when teaching.",
+        "D": "Making them proficient in English before teaching them other subjects."
+      },
+      "answer": "C",
+      "explanation": "【题干】What may do good to English learners according to Kelly Gonez?\n【原文定位】Kelly Gonez is a policy adviser at the Department of Education. She said research shows giving instruction in two languages, English and the student's native language, is better for English learners."
+    },
+    {
+      "no": 16,
+      "options": {
+        "A": "Most people love reading books on smartphones.",
+        "B": "Most people love reading The New York Times.",
+        "C": "Most people still love printed books.",
+        "D": "Most people have changed their taste for printed books."
+      },
+      "answer": "C",
+      "explanation": "【题干】What does the speaker say about people's reading habit?\n【原文定位】Section C Recording One The New York Times just reported that even though more people are reading books on their smartphones, our taste for printed books hasn't diminished. In fact, most people prefer them."
+    },
+    {
+      "no": 17,
+      "options": {
+        "A": "Visit a magnificent Gilded Age Manhattan library.",
+        "B": "Spend much time in book stores of all kinds.",
+        "C": "Borrow a lot of books from libraries.",
+        "D": "Buy a lot of books from book stores."
+      },
+      "answer": "A",
+      "explanation": "【题干】What did the speaker prefer to do when he was a kid?\n【原文定位】Physical books take me back to the joy of being a kid with my first library card in a magnificent Gilded Age Manhattan library. They also remind me of great times spent in book stores of all kinds in cities I've travelled to here and abroad."
+    },
+    {
+      "no": 18,
+      "options": {
+        "A": "He is a librarian.",
+        "B": "He is an author.",
+        "C": "He is a businessman.",
+        "D": "He is a bookseller."
+      },
+      "answer": "B",
+      "explanation": "【题干】What can we learn about the speaker?\n【原文定位】Then there's the fact that as an author, I don't just underline or star passages in my books, I make lengthy comments for myself which I sometimes reference at the front of the book, and I can't do that in the same way with an e-book. But the key element is immersion."
+    },
+    {
+      "no": 19,
+      "options": {
+        "A": "Those who can show their love romantically.",
+        "B": "Those who can speak American English.",
+        "C": "Those who can speak more than one language.",
+        "D": "Those who can learn a new language quickly."
+      },
+      "answer": "C",
+      "explanation": "【题干】According to the survey, what kind of people are more attractive?\n【原文定位】Apparently, 71% of Americans and 61% of Britons believe speaking more than one language makes a person seem more attractive. Of 3,000 English speakers polled in the US and the UK, nine out of ten admitted they'd learn a new language in pursuit of love."
+    },
+    {
+      "no": 20,
+      "options": {
+        "A": "About one in four.",
+        "B": "About one in eight.",
+        "C": "About nine out of ten.",
+        "D": "About two-thirds."
+      },
+      "answer": "A",
+      "explanation": "【题干】What percentage of Americans and Britons think being monolingual blocks their professional development?\n【原文定位】And moving from the bedroom to boardroom, about one in four Americans and Britons think that being monolingual has held them back professionally. So it's probably no surprise that one in eight confessed to having exaggerated their language skills on a resume."
+    },
+    {
+      "no": 21,
+      "options": {
+        "A": "The one that has similar pronunciation with their mother tongue.",
+        "B": "The one that has similar spelling with mother tongue.",
+        "C": "The one that has similar grammar with their mother tongue.",
+        "D": "The one that is part of the same family as their mother tongue."
+      },
+      "answer": "D",
+      "explanation": "【题干】What language is easier for people to learn?\n【原文定位】\"If the language you are learning is part of the same family as your mother tongue, it is generally much easier to access.\" Theoretically, English speakers should therefore be more comfortable with Germanic languages like German or Dutch, as both are historically very close to English. However, familiarity picked up in everyday life or in the classroom makes a big difference, which is why Americans feel at ease with Spanish and Brits with French-both romantic languages."
+    },
+    {
+      "no": 22,
+      "options": {
+        "A": "Its use of a special pronunciation.",
+        "B": "Its use of the Cyrillic alphabet system.",
+        "C": "Its use of a totally different spelling.",
+        "D": "Its use of too many grammatical rules."
+      },
+      "answer": "B",
+      "explanation": "【题干】What makes Russian difficult to learn?\n【原文定位】\"What makes it difficult, however, is that it uses the Cyrillic alphabet, which is a big hurdle for beginners, and it also has a different grammar structure to English.\" Questions 19 to 22 are based on the recording you have just heard. Recording Three Welcome to the third lecture in our series on having a baby."
+    },
+    {
+      "no": 23,
+      "options": {
+        "A": "Favorable.",
+        "B": "Doubtful.",
+        "C": "Critical.",
+        "D": "Reserved."
+      },
+      "answer": "B",
+      "explanation": "【题干】What is parents' attitude towards the new research?\n【原文定位】The claim may be met with skepticism by virtually everyone who has experienced the sleep-deprivation and stress of bringing up a child, but the scientists behind the major study are sure that parenthood may well be the secret to a longer life. The findings apply to men and women, the researchers claim, although fathers saw their life expectancy increase more than mothers."
+    },
+    {
+      "no": 24,
+      "options": {
+        "A": "Women are likely to have a longer life expectancy than men because of parenthood.",
+        "B": "Men’s life expectancy increases more than women because of parenthood.",
+        "C": "Women can expect to live 18 months longer than men because of parenthood.",
+        "D": "Men can expect to live 2 years longer than women because of parenthood."
+      },
+      "answer": "B",
+      "explanation": "【题干】What do we learn about the life expectancy of men and women from the new research?\n【原文定位】The findings apply to men and women, the researchers claim, although fathers saw their life expectancy increase more than mothers. Swedish health experts tracked 1.5 million people and found those who had at least one child had a greater life expectancy."
+    },
+    {
+      "no": 25,
+      "options": {
+        "A": "Married women.",
+        "B": "Married men.",
+        "C": "Unmarried women.",
+        "D": "Unmarried men."
+      },
+      "answer": "D",
+      "explanation": "【题干】Who will benefit more from having children?\n【原文定位】Both married and non-married couples benefited from having children, though unmarried people-and particularly men-seemed to enjoy a stronger result, the research showed. This may suggest that unmarried people rely on their children more for support, whereas married couples are also supported by their partner."
+    }
+  ],
+  "cloze": {
+    "passage": "If you had to guess the organ that has undue influence on your emotions, your mood, even your choices, what would you guess? The brain? Sure, but what else? The heart-that__26__seat of the soul? Not quite. The stomach? You're getting warmer. Would you believe it's the trillions of bacteria-the microbiota(微生物群)-than live in your gut. The gut includes the large intestine and small intestine, __27__ known as the gastrointestinal tract, but commonly called the gut. Each of us__28__up to four and a half pounds of bacteria around in our guts at any given time. More than 100 trillion microbes live down there. That's as many cells as make up the rest of your body. Now, this crowd is mostly good guys, and they do important work, to the extent that some scientists__29__classifying these collective microbiota as its own__30__. Aside from helping digest our food, they protect us from disease, neutralize some of the toxic by-products of the__31__process, and make it harder for bad bacteria to set up shop. In short, your gut does way more than just digest everything from Cheetos to Camembert. But it turns out gut bacteria may also__32__how we feel. Who knew the next__33__in mental well-being would lead right to the toilet? With that lively__34__in mind, we know here are various ways our microbiota are__35__to our mental health.",
+    "bank": {
+      "A": "advocate",
+      "I": "gathers",
+      "B": "affect",
+      "J": "image",
+      "C": "attached",
+      "K": "irreplaceable",
+      "D": "carries",
+      "L": "mythical",
+      "E": "collectively",
+      "M": "notoriously",
+      "F": "connected",
+      "N": "organ",
+      "G": "digestive",
+      "O": "result",
+      "H": "frontier"
+    },
+    "questions": [
+      {
+        "no": 26,
+        "answer": "L",
+        "explanation": "空格位于that 之后，名词seat 之前，故应填入形容词作seat 的定语。根据空格所在句上下文，心脏是灵魂所在处，但其实这只是传说中的、虚构的，是过去人们认识上的谬误，故空格处应填入L)mythical\"神话的，虚构的\"。"
+      },
+      {
+        "no": 27,
+        "answer": "E",
+        "explanation": "空格位于过去分词known 引出的独立结构之中，用于修饰known，故应填入副词作状语。空格前列举了大肠和小肠，并说它们______称为gut，故空格处应填入E)collectively\"共同地，集体地\"。"
+      },
+      {
+        "no": 28,
+        "answer": "D",
+        "explanation": "空格位于主语Each of us 之后，句子没有谓语，故应填入动词做谓语，且应使用动词第三人称单数形式。该句意为\"在我们的肠子里，每个人在任何时间内都_______多达4.5 磅的细菌\"，由此推出谓语动词含有\"携带\" 的意思，故空格处应填入D)carries\"携带，带着\"。"
+      },
+      {
+        "no": 29,
+        "answer": "A",
+        "explanation": "空格位于名词scientists 之后，动名词classifying 之前，故应填入动词作谓语，且应使用动词原形。上文提到这些细菌大多数都是对身体积极有益的，下文说要将这些微生物群进行某种分类，可知此处的动词应该是表明态度的，故空格处应填入A)advocate\"提倡，主张\"。"
+      },
+      {
+        "no": 30,
+        "answer": "N",
+        "explanation": "空格位于its own 之后，故应填入名词作介词as 的宾语。上文提到很多肠内的微生物都是有益身体健康的，再加上空格之前的its own，可知空格处应填入N)organ\"器官\"，指这些微生物可被当成自己的器官来看待。"
+      },
+      {
+        "no": 31,
+        "answer": "G",
+        "explanation": "空格位于定冠词the 和名词process 之后，故应填入形容词作定语，从上文中的Aside from helping digest our food 和下文中的more than just digest everything 可知，作者此处主要谈及消化过程中微生物的作用，故空格处应填入G)digestive\"消化的，助消化的\"。"
+      },
+      {
+        "no": 32,
+        "answer": "B",
+        "explanation": "空格位于情态动词may 和宾语从句how we feel 之间，故应填入动词原形作谓语。文章第一句就提到器官会影响人们的情绪，由其中的influence 易推知此处应使用其近义词，空格处应填入B)affect\"影响\"。"
+      },
+      {
+        "no": 33,
+        "answer": "H",
+        "explanation": "空格位于定冠词the 和形容词next 之后，且动词knew 之后的从句中缺少主语成分，故应填入名词作主语。上文提到肠子对人们的情绪有影响，所以作者说，谁曾想到心理健康的新领域会转移至卫生间呢，这是一种幽默的说法，故空格处应填入H)frontier\"前沿，领域\"。"
+      },
+      {
+        "no": 34,
+        "answer": "J",
+        "explanation": "空格位于形容词lovely 之后，且介词With 之后缺宾语，故应填入名词作介词的宾语。上文调侃说关于心理健康的新领域要转移到卫生间去了，此处作者继续幽默的说法，说这是一副可爱的画面，故空格处应填入J)image \"影响，形象\"。"
+      },
+      {
+        "no": 35,
+        "answer": "F",
+        "explanation": "空格位于助动词are 和介词to 之间，且空格所在的从句中谓语成分不完整，故应填入动词，且应使用过去分词形式，构成被动语态。本段中作者继续强调肠内微生物群与我们的情绪密切相关，考虑到其后的介词to，故空格处应填入F)connected\"连接，联合'."
+      }
+    ]
+  },
+  "matching": {
+    "title": "Is Nutritious Food Really Pricier, and, If so, Is That Really the Problem?",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Nobody disagrees: We Americans eat badly. We eat too many calories, too much highly processed food and not nearly enough vegetables. Why is that? Ask the question, and you get a lot of answers, which is appropriate for a lot of answers, which is appropriate for a matter as complex as a country's diet. But one of the answers that bubbles to the top almost every time is that nutritious food just costs more. Does it? There are two relevant questions here. The first is empirical: Is healthful food more expensive? The second is behavioral: Is cost what stands between people and a better diet?"
+      },
+      {
+        "label": "B",
+        "text": "By one very straightforward measure, healthful eating does indeed cost more. If you look at cost per calorie, nutrient-dense vegetables and fruits cost far more on average, than the ubiquitous( 普遍存在的) ， nutrition-sparse sources of calories: refined grains(细粮)，sugar and vegetable oil."
+      },
+      {
+        "label": "C",
+        "text": "The fact that vegetables are, on average, more expensive than, say, Doritos doesn't mean you have to abandon the idea of healthful eating and head for the snack food aisle. Sugar-snap peas and asparagus may bring up the average price of produce, but there are inexpensive calories in the category, too. Think sweet potatoes."
+      },
+      {
+        "label": "D",
+        "text": "An ordinary supermarket offers a variety of affordably priced calories to meet the daunting challenge of making your daily menu come in at under $ 4 per person, the average benefit under the Supplemental Nutrition Assistance Program, informally referred to as food stamps. Sure enough, there are the usual suspects: the processed foods that are a microwave away from being a microwave away from being a microwave away from being a meal. Similarly, there was a frozen burrito(玉米煎饼)for 14 cents, canned beef ravioli for 17 cents and hot dogs for 10 cents. But the rock-bottom-cheapest meal option was instant ramen, at 6 cents, a price point so irresistible that I almost bought some. As inexpensive as it is, ramen isn't the cheapest source of calories at the grocery store. That honor belongs to all-purpose flour and vegetable oil, both of which cost all of 2 cents per 100 calories."
+      },
+      {
+        "label": "E",
+        "text": "No matter how cheap the processed foods are, the raw materials that go into them are even cheaper. And, if those raw materials are so very cheap for us, imagine how cheap they are for Kraft. So cheap that the company can manufacture a food out of them, box it, ship it and market it, and still sell it for pennies. Even so, you almost always do better, cost-wise, when you buy the ingredients and cook them yourself, which is one of the reasons that upgrading to a decent may cost less than you think. A 2013 review of studies quantifying the price of a healthful vs. unhealthful diet found that the healthful version cost $ 1.48 more per person, per day."
+      },
+      {
+        "label": "F",
+        "text": "Although $ 1.48 doesn't sound like enough to make much difference in the quality of your diet, it can buy a variety of cheap, nutritious staples: peanut butter, whole-grain pasta, whole-wheat flour, eggs, rolled oats, pearled barley, corn flour, brown rice, dried black beans and unpopped popcorn."
+      },
+      {
+        "label": "G",
+        "text": "In that list, we find the crux of the issue. The healthful meals you can make at a price point that competes with ramen are anchored by rice, beans and whole grains. And, if you have time and skill, you can combine those with foods that cost a more, such as chicken thighs(13 cents),sweet potatoes (38 cents),carrots(30 cents),frozen corn(25 cents),walnuts(30 cents),yogurt(36 cents)or frozen broccoli(63 cents),and eat pretty well for under $4 per day."
+      },
+      {
+        "label": "H",
+        "text": "Before we go on, let's spend a moment on subsidies. Although farm subsidies have certainly had an impact on the price of staples, that impact is dwarfed by the inherent costs of growing crops as different as corn and broccoli. In that particular case, broccoli costs 50 times what corn does to grow. It's also important to note that the same commodity programs that affect corn and soy subsidize rolled oats, pearled barley, lentils, peanut butter and whole-wheat bread. Although I'm in favor of revamping(修改)those programs, they can't shoulder all the blame for ramen."
+      },
+      {
+        "label": "I",
+        "text": "Back to our dinner of chicken, carrots and black beans, and to the single parent on a very limited budget, who has the challenge of trying to carve out the time to make it, only to have her kids complain that what they really want is instant ramen."
+      },
+      {
+        "label": "J",
+        "text": "Adam Drewnowski, director of the University of Washington's Center, tells me in an email, \"Obesity is almost entirely an economic issue, and the higher cost of healthier foods is the main problem,\" but he acknowledges that factors other than money come into play. He mentions two in particular: skill and time, which can feed you well if money is short supply."
+      },
+      {
+        "label": "K",
+        "text": "So, sure, it's possible to make a healthful dinner on a SNAP budget, but the other resources required-time and skill-may be in short supply as well. Tonja Nansel, a senior investigator at the Eunice Kennedy Shriver National Institute of Child Health and Human Development, points out that, if cost were the major barrier, we'd expect higher-income groups to eat much better than lower-income groups. \"The difference in diet quality isn't that big,\" says Nansel, although it's hard to determine exactly what the difference is because of the limitations of data based on people's ability to remember what they ate yesterday. A 2013 study that attempted to quantify that difference found that the lowest-income group did indeed eat less-nutritious diets than the wealthiest group, but if you compare the lowest with the next group up, the diets are extremely similar. It's not until you get to five times the poverty level that diets improve, and even then it's not a big jump. If cost were the primary driver of poor diets, we'd expect a significant income boost to correspond to a significant improvement in diet, particularly since a meaningful improvement can be had for $ 1.48 per day."
+      },
+      {
+        "label": "L",
+        "text": "Nobody I've talked to disputes that cost is an issue. Likewise, nobody disputes that convenience and preference are also issues. But it's hard to say what's most important. \"Most people prefer the taste of ramen to brown rice. They prefer chips to kale,\" says Nansel. \"The fact that we would rather not have to look at some of those other reasons is part of reason cost gets so much traction.\" Food isn't just nutrition. Food is pleasure, something very-low-income people have very few sources of, says Nansel. That doesn't mean we shouldn't tackle cost at a policy level, she adds. \"If we can make healthful food more affordable and accessible, we ought to.\""
+      },
+      {
+        "label": "M",
+        "text": "Looking at cost as a barrier to eating well is much more comfortable than looking at preference, which smacks of blaming the victim. The idea that our lousy diet was perpetrated on us, with the poor as the most vulnerable, gets around that problem. But until we acknowledge that we-rich and poor-are complicit in our food supply, that we help shape it every time we buy food we want to eat, we're unlikely to improve it."
+      }
+    ],
+    "questions": [
+      {
+        "no": 36,
+        "statement": "A study indicates that no significant price differences were seen between nutritious diet and unwholesome one.",
+        "answer": "E",
+        "explanation": "E)段提到，2013 年的一项研究量化对比了健康饮食和不健康饮食的价格，发现健康的饮食人均每天要多花1.48 美元.由此可知，营养健康的饮食和不健康的银饮食的价格差异并不明显。题干中的no significant price differences 是对原文中cost $ 1.48 more per person, per day 的同义转述，故选E)。"
+      },
+      {
+        "no": 37,
+        "statement": "According to one expert, the differences in diet quality between the rich and the poor are not as obvious as expected.",
+        "answer": "K",
+        "explanation": "K)段提到，尤尼斯·肯尼迪·施莱佛国立儿童健康与人类发展协会的高级研究员Tonja Nansel 指出，如果费用是主要的障碍，我们预计高收入人群比低收入人群吃得更好，但饮食质量的差异其实并没有那么大。题干中的not as obvious as expected 是对原文中isn't that big 的同义转述，故选K)。"
+      },
+      {
+        "no": 38,
+        "statement": "Compared with the farm subsidies, the built-in costs of growing crops have a bigger impact on the price of staples.",
+        "answer": "H",
+        "explanation": "H)段提到，尽管农产品补贴肯定会对主食的价格有影响，然而由于种植作物里的玉米和西兰花内在成本不同，其影响就显得相形见绌。题干中的the built-in costs 是对原文中the inherent costs 的同义替换，题干是对定位句的概括，故选H)"
+      },
+      {
+        "no": 39,
+        "statement": "For the poor, food can bring satisfaction and a sense of pleasure in addition to nutrition.",
+        "answer": "L",
+        "explanation": "L)段提到，食物不仅有营养，还能带来快乐，这是收入非常低的人群较少的乐趣来源之一。题干中的food can bring … a sense of pleasure 是对原文中Food is pleasure 的同义转述，故选L)。"
+      },
+      {
+        "no": 40,
+        "statement": "It's easier to blame on costs and other external factors than on our own preference on food for our unhealthy diet.",
+        "answer": "M",
+        "explanation": "M)段提到，关于不健康的饮食问题，我们将食品价格而非偏好看吃好的障碍会令我们感觉更加坦坦然，因为偏好带有归咎于受害者的意味。题干中的It's easier to 是对原文中is much more comfortable than 的同义转述，故选M)。"
+      },
+      {
+        "no": 41,
+        "statement": "It's generally thought that the main reason for the American's unhealthy eating habits is the cost of nutritious food.",
+        "answer": "A",
+        "explanation": "A)段提到，所有人都认为：我们美国人的饮食不健康，我们吃了太多的高热量和深加工的食物，但蔬菜的摄入量却不足。为什么会这样？针对这个问题，我会得到许多答案，但大家几乎首先浮现在脑海的就是有营养的食物花费更高。由此可知，人们通常认为美国人不健康饮食习惯的主要原因是有营养的食物太贵。题干中的It's generally thought that 是对原文中Nobody disagrees 的同义转述，故选A)。"
+      },
+      {
+        "no": 42,
+        "statement": "No food is cheaper than all-purpose flour and vegetable oil as sources of calories in a common supermarket.",
+        "answer": "D",
+        "explanation": "D)段提到，虽然方便面不贵，但它并不是杂货店里最便宜的卡路里来源。这份荣誉属于中筋面粉和植物油，这两种东西每100 卡路里才2 美分.由此可知，中筋面粉和植物油是超市里最便宜的卡路里来源。题干中的cheaper 是对原文中cost all of 2 cents per 100 calories 的同义转述。故选D)。"
+      },
+      {
+        "no": 43,
+        "statement": "One expert claimed that higher cost of healthier foods was the leading reason of obesity, but it can be compensated by skill and time.",
+        "answer": "J",
+        "explanation": "J)段提到，华盛顿大学公共卫生营养中心的主管Adam Drewnowski 指出，\"肥胖几乎完全是一个经济问题，健康饮食品的高成本是主要原问题，\"但是他认可这里面非金钱因素也在发挥作用。他特别提到两个因素：技能和时间，如果你的钱不多，有技能和时间也能让你吃的健康。题干中的be compensated by skill and time 是对原文中skill and time, which can feed you well 的同义转述，故选J)。"
+      },
+      {
+        "no": 44,
+        "statement": "When taking time to cook despite a busy schedule, a single mom probably will find her kids would rather eat instant ramen.",
+        "answer": "I",
+        "explanation": "I)段提到，对于一个单身母亲来说，在十分有限的预算里，她得试着挤出时间做晚饭，但其实她的孩子抱怨他们真正想吃的是方便面。题干是对于定位段的概括，故选I)。"
+      },
+      {
+        "no": 45,
+        "statement": "Having time and cooking skill, one could enjoy a wholesome meal on a very limited budget.",
+        "answer": "K",
+        "explanation": "K)段提到，某个人当时当然有可能在临时预算下做一顿健康的晚餐，但是需要其他的资源，诸如时间和技能也有可能不足。题干中的a wholesome meal 是对原文中a healthful dinner 的同义转述，故选K)。"
+      }
+    ]
+  },
+  "reading": [
+    {
+      "title": "Passage One",
+      "passage": "Business cards have been around a long time in one form or another. The Chinese invented calling cards in the 15th century to give people notice that they intended to visit. European merchants invented trade cards in the 17th century to act as miniature advertisements.\nLots of companies try to turn their cards into miniature plugs for their products. Employees at Lego give out miniature plastic figures with their contact details stamped on them. McDonald's business cards are shaped like a portion of fries. A Canadian divorce lawyer once gave out cards that can be torn in two-one half for each of the feuding spouses.\nSuch tricks can quickly pall. For techno-utopians, they just go to show that the physical business card is in its death throes(垂死挣扎). After all, why bother exchanging bits of thick paper at all when you can simply swap electronic versions by smartphone?\nHowever, one can just as well argue the opposite: that business cards are here to stay, and in a blizzard(大风雪)of meetings and correspondence, it is more important than ever that your card stands out. Attempts to reinvent business cards for the digital age have got nowhere.\nThat business cards are thriving in a digital age is a forceful reminder that there is much about business that is timeless. Take, for instance, the eternal and inescapable question of whether you can trust someone. The number of things that machines can do better than humans grows by the day. But they cannot look people in the eye and decide what sort of person they are.\nAnd they cannot transform acquaintanceships into relationships. A good deal of business life will always be about building social bonds-having dinner with people, playing sport with them, even getting drunk with them-and the more that machines take over the quantitative stuff more human beings will have to focus on the touchy-feely.\nThe rapid advance of both globalization and virtualization means that this trust-building process is becoming ever more demanding. Managers have to work harder at establishing trust with people from different cultures: chief executives of global organizations routinely spend three out of every four weeks traveling. They also have to get better at using personal meetings to reinforce bonds that were first formed over the phone or internet.\nHere, business cards are doubly useful. They can be a quick way of establishing connections, and can also act as a physical reminder that you have actually met someone rather than just Googled them. Rifling(搜索)through piles of different cards helps to summon up memories of meetings in ways that simply looking through uniform electronic lists never would.",
+      "questions": [
+        {
+          "no": 46,
+          "stem": "The example of divorce lawyer’s cards is mentioned to_______.",
+          "options": {
+            "A": "reveal the historical change of business cards",
+            "B": "illustrate the function of cards as advertisements",
+            "C": "display the ingenious designs of business cards",
+            "D": "testify the effect of business cards is declining"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的divorce lawyer's cards 定位到原文第二段。详解：推理判断题。本题考查作者举例的目的。该段首句提到很多公司都尽力把它们的名片设计成宣传其产品的小型促销广告，随后进行举例，显然是为了说明作者的这一观点，故B)为答案。A)\"揭示商务名片的历史变化\"，从本段首句可知，这里讨论的是现在的事情，并没有提到商务名片的历史变化，故排除；C)\"显示商务名片独出心裁的设计\"，商务名片的设计是否新奇与本段的主旨句并不相关，故排除；D)\"证明商务名片的影响力下降\"，作者并没有比较过去的和现代商务名片的作用有什么变化，可见D)的说法与原文不符，故排除。"
+        },
+        {
+          "no": 47,
+          "stem": "The word “pall”(Line 1,Para. 3)most probably means_______.",
+          "options": {
+            "A": "to have effect",
+            "B": "to make troubles",
+            "C": "to become popular",
+            "D": "to lose appeal"
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的Line 1,Para. 3 定位到原文第三段第一、二句。详解：语义理解题。本题考查根据上下文理解特定词汇的含义。第二段讲到了各种独出心裁的商务的设计，而定位段第二句说，对于技术空想者们而言，这些玩意儿正好显示出实体商务名片是在做垂死挣扎，可见此处是说这种小花招的前景并不是很好，观察四个选项，只D)\"失去吸引力\"符合上下文，故为答案。A)\"起到效果\"和C) \"变得受欢迎\"都表示向好的方向发展，很明显与下文所提到的在做垂死挣扎相矛盾，故排除；文中只探讨了这种以名片做广告的方式是否有效，以及商务名片是否还有存在的价值，而B)\"制造麻烦\"显然与这个主题无关，故排除。"
+        },
+        {
+          "no": 48,
+          "stem": "The reason why business cards cannot be replaced lies in_________.",
+          "options": {
+            "A": "they help to build actual social bonds in business life",
+            "B": "they make the trust-building process more urgent",
+            "C": "they set people free from their quantitative routines",
+            "D": "they bring more sentiments into the business contact"
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的cannot be replaced 和各选项定位到原文第五段第一句、第六段第二句和第八段第二句。详解：事实细节题。本题考查商务名片不可取代的原因。由第五段第一句可知，即使在数字时代，商务名片也是不可取代的，而且原因可在第六段第二句找到，即商务活动的很大一部分就是建立社会联系，而人们必须通过面对面的交往才能真正建立联系，而且最后一段第二句指出名片可以实实在在地提醒人们曾与某个人会过面，可见它可以帮助人们在商务活动中建立实际的社会联系，A)是对上述这些相关信息的综合，故为答案。B)\"它令信任的建立更加急迫\"是对第六段第二句的曲解，原文的意思是在数字时代，仅仅依靠机器是难以建立联系的。人们还是需要现实中的交往；C)\"它将人们从庞杂的俗务中解脱出来\"，这是作者对机器所发挥作用的评价，与名片无关，故排除；D)\"将更多的情感因素带入商务交往中\"，文章只是说名片能让人们想起曾经见过面，有过真实的交往，并没有说会产生情感因素，故排除。"
+        },
+        {
+          "no": 49,
+          "stem": "It is implied in the last two paragraphs that_______.",
+          "options": {
+            "A": "people from different cultures can hardly trust each other",
+            "B": "it is impossible to establish trust over the phone or internet",
+            "C": "business cards remind people of their face-to-face contact",
+            "D": "uniform electronic lists may not help people get acquainted"
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的the last two paragraphs 定位到原文最后两段。详解：推理判断题。本题考查对最后两段暗示信息的理解。最后一段第二句指出，出名片不仅可以作为一种快速建立联系的方式，也可以实实在在地提醒人们确实与某个人会过面，而不是只跟他通过邮件，可见商务名片可以提醒人们之间的有过面对面的交流，故答案为C)。A)\"来自不同文化背景的人几乎无法相互信任\"，虽然文中提到经理人为了与来自不同文化背景的人建立信任感到而辛苦奔波，却不能一概而论的说不同文化的人都不能互相信任，故排除；B)\"通过电话和网络无法建立信任感\"，作者在第七段第最后一句话中说到电话和网络初步建立的联系必须用私人会面来巩固，并不能由此判断电话和网络就无法帮助人们建立信任感，故排除；D)\"样式统一的电子通讯录可能无法帮助人们相熟\"是对文章最后一句的误解，原文的意思是名片比电子通讯录更能提示实在的会面，与人们是否熟识无关，故排除。"
+        },
+        {
+          "no": 50,
+          "stem": "What is this passage mainly about?",
+          "options": {
+            "A": "Why business cards thrive in digital age.",
+            "B": "When business cards will be replaced.",
+            "C": "How elaborately the cards can be designed.",
+            "D": "What business cards can help managers do."
+          },
+          "answer": "A",
+          "explanation": "定位：解答本题需综合文章各段主要信息。详解：主旨大意题。本题考查对全文主旨的把握。文章从名片的历史渊源谈起，并介绍了名片各种独出心裁的设计，随后反驳了有些人对名片在数字时代是否还有存在意义的质疑，指出名片在当今的商务世界仍有着不可替代的作用和价值，并具体解释了其中的原因。综合看来，文章的主要笔墨都花在了解释商务名片为何在数字时代繁盛的原因上，故答案为A)。B)\"商务名片何时会被取代\"，作者在文中反驳了商务名片会被取代的观点，并解释了它会继续繁盛的原因，可见B)与文意相悖，故排除；C)\"名片的设计可以如何精巧\"，文章仅仅在第二、三段涉及名片设计的精巧，C)无法概括全文，故排除；D)\"名片可以帮助经理人做什么\"，文章虽然在后半部分涉及这个问题，但目的还是为了支持之前提出的观点，即名片不会消亡，故排除。"
+        }
+      ]
+    },
+    {
+      "title": "Passage Two",
+      "passage": "A hard Brexit poses risks to the integrity of financial markets and could make it harder to protect consumers from wrongdoing by banks, the head of the city regulator has warned MPs.\nAndrew Bailey, chief executive of the Financial Conduct Authority, said a cliff-edge Brexit-one in which the regulatory framework changes the instant the UK leaves the EU-also presented competition risks, alongside threats to legal and market stability.\nIn his latest letter to the Treasury Select Committee, Bailey said a sudden exit from the EU could make it difficult for regulators to obtain information about the firms they regulate. \"Any lack of certainty with regard to the regulatory framework may affect the ability of the FCA, and perhaps other regulators, to take enforcement action as a means of both addressing and deterring misconduct,\" said Bailey.\nHe also highlighted the risks associated with the sudden loss of the \"passport\" that firms based in the EU use to operate freely within the 28 member states. Bailey has previously told the committee that 5,476 UK-registered firms hold at least one passport to do business in another EU or EEA member state while just over8,000 companies authorized in other EU states use these rules to do business in the UK.\nThere was a risk, he said, that firms could and end up without the correct permissions to sell products or find themselves vulnerable to legal action if they were not able to meet pledges to provide services for customers. The FCA may not have enough time to process applications-which take about 23 weeks-if the loss of passporting is only agreed late in the negotiations.\nFormer shadow chancellor Chris Leslie, a leading supporter of the Open Britain campaign, said: \"The last thing post-Brexit Britain needs is to tie the hands of the Financial Conduct Authority behind their back. A hard Brexit doesn't just risk pushing our economy over a cliff edge, it risks throwing robust regulation into the void as well.\"\n\"If we learned anything from the 2008 global economic crash, it is that a clear system of regulation for financial services is essential. It is deeply worrying that the people responsible for that in country are saying they will not be able to do their job properly if Britain crashes out of the EU without a transitional deal in place.\"\n\"When the financial watchdogs are themselves saying they will not be able to properly protect consumers\nfollowing a hard Brexit, the government needs to sit up and take notice.\" \"If the watchdog cannot watch financial transactions properly, we are leaving both peoples' finances and markets vulnerable to abuse.\"",
+      "questions": [
+        {
+          "no": 51,
+          "stem": "What do we know about Andrew Bailey?",
+          "options": {
+            "A": "He strongly opposes the hard Brexit.",
+            "B": "He calls for a clear regulatory system.",
+            "C": "He requires enhanced financial regulation.",
+            "D": "He predicts some post-Brexit problems."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的Andrew Bailey 定位到原文第二段。详解：事实细节题。本题考查对Andrew Bailey 相关信息的理解。由定位段可知，冒险的脱欧行为--英国一旦脱离欧盟，其规章制度就要改变--除了威胁到法律和市场的稳定，还会带来竞争危机。可见贝利对于英国脱欧之后的规章制度的改变将会带来的问题进行了预测，随后第三至五段有他对相关问题更详细的阐述，故答案为D)。安德鲁·贝利虽然提到了强行脱欧可能带来的问题，但并没有明确的说他反对强行脱欧，故排除A)\"他强烈反对强行脱欧\"；原文虽然提到了脱欧后可能出现的各种法规问题，但并没有直接提出应对之法，可见B)\"他呼吁建立一个明晰的政策体系\"和C)\"他要求加强经济法规\"均与原文不符，故排除。"
+        },
+        {
+          "no": 52,
+          "stem": "The data quoted in Paragraph Four illustrates______.",
+          "options": {
+            "A": "the extensive influence of Brexit on business",
+            "B": "the large amount of workload of the FCA",
+            "C": "the significance of acquiring the “passport”",
+            "D": "the enormous scale of the overseas market"
+          },
+          "answer": "A",
+          "explanation": "定位：由题干中的Paragraph Four 定位到原文第四段。详解：推理判断题。本题考查引用数据的目的。定位段主要提到企业可以使用的通行于欧盟的\"许可证\"骤然失效可能带来的很多问题，贝利提到了受影响的国家和公司的数目，是为了说明这个问题影响的范围很广。故答案为A)。贝利在定位段中并没有提到许可证失效与金融市场行为监管局之间的关联，故排除B)\"金融市场行为监管局庞大的工作量\"；贝利在第五段才论及一旦许可证失效可能会引发什么问题，因此C)\"申请'许可证'的重要性\" 不是第四段的论述的要点，应排除；D)\"海外市场的庞大规模\"与定位段主题无关，故排除。"
+        },
+        {
+          "no": 53,
+          "stem": "What may be the problem posed by a sudden loss of firms’ “passport”?",
+          "options": {
+            "A": "Restriction on travel around EU member states.",
+            "B": "Influence on the firms’ ability to provide service.",
+            "C": "Increase of legal disputes in international trade.",
+            "D": "Extended time to deal with passport application."
+          },
+          "answer": "C",
+          "explanation": "定位：由题干中的loss of firms' \"passport\"定位到原文第五段第一句。详解：推理判断题。本题考查所谓的\"许可证\"一旦失效可能带来的问题。定位句提到，存在的风险就是企业在没有合法经营许可证的情况下，被迫停止出售商品，或者一旦不能按约定向消费者提供服务，就极易遭到法律诉讼，可知\"许可证\"骤然失效会增加国际贸易中的法律纠纷，故C)为答案。A)\"造成对欧盟成员国间旅行的限制\" 是对\"passport\"字面意思的曲解，故排除；B)\"影响公司提供服务的能力\"，定位句的意思是一旦无法履约就更容易陷入法律纠纷，并非会削弱企业的能力，故排除；D)\"处理许可证的时间延长\"，这是先前许可协议骤然终结的后果，不是企业失去许可证可能遇到的问题，故排除。"
+        },
+        {
+          "no": 54,
+          "stem": "In the last two paragraphs, Chris Leslie emphasizes______.",
+          "options": {
+            "A": "the urgency to reinforce the function of FCA",
+            "B": "the importance of a manifest regulators",
+            "C": "the responsibility of the financial regulators",
+            "D": "the necessity of the government’s involvement"
+          },
+          "answer": "B",
+          "explanation": "定位：由题干中的the last two paragraphs 和Chris Leslie 定位到原文第七段第一句和第八段第二句。详解：事实细节题。本题考查对克里斯·莱斯利观点的理解。第七段首句引用了克里斯·莱斯利的原话，指出应该从2008 年全球经济危机中吸取教训，那就是明晰的金融服务管理体系至关重要，并在随后一段强调一旦监察部门不能依照法规有效监控，那么公民财产和整体市场都会面临风险，可知莱斯利是在强调明晰的法规体系十分重要，故答案为B)。A)\"加强金融市场行为监管局监管的紧迫性\"，莱斯利虽然强调金融监管的重要性，但是并没有明确应由哪个部门来实现，故排除；最后一段虽然指出金融监管很重要，但并非是针对监管者提出的要求，而是呼吁要有法规依据，因此排除C)\"金融管理者的责任\"；莱斯利在第八段首句提出，政府应该重视给予金融监管部门明确的依据来保护消费者，其实也是呼吁政府要重视明晰法规，而D)\"政府介入的必要性\"这种说法过于笼统，故排除。"
+        },
+        {
+          "no": 55,
+          "stem": "What can we learn about Chris Leslie’s position on the result of a hard Brexit?",
+          "options": {
+            "A": "He provides proofs for Bailey’s view.",
+            "B": "He challenges Bailey’s conclusion.",
+            "C": "He poses a whole new insight.",
+            "D": "He echoes Bailey’s opinion on the issue."
+          },
+          "answer": "D",
+          "explanation": "定位：由题干中的Chris Leslie's 和各选项定位到原文最后三段相关内容。详解：推理判断题。本题考查文中涉及的两个主要人物的观点。从定位段提供的信息综合得知，莱斯利强调应该建立明晰的市场监管法律法规体系，让金融市场的管理者能够更好的应对脱欧可能带来的一系列风险。而上文也提到了贝利对强行脱欧之后可能存在的风险进行了预测，可见两人都是对脱欧后的可能存在的问题有所担心，故答案为D)。A)\"他为贝利的观点提供佐证\"，莱斯利只是接着贝利提出的各种风险指出应该以强化法规体系来应对，并未对贝利的观点提供佐证，故排除；B)\"他挑战贝利的结论\"，莱斯利没有对贝利的观点做出任何评价，故排除；C)\"他提出了全新的观点\"，莱斯利和贝利一样，都认为强行脱欧会引发市场和法律风险，只是莱斯利更具体地强调健全法规的问题，并不是对与贝利完全不同的观点，故排除。"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "source": "中国结（Chinese knot）是中国特有的手工编织工艺品，在中华民族艺术文化遗产中占据重要的地位。它的特点是每一个结都由一根绳索编成，并根据其特定的外形和意义来命名。中国结的传统源远流长。在古代，中国结仅仅是人们用来记事或绑住衣物的工具。如今，人们多将其用作室内装修的道具、亲友间的馈赠礼物及个人的随身饰物。在汉语中，\"结\"寓意团圆、友好、和平和爱等，所以中国结经常被用来表达美好的祝愿。",
+    "reference": "The Chinese knot, a kind of hand-woven handicraft, is peculiar to China, occupying a prominent position in the nation's artistic and cultural heritage. It is characterized by knot being made with a single rope and being named after its specific shape and meaning. The tradition of Chinese knot enjoys a long history. In ancient times, the Chinese knot is just a tool used by people to keep track of their daily life or tie their clothes. Nowadays, it usually functions as interior decoration, gift among relatives and friends, as well as personal ornament. In Chinese language, a knot means reunion, amity, peace and love, etc., so the Chinese knot is often used to express good wishes.",
+    "analysis": "1.第一句中，\"在……中占据重要的地位\"可直译为playing an important role in…，也可像参考译文那样，意译为\"占据重要的地位\"，用分词形式状语译出，即occupying a prominent/significant/critical position。2.第二句中，\"它的特点是\"可译为\"Its characteristic is that/lies in…\"，也可像参考译文那样译为短语be characterized by…，注意by 后面需要接动词结构。\"根据……命名\"可译为短语be named after…。3.第三句中，\"源远流长\"即\"历史悠久\"，可直译为has a long history,较为高级的译法是enjoys a long history。4.第四句中，\"记事\"简单的译法是record things，也可像译文那样译成keep track of sth.。5.第五句中，可用\"人们\"为主语，直译为主动句结构，即people often use it as…，也可像参考译文那样将\"其（中国结）\"作为主语，译为被动结构，更显译文句式多样化。\"用作……\"可直译为be used as…，也可以像参考译文那样译为functions as…。6.最后一句中，\"寓意\"最简单的译法是means，此外还可译为symbolizes。"
+  }
+}
